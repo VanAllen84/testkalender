@@ -3770,5 +3770,18 @@
     window.addEventListener("load", function () { setTimeout(function () { window.wxOrtRender(); }, 400); });
 })();
 </script>
+<!-- NUR TESTKALENDER: Zuruecksetzen-Knopf (steht nicht im LIVE-Repo) -->
+<button type="button" id="testResetBtn" style="position:fixed;left:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:99999;font-size:0.72rem;padding:6px 10px;border-radius:14px;border:1px solid #d99b41;background:rgba(6,6,8,0.85);color:#d99b41;opacity:0.8;" onclick="testResetAusfuehren()">&#129514; Test zur&uuml;cksetzen</button>
+<script>
+function testResetAusfuehren() {
+    if (!window.confirm("Testkalender zur\u00fccksetzen?\n\nAlle Wahlen, Bewertungen, Notizen, Herzen und ge\u00f6ffneten T\u00fcrchen in DIESER App werden gel\u00f6scht.")) return;
+    try {
+        const ks = [];
+        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf("advent") === 0) ks.push(k); }
+        ks.forEach(function (k) { localStorage.removeItem(k); });
+    } catch (e) {}
+    location.replace(location.pathname);
+}
+</script>
 </body>
 </html>
