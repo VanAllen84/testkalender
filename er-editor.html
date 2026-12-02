@@ -987,6 +987,7 @@ function awVersion(sel) { awAbrufen(Number(sel.value)); }
 function awTeil(k) { try { return JSON.parse((AW.daten.keys || {})[k] || "{}") || {}; } catch (e) { return {}; } }
 function htmlAwDaten() {
   const bew = awTeil("adventBewertung26"), notiz = awTeil("adventNotiz26"), verb = lsGet(VNK, {});
+  const stWahl = awTeil("adventWahl26"), STNAME = { hingabe: "Geborgen", naehe: "Verspielt", feuer: "Intensiv" };
   const zeigeNotiz = lsGet(NSK, false), w2 = awTeil("adventWunsch26");
   let sie = 0, gleich = 0, abw = 0;
   const aktuellNeu = AW.stand === AW.versionen[0];
@@ -1002,6 +1003,11 @@ function htmlAwDaten() {
       zeilen += '<div style="margin:6px 0"><b>' + v[1] + ' ' + (v[0] === "a" ? "Aufgabe" : "Alternative") + ':</b> Sie ' + (ihr === undefined ? "–" : HER[String(ihr)]) + ' · Du ' + (meins ? SYM[meins] : "–") + ' ' + abwChip + '</div>';
     });
     const n = notiz[t.d], nb = notiz[t.d + "b"];
+    const sw = stWahl[t.d], swO = sw ? (sw.o || sw.v) : "";
+    if (swO && STNAME[swO]) {
+      const swJetzt = sw.v && sw.v !== swO && STNAME[sw.v] ? " (zuletzt gewählt: " + STNAME[sw.v] + ")" : "";
+      zeilen = '<div style="margin:6px 0"><b>Stimmung:</b> ' + STNAME[swO] + swJetzt + '</div>' + zeilen;
+    }
     if (!zeilen && !(zeigeNotiz && (n || nb))) return "";
     const her = (k ? k.w : t.w) !== "Er";
     return '<div class="zeile ' + (her ? "her" : "his") + '" style="padding:14px 16px 14px"><div class="kopf" style="margin-bottom:6px"><div class="nr" style="font-size:1.5rem"><small>Türchen</small>' + t.d + (aktuellNeu && AW.neu[t.d] ? '<span class="gtag">Neu</span>' : "") + '</div><div class="karte">Karte ' + t.k + '</div></div>' +
@@ -1020,7 +1026,7 @@ function htmlAwDaten() {
   const wunschT = WUNSCH.map(f => w2[f[0]] ? '<div style="margin:8px 0 0"><b>' + f[1] + '</b><div style="margin-top:3px;padding:8px 10px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);white-space:pre-wrap">' + ve(w2[f[0]]) + '</div></div>' : "").join("");
   const wunschKarte = wunschT ? '<div class="gh" style="margin-top:14px"><h3>Für ein nächstes Mal ' + (aktuell && AW.neu.w ? '<span class="gtag">Neu</span>' : "") + '</h3>' + wunschT + '</div>' : "";
   return '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p><label>Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
-    '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen.</p>') + '</div>' +
+    '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
     '<h3 style="margin-top:14px">Handywechsel</h3><p class="hinweis" style="text-align:left;margin:0 0 6px">Der Link enthält ihre Angaben im Klartext. Nur direkt an sie senden.</p><div class="zeile2"><button class="mini" onclick="linkErzeugen()">Wiederherstellungs-Link erzeugen</button><button class="mini" onclick="wiederherstellungsDatei()">Datei herunterladen</button></div>' +
     '<input type="text" id="awLink" readonly style="margin-top:8px;display:' + (AW.link ? "" : "none") + '" value="' + ve(AW.link) + '"><div class="zeile2"><button class="mini" id="awLinkK" style="display:' + (AW.link ? "" : "none") + '" onclick="linkKopieren()">Link kopieren</button></div><div id="awM2" class="hinweis"></div></div>';
