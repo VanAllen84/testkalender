@@ -12,292 +12,9 @@ Es ist Montag, dein freier Tag, und du hast gesagt, dass du mit ihm aufstehst. E
 
 „Mein Frühstücks-Versprechen war sehr ernst gemeint.“
 
-Er sieht dich einen Moment an, die Haare auf einer Seite platt, das Gesicht noch ganz weich vom Schlaf, und gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund. Heute dauert er einen Atemzug länger, ohne dass einer von euch das beschlossen hätte.
+Er sieht dich an, die Haare auf einer Seite platt, das Gesicht noch ganz weich vom Schlaf, und gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm. Heute dauert er einen Atemzug länger, ohne dass einer von euch das beschlossen hätte.
 
-Draußen ist es stockdunkel. Der Boden im Schlafzimmer ist kühl wie immer, du angelst mit den Zehen nach den dicken Socken, und ihr geht gemeinsam die Treppe hinunter, er voran, du mit einer Hand an seinem Rücken. Unten macht er nur das Licht in der Küche an. Die Kaffeemaschine gluckert, er sucht den Snack für die Bahn, du holst eine Tasse, und für ein paar Minuten steht ihr nebeneinander an der Arbeitsplatte und sagt fast nichts. Das Haus schläft noch. Nur die Lüftung rauscht in den Wänden, und irgendwo draußen fährt ein Auto vorbei, dessen Fahrer auch schon wach sein muss.
-
-„Das ist ziemlich schön“, sagt er irgendwann leise.
-
-„Was?“
-
-„Dass du hier stehst. Um fünf. In Socken.“
-
-„Du stehst jeden Montag um fünf hier. Allein.“
-
-„Eben. Deshalb ist es ja schön.“
-
-Er trinkt einen Schluck im Stehen, wie immer. Du siehst ihm zu, wie er sich für die Woche zusammensetzt, Stück für Stück: Schal, Mantel, Schlüssel, der Snack in der Tasche. Du hast das zu selten gesehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
-
-Um Viertel nach fünf stehst du mit ihm im Flur. Er schultert den Rucksack und sieht aus wie ein Mann, der gleich in die Dunkelheit hinausgeht, weil jemand es tun muss.
-
-„Bis nachher“, sagt er.
-
-„Bis nachher.“
-
-Er gibt dir den Abschiedskuss, kurz und warm, aber danach bleibt seine Hand noch einen Moment an deiner Wange liegen. „Heute Abend bist du dran“, sagt er. „Das habe ich schon am Freitag beschlossen.“
-
-„Was heißt das?“
-
-„Dass ich nichts vorbereitet habe. Nur Zeit.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Und die gehört dir.“
-
-Dann geht er. Du hörst das Auto starten, das Knirschen auf der Einfahrt, und dann nichts mehr. Du bleibst noch einen Augenblick im Flur stehen, in Socken, mit der leeren Tasse in der Hand, und merkst, dass du lächelst. Dann stellst du das Geschirr in die Spüle und gehst wieder nach oben.
-
-Seine Bettseite ist noch warm. Du legst dich genau in die Mulde, die er hinterlassen hat, ziehst die Decke bis ans Kinn und atmest ein. Es riecht nach ihm, nach Schlaf und Seife, und du schließt die Augen, nur für einen Moment. Als dein Wecker um halb sieben klingelt, ist es draußen immer noch dunkel, und du hast zum ersten Mal seit Wochen geschlafen wie jemand, der nicht auf etwas wartet.
-
-Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke über dem Kopf und einen Pullover, der kratzt.
-
-„Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
-
-„Seit einer Stunde.“
-
-„Montag“, sagt sie mit der Verachtung einer Frau, die den Wochenplan der Familie genau kennt. „Montag und Freitag sind doof.“
-
-„Und Samstag?“
-
-„Samstag ist super.“
-
-„Dann hast du ja etwas, worauf du dich freuen kannst.“
-
-Sie überlegt, spuckt aus und ist offenbar versöhnt. Die Kleine schläft nebenan weiter, ausgestreckt wie ein Seestern, und ihr Atmen kommt leise und gleichmäßig aus dem Babyphone. Du fährst die Große zur Schule, fünf Minuten durch die dunkle Straße, in der in den Fenstern nach und nach die Lichter angehen. Vor dem Tor will sie einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, mit dem Ranzen auf dem Rücken, dass er bei jedem Schritt wippt.
-
-Um zwanzig nach sieben ruft es von oben: „Mama! Mama da?“ Du nimmst zwei Stufen auf einmal. Die Kleine steht im Bett, mit beiden Händen an der Kante, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen.
-
-„Mama da!“
-
-„Mama ist da.“
-
-„Papa?“
-
-„Papa ist im Zug. Tut tut.“
-
-„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das nach Windel und Schlaf riecht und dir die Nase an den Hals drückt.
-
-Der Vormittag gehört euch beiden. {{w:d7_runde_h}}
-
-Nach einer gefühlten Ewigkeit {{w:d7_ewigkeit}} kehrt ihr wieder nach Hause zurück. Es war nur eine kleine Runde durchs Dorf, ein kurzer Abstecher auf den Feldweg, weil {{w:d7_abstecher}}.
-
-„Mama Kuss“, stellt sie fest.
-
-„Ja, Mama Kuss.“
-
-„Papa auch Kuss?“
-
-„Heute Abend. Wenn er da ist.“
-
-„Papa da“, sagt sie, als sei das eine Abmachung, und beißt in ihr Mürbchen.
-
-Mittags schläft sie, im Bett, mit Pupi im Arm. Du schließt die Tür bis auf einen Spalt und gehst die Treppe hinunter. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden. Du hast zwei Stunden, vielleicht drei, und eine ganze Liste von Dingen, die du tun könntest. Die Wäsche. Die Spülmaschine. Das Geschenk für die Schulfeier, das noch nicht gekauft ist.
-
-Stattdessen machst du dir einen Tee und setzt dich damit an die Küchentheke.
-
-Der Gedanke kam heute Morgen im Auto und hat sich seitdem nicht abschütteln lassen, so wie ein Lied, das man ungewollt im Kopf hat. Heute Abend, hat er gesagt, bist du dran. Er hat nichts vorbereitet. Nur Zeit. Du weißt nicht, was das bedeutet, aber du merkst, dass du dich seit dem Aufwachen anders anfühlst, leichter und zugleich aufmerksamer, so wie man nach einem langen Schlaf sieht, was im Zimmer eigentlich alles steht.
-
-Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, auf dem Weg von einem Termin zum nächsten, ohne richtig hinzusehen. Du siehst das Sofa mit der grauen Wolldecke, den Esstisch, an dem die Große gestern die Mandarinen bewacht hat, den Baum in der Ecke, der noch dunkel ist und nach Harz riecht. Du siehst den Flur, die Garderobe, die Tür zum Hauswirtschaftsraum, hinter der es immer ein bisschen nach Waschmittel riecht. Du siehst die Treppe im Flur, das Holz, die schmalen Stufen, die jeden Abend unter seinen Schritten knarren.
-
-Du stellst dir vor, wie das Haus aussähe, wenn man es mit anderen Augen betrachtete. Nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände. Als etwas, das man erkunden könnte.
-
-Und dann musst du lachen, ganz leise, allein in der Küche, weil dir klar wird, dass du gerade eine Art Inventur machst. Das Bett, ja. Das Sofa, ja, natürlich, wenn auch nur selten. Die Dusche, auch schon mal. Bei anderen Räumen fällt dir auf, dass du dir gar nicht mehr sicher bist. Du gehst gedanklich Zimmer für Zimmer durch und siehst, dass du bei manchen sofort Nein sagen kannst, aus ganz praktischen Gründen, und bei manchen einen kleinen, unerwarteten Stich im Bauch spürst, so wie man ihn bei einer Idee hat, die man sich gerade erst erlaubt.
-
-Du beschließt, dich nicht zu entscheiden. Noch nicht. Du trinkst deinen Tee und stellst fest, dass du das Haus nach all den Jahren ziemlich interessant findest.
-
-Um zwanzig vor drei vibriert dein Handy auf dem Esstisch. Ein Foto von ihm: Schreibtisch, Bildschirm, ein Becher, daneben ein halb gegessenes Brötchen. Darunter schreibt er: „Mittagspause. Ich denke seit sechs Uhr an eine Frau in Socken, die um fünf Uhr Frühstück gemacht hat.“
-
-Du tippst: „Und? Wie weit bist du mit dem Denken?“
-
-„Ich bin noch nicht fertig.“ Dahinter das Kuss-Emoji, das ihr euch fast immer am Ende eurer Nachrichten schickt.
-
-„Ich auch nicht.“
-
-„Gut. Dann haben wir beide etwas für heute Abend.“
-
-Du legst das Handy hin und merkst, dass du das Babyphone leise knistern hörst. Die Kleine dreht sich im Schlaf um, ein kurzes Rascheln, dann wieder Ruhe. Es ist kurz vor drei. Du ziehst die Stiefel an, nimmst den Autoschlüssel und gibst Oma Bescheid, auf das Babyphone aufzupassen.
-
-„Sie schläft noch“, sagst du. „Zehn Minuten. Maximal fünfzehn.“
-
-„Lass dir Zeit“, sagt Oma. „Ich habe Tee.“
-
-„Du hast immer Tee.“
-
-Du holst die Große um Punkt fünfzehn Uhr ab. Der Parkplatz vor der Schule ist ein Ballett aus Daunenjacken und Elterntaxis mit laufenden Motoren, und als die Tür aufgeht und die Kinder wie ein Fluss aus Mützen herausströmen, entdeckt dich die Große sofort und klettert auf die Rückbank.
-
-„Mama, wir haben heute den Weihnachtsbaum vom Hausmeister bekommen. Der steht im Foyer. Er ist viel kleiner als unserer.“
-
-„Das ist schade.“
-
-„Nee, das ist gut. Unserer ist besser.“ Sie schnallt sich an und beugt sich vor. „Mama, du summst.“
-
-„Tue ich nicht.“
-
-„Doch. Seit wir losgefahren sind. Du summst dasselbe Lied wie Papa.“
-
-Du hörst auf zu summen. Du fährst sehr konzentriert die Straße entlang.
-
-Als ihr zu Hause ankommt, steht Oma schon in der Tür, die Kleine auf dem Arm. Sie ist gerade aufgewacht, mit roter Wange und platten Haaren, und streckt beide Arme nach dir aus. „Mama! Mama da! Ella auch!“
-
-„Ja, Ella auch.“
-
-„Papa da?“
-
-„Papa kommt später. Mit dem Zug.“
-
-„Tut tut!“
-
-Der Nachmittag zieht sich dunkel und warm. Die Große macht am Esstisch ihre Hausaufgaben, mit der Zunge im Mundwinkel, die Kleine sortiert Bauklötze nach Regeln, die nur sie kennt, und du machst Kartoffelauflauf mit viel zu viel Käse. Gegen vier ist es draußen so dunkel, dass das Küchenfenster nur noch dein eigenes Spiegelbild zeigt, und die Lichterketten der Nachbarn {{w:d7_inseln}}.
-
-Um halb fünf hörst du den Schlüssel.
-
-Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Schulter, {{w:d7_haare}}. Er sieht müde aus, wie jeden Montag, aber etwas in seinem Gesicht verändert sich, als er dich sieht. Die Kleine ist schon unterwegs.
-
-„Papa da! Papa da!“
-
-„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm mit beiden Händen die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
-
-{{w:d7_papa}}
-
-„Genau.“
-
-Die Große ruft aus dem Esszimmer, dass sie ihre Hausaufgaben fertig hat und etwas zeigen muss, und er sagt, gleich, und sieht dabei über den Kopf der Kleinen hinweg zu dir. Es ist kein langer Blick. Aber er sieht dich an wie jemand, der den ganzen Tag unterwegs war und endlich angekommen ist. Du gehst zu ihm, nimmst ihm den Rucksack ab und legst eine Hand flach auf seine Brust, {{w:d7_mantel}}.
-
-„Hallo“, sagst du leise.
-
-„Hallo.“ Er lehnt für einen Moment die Stirn gegen deine. „Das war ein langer Montag.“
-
-„Ich weiß.“
-
-„Ich habe um fünf Uhr gefrühstückt, mit einer Frau in Socken. Das ist das Einzige, woran ich mich erinnere.“
-
-„Das reicht.“
-
-„Ja“, sagt er. „Das reicht.“
-
-Das Abendessen ist laut und warm. Die Große erzählt vom Foyerbaum und von einem Jungen, der Recht haben will, obwohl er keines hat, und die Kleine isst mit den Fingern. Er isst langsam, mit der Müdigkeit eines Mannes, der den ganzen Tag nur wenig getrunken hat, und unter dem Tisch stellt er seinen Fuß neben deinen, ganz leicht, nur so, dass du weißt, dass er da ist. Du lässt ihn dort. Es ist die einzige Berührung, und sie reicht.
-
-Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Dasselbe Ritual, wie jeden Tag. Es dauert länger als sonst, und du denkst, dass er vielleicht kurz neben ihrem Bett sitzt, mit der Hand auf ihrem Rücken, und sich ausruht, ohne dass es jemand merkt.
-
-Die Große darf bis zwanzig Uhr aufbleiben, und sie hat sich etwas ausgesucht. „Baum gucken“, verkündet sie. Also macht ihr das große Licht aus, und er schaltet die Lichterkette an, die ihr gestern aufgehängt habt, und das Wohnzimmer verwandelt sich in einen warmen, gelben Raum, in dem alles weicher aussieht. Die Große liegt eingewickelt in die graue Wolldecke auf dem Sofa, den Kopf auf deinem Schoß, und sagt nach einer Weile leise: „Der riecht echt gut.“
-
-„Ja, das tut er.“
-
-„Der riecht nach Weihnachten.“
-
-„Es ist ja fast Weihnachten.“
-
-„Noch siebzehn Tage.“ Sie gähnt, so ausgiebig, dass man ihr in den Rachen sehen kann. „Mama, bleibt der Baum bis nach Weihnachten?“
-
-„Bis nach Neujahr.“
-
-„Gut.“ Sie schließt die Augen. Du streichst ihr über die Haare und hörst, wie ihr Atem tiefer wird.
-
-Er kommt herunter, bleibt an der Zimmerecke stehen und sieht euch an, die Große auf dem Sofa, dich daneben, das Licht des Baumes auf euren Gesichtern. Es ist ein stiller Blick, ohne Eile, mit so viel Wärme darin, dass du kurz wegsehen musst. Dann setzt er sich auf die Sofaecke gegenüber, lehnt den Kopf zurück und schließt die Augen. Für ein paar Minuten ist es das Schönste, was du dir vorstellen kannst. Das Haus atmet um euch, die Lüftung, das Holz, und der Boden bleibt kühl, was keinen von euch stört.
-
-Um zwanzig Uhr schickt ihr die Große nach oben, die längst eingeschlafen war, mit der Decke wie einen Umhang um die Schultern. Du gehst hinter ihm, eine Hand an seinem Rücken, und schlägst im Kinderzimmer die Decke zurück. Die Große legt sich hinein, sie murmelt etwas von Tannenbäumen und dreht sich zur Wand. Du deckst sie zu, er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus.
-
-Er lehnt sich mit dem Rücken an die Wand und lässt den Kopf zurücksinken.
-
-„Ich bin ziemlich leer“, sagt er leise.
-
-„Ich weiß.“
-
-„Ich wollte heute Abend etwas für dich tun.“
-
-„Das hast du. Du hast mir heute früh gezeigt, dass jemand sich zusammensetzt wie ein Rucksack, damit ich zu Hause im Warmen sein kann.“
-
-Er öffnet die Augen. „Das ist ein ziemlich genauer Satz.“
-
-„Ich habe lange darüber nachgedacht.“
-
-„Und?“
-
-„Und ich wollte, dass du weißt, dass ich es sehe.“ Du stellst dich vor ihn und legst die Hände auf seine Brust. „Jeden Montag und jeden Freitag. Dass du im Dunkeln gehst, damit wir hier alles haben, was wir haben.“
-
-Er sagt nichts. Seine Augen glänzen, ganz leicht, im Halbdunkel des Flurs. Dann zieht er dich an sich, fest, und du spürst seinen Atem an deinem Haar, seinen Herzschlag an deiner Wange.
-
-„Danke“, sagt er. Mehr nicht.
-
-Ihr steht so im Flur, eine Minute, vielleicht zehn. Die Zeit hat in solchen Momenten ihre eigene Dehnbarkeit. Es ist still im Haus, bis auf das tiefe Rauschen der Lüftung, und aus den Kinderzimmern kommt kein Laut.
-
-„Ich habe heute den ganzen Tag über etwas nachgedacht“, sagst du dann, an seiner Brust.
-
-„Das habe ich gemerkt. Das Summen.“
-
-„Ich habe nicht gesummt.“
-
-„Doch. Sogar im Schlaf, vermute ich.“
-
-Du lachst leise und hebst den Kopf. „Du hast gesagt, die Zeit gehört mir. Heute Abend.“
-
-„Das habe ich gesagt.“
-
-„Dann möchte ich sie nehmen.“
-
-„Wie du willst.“
-
-„Ohne Umwege“, sagst du.
-
-Er sieht dich an, und das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. Etwas in seinem Gesicht wird ganz wach, trotz der Müdigkeit, trotz des langen Tages, und du siehst, wie er einen Atemzug lang stillhält.
-
-„Ohne Umwege“, wiederholt er leise. „Das habe ich gehört.“
-
-„Gut.“
-
-„Der Beutel liegt im Bett.“
-
-„Ich weiß.“
-
-„Ich habe ihn heute früh dort hingelegt, bevor ich ging. Zwischen die Kissen, wo er immer liegt. Er liegt seit fünfzehn Stunden da und wartet.“
-
-Er nimmt deine Hand und geht mit dir ins Schlafzimmer, Schritt für Schritt, die Lüftung im Rücken, den Flur vor euch im Halbdunkel. Im Schlafzimmer lässt er die Tür hinter euch ins Schloss gleiten, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, und das Laminat ist kühl unter deinen Socken. Der Raum riecht nach euch und, ganz schwach, nach Tanne, die von unten heraufzieht. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
-
-Er setzt sich auf die Bettkante und zieht dich zwischen seine Knie, sodass du vor ihm stehst und er zu dir aufsieht. Seine Hände liegen an deiner Taille, ruhig, warm, und er sieht dich lange an, ohne Eile.
-
-„Du bist ganz anders heute“, sagt er.
-
-„Wie anders?“
-
-„Ruhiger. Und wacher. Beides gleichzeitig.“ Er streicht mit dem Daumen über deine Hüfte. „Das gefällt mir sehr.“
-
-„Ich habe in deiner Bettseite geschlafen.“
-
-„Das habe ich mir fast gedacht.“
-
-„Es war warm.“
-
-„Dann hat es seinen Zweck erfüllt.“ Er küsst dir die Hand, die du ihm an die Wange legst, ohne den Blick von dir zu nehmen. „Zieh die Karte. Ich bin da.“
-
-Du greifst nach dem Beutel, der weich und ein wenig kühl in deinen Händen liegt, und spürst darunter die festen Kanten der Karten. Er hält still, die Hände an deiner Taille, und seine Wärme ist das Erste und das Letzte, was du fühlst.
-
-Du holst tief Luft. Du fährst mit den Fingerspitzen über den Stoff, und in dir wird es ganz still und ganz weit.
-
-Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
-
-    } else if (vibe === 'naehe') {
-        return `Der siebte Dezember beginnt um fünf Uhr, mit einem Wecker, den du eigentlich nicht hören müsstest.
-
-Es ist Montag, dein freier Tag, und du hast gesagt, dass du mit ihm aufstehst. Er hat gelacht und es nicht geglaubt. Jetzt klingelt sein Handy auf dem Nachttisch, er tastet danach, und als er sich aufsetzt, liegst du schon mit offenen Augen neben ihm.
-
-„Du bist wach“, flüstert er.
-
-„Ich habe etwas versprochen.“
-
-„Das war nicht ernst gemeint.“
-
-„Ich meine alles ernst. Vor allem Wetten.“
-
-„Wir haben keine Wette.“
-
-„Noch nicht.“
-
-Er sieht dich mit einem halb geöffneten Auge an, die Haare auf einer Seite platt, und gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund. Du hältst seinen Kragen einen Moment fest, damit er einen Atemzug länger bleibt.
-
-„Das war nicht Routine“, murmelt er.
-
-„Das war Absicht.“
-
-„Ich mag das nicht, wenn du so früh Absicht hast.“
-
-Draußen ist es stockdunkel. Der Boden im Schlafzimmer ist kühl wie immer, du angelst mit den Zehen nach den dicken Socken, und ihr geht gemeinsam die Treppe hinunter, er voran, du mit einer Hand an seinem Rücken. Unten macht er nur das Licht in der Küche an. Die Kaffeemaschine gluckert für dich, er trinkt sein Glas Wasser im Stehen, wie jeden Morgen, und sucht den Snack für die Bahn zusammen.
-
-Für ein paar Minuten steht ihr nebeneinander an der Arbeitsplatte und sagt fast nichts. Das Haus schläft noch. Nur die Lüftung rauscht in den Wänden, und draußen fährt ein Auto vorbei, dessen Fahrer auch schon wach sein muss.
+Draußen ist es stockdunkel. Ihr geht gemeinsam die Treppe hinunter, er voran, du mit einer Hand an seinem Rücken. Die Kaffeemaschine gluckert, er sucht den Snack für die Bahn, du holst eine Tasse, und für ein paar Minuten steht ihr nebeneinander an der Arbeitsplatte und sagt fast nichts. Das Haus schläft noch. Nur die Lüftung rauscht in den Wänden.
 
 „Das ist ziemlich schön“, sagt er irgendwann leise.
 
@@ -311,9 +28,171 @@ Für ein paar Minuten steht ihr nebeneinander an der Arbeitsplatte und sagt fast
 
 Du siehst ihm zu, wie er sich für die Woche zusammensetzt, Stück für Stück: Schal, Mantel, Schlüssel, der Snack in der Tasche. Du hast das zu selten gesehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
 
-Um Viertel nach fünf stehst du mit ihm im Flur. Er schultert den Rucksack, und du lehnst dich mit verschränkten Armen an die Wand.
+Im Flur gibt er dir den Abschiedskuss, aber danach bleibt seine Hand noch einen Moment an deiner Wange liegen. „Heute Abend bist du dran“, sagt er. „Das habe ich schon am Freitag beschlossen.“
 
-„Bis nachher“, sagt er.
+„Was heißt das?“
+
+„Dass ich nichts vorbereitet habe. Nur Zeit.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Und die gehört dir.“
+
+Dann geht er. Du hörst das Auto starten und das Knirschen auf der Einfahrt. Seine Bettseite ist noch warm, und du legst dich genau in die Mulde, die er hinterlassen hat. Es riecht nach ihm, nach Schlaf und Seife. Als dein Wecker um halb sieben klingelt, hast du zum ersten Mal seit Wochen geschlafen wie jemand, der nicht auf etwas wartet.
+
+Die Große weckst du allein, ohne Kitzelmonster. „Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
+
+„Seit einer Stunde.“
+
+„Montag“, sagt sie mit der Verachtung einer Frau, die den Wochenplan der Familie genau kennt. „Montag und Freitag sind doof.“
+
+„Und Samstag?“
+
+„Samstag ist super.“
+
+Vor dem Schultor will sie einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, dass der Ranzen bei jedem Schritt wippt.
+
+Um zwanzig nach sieben ruft es von oben: „Mama! Mama da?“ Die Kleine steht im Bett, mit beiden Händen an der Kante, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen. „Papa?“
+
+„Papa ist im Zug. Tut tut.“
+
+„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das dir die Nase an den Hals drückt.
+
+Der Vormittag gehört euch beiden. {{w:d7_runde_h}}
+
+Nach einer gefühlten Ewigkeit {{w:d7_ewigkeit}} kehrt ihr wieder nach Hause zurück. Es war nur eine kleine Runde durchs Dorf, ein kurzer Abstecher auf den Feldweg, weil {{w:d7_abstecher}}.
+
+„Mama Kuss“, stellt die Kleine fest. „Papa auch Kuss?“
+
+„Heute Abend. Wenn er da ist.“
+
+„Papa da“, sagt sie, als sei das eine Abmachung, und beißt in ihr Mürbchen.
+
+Mittags schläft sie, mit Pupi im Arm. Du schließt die Tür bis auf einen Spalt. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden. Du hast zwei Stunden und eine ganze Liste von Dingen, die du tun könntest: die Wäsche, die Spülmaschine, das Geschenk für die Schulfeier. Stattdessen machst du dir einen Tee und setzt dich an die Küchentheke.
+
+Heute Abend, hat er gesagt, bist du dran. Du weißt nicht, was das bedeutet, aber du fühlst dich seit dem Aufwachen anders, leichter und zugleich aufmerksamer, so wie man nach einem langen Schlaf sieht, was im Zimmer eigentlich alles steht.
+
+Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, ohne richtig hinzusehen: das Sofa mit der grauen Wolldecke, der Esstisch, der Baum in der Ecke, der noch dunkel ist und nach Harz riecht, die Garderobe, die Treppe, deren schmale Stufen jeden Abend unter seinen Schritten knarren. Du stellst dir vor, wie es aussähe, wenn man es mit anderen Augen betrachtete. Nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände. Als etwas, das man erkunden könnte.
+
+Und dann musst du lachen, ganz leise, allein in der Küche, weil dir klar wird, dass du gerade eine Art Inventur machst. Das Bett, ja. Das Sofa, natürlich, wenn auch selten. Die Dusche, auch schon mal. Bei manchen Räumen kannst du sofort Nein sagen, aus ganz praktischen Gründen, und bei anderen spürst du einen kleinen, unerwarteten Stich im Bauch, so wie bei einer Idee, die man sich gerade erst erlaubt. Du beschließt, dich nicht zu entscheiden. Noch nicht.
+
+Um zwanzig vor drei vibriert dein Handy. Ein Foto von ihm: Schreibtisch, Bildschirm, ein halb gegessenes Brötchen. Darunter: „Mittagspause. Ich denke seit sechs Uhr an eine Frau in Socken, die um fünf Uhr Frühstück gemacht hat.“
+
+Du tippst: „Und? Wie weit bist du mit dem Denken?“
+
+„Ich bin noch nicht fertig.“ Dahinter das Kuss-Emoji, das ihr euch fast immer schickt.
+
+„Ich auch nicht.“
+
+„Gut. Dann haben wir beide etwas für heute Abend.“
+
+Um Punkt fünfzehn Uhr holst du die Große ab. Sie klettert auf die Rückbank und erzählt vom Weihnachtsbaum des Hausmeisters im Foyer, der viel kleiner ist als eurer. „Nee, das ist gut. Unserer ist besser.“ Dann beugt sie sich vor. „Mama, du summst.“
+
+„Tue ich nicht.“
+
+„Doch. Seit wir losgefahren sind. Du summst dasselbe Lied wie Papa.“
+
+Du hörst auf zu summen. Du fährst sehr konzentriert die Straße entlang.
+
+Der Nachmittag zieht sich dunkel und warm. Die Große macht Hausaufgaben mit der Zunge im Mundwinkel, die Kleine sortiert Bauklötze nach Regeln, die nur sie kennt, und du machst Kartoffelauflauf mit viel zu viel Käse. Gegen vier ist es draußen so dunkel, dass das Küchenfenster nur noch dein Spiegelbild zeigt, und die Lichterketten der Nachbarn {{w:d7_inseln}}.
+
+Um halb fünf hörst du den Schlüssel.
+
+Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Schulter, {{w:d7_haare}}. Er sieht müde aus, wie jeden Montag, aber etwas in seinem Gesicht verändert sich, als er dich sieht. Die Kleine ist schon unterwegs.
+
+„Papa da! Papa da!“
+
+„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
+
+{{w:d7_papa}}
+
+„Genau.“
+
+Er sieht dabei über ihren Kopf hinweg zu dir, wie jemand, der den ganzen Tag unterwegs war und endlich angekommen ist. Du nimmst ihm den Rucksack ab und legst eine Hand flach auf seine Brust, {{w:d7_mantel}}.
+
+„Hallo“, sagst du leise.
+
+„Hallo.“ Er lehnt für einen Moment die Stirn gegen deine. „Das war ein langer Montag. Ich habe um fünf Uhr gefrühstückt, mit einer Frau in Socken. Das ist das Einzige, woran ich mich erinnere.“
+
+„Das reicht.“
+
+„Ja“, sagt er. „Das reicht.“
+
+Beim Abendessen erzählt die Große von einem Jungen, der Recht haben will, obwohl er keines hat, und die Kleine isst mit den Fingern. Unter dem Tisch stellt er seinen Fuß neben deinen, ganz leicht, nur damit du weißt, dass er da ist. Es ist die einzige Berührung, und sie reicht.
+
+Um neunzehn Uhr folgt er der Kleinen nach oben. Es dauert länger als sonst, und du denkst, dass er vielleicht kurz neben ihrem Bett sitzt, mit der Hand auf ihrem Rücken, und sich ausruht, ohne dass es jemand merkt.
+
+Die Große darf noch „Baum gucken“. Er schaltet die Lichterkette an, das Wohnzimmer wird zu einem warmen, gelben Raum, und die Große liegt in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß. „Der riecht nach Weihnachten“, sagt sie nach einer Weile. „Noch siebzehn Tage. Mama, bleibt der Baum bis nach Weihnachten?“
+
+„Bis nach Neujahr.“
+
+„Gut.“ Sie schließt die Augen, und ihr Atem wird tiefer.
+
+Er lehnt an der Zimmerecke und sieht euch an, mit so viel Wärme im Blick, dass du kurz wegsehen musst. Dann setzt er sich auf die Sofaecke gegenüber und schließt die Augen. Für ein paar Minuten ist es das Schönste, was du dir vorstellen kannst.
+
+Um zwanzig Uhr bringt ihr die Große nach oben, die längst eingeschlafen ist, die Decke wie einen Umhang um die Schultern. Im Flur lehnt er sich mit dem Rücken an die Wand und lässt den Kopf zurücksinken.
+
+„Ich bin ziemlich leer“, sagt er leise. „Ich wollte heute Abend etwas für dich tun.“
+
+„Das hast du. Du hast mir heute früh gezeigt, dass jemand sich zusammensetzt wie ein Rucksack, damit ich zu Hause im Warmen sein kann.“
+
+Er öffnet die Augen. „Das ist ein ziemlich genauer Satz.“
+
+„Ich habe lange darüber nachgedacht.“ Du stellst dich vor ihn und legst die Hände auf seine Brust. „Ich wollte, dass du weißt, dass ich es sehe. Jeden Montag und jeden Freitag. Dass du im Dunkeln gehst, damit wir hier alles haben, was wir haben.“
+
+Seine Augen glänzen, ganz leicht, im Halbdunkel des Flurs. Dann zieht er dich fest an sich. „Danke“, sagt er. Mehr nicht. Ihr steht so im Flur, eine Minute, vielleicht zehn, und aus den Kinderzimmern kommt kein Laut.
+
+„Du hast gesagt, die Zeit gehört mir“, sagst du dann, an seiner Brust. „Heute Abend.“
+
+„Das habe ich gesagt.“
+
+„Dann möchte ich sie nehmen. Ohne Umwege.“
+
+Er sieht dich an, und etwas in seinem Gesicht wird ganz wach, trotz der Müdigkeit. „Ohne Umwege“, wiederholt er leise. „Der Beutel liegt im Bett. Ich habe ihn heute früh dort hingelegt, bevor ich ging. Er wartet seit fünfzehn Stunden.“
+
+Er nimmt deine Hand und geht mit dir ins Schlafzimmer und lässt die Tür hinter euch ins Schloss gleiten, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Socken, und von unten zieht ganz schwach der Duft nach Tanne herauf. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
+
+Er setzt sich auf die Bettkante und zieht dich zwischen seine Knie, sodass er zu dir aufsieht. „Du bist ganz anders heute“, sagt er. „Ruhiger. Und wacher. Beides gleichzeitig. Das gefällt mir sehr.“
+
+„Ich habe in deiner Bettseite geschlafen.“
+
+„Das habe ich mir fast gedacht.“ Er küsst dir die Hand, die du ihm an die Wange legst. „Zieh die Karte. Ich bin da.“
+
+Du greifst nach dem Beutel und spürst darunter die festen Kanten der Karten. Seine Hände liegen an deiner Taille, und seine Wärme ist das Erste und das Letzte, was du fühlst.
+
+Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
+    } else if (vibe === 'naehe') {
+        return `Der siebte Dezember beginnt um fünf Uhr, mit einem Wecker, den du eigentlich nicht hören müsstest.
+
+Es ist Montag, dein freier Tag, und du hast gesagt, dass du mit ihm aufstehst. Er hat gelacht und es nicht geglaubt. Jetzt klingelt sein Handy, er tastet danach, und als er sich aufsetzt, liegst du schon mit offenen Augen neben ihm.
+
+„Du bist wach“, flüstert er.
+
+„Ich habe etwas versprochen.“
+
+„Das war nicht ernst gemeint.“
+
+„Ich meine alles ernst. Vor allem Wetten.“
+
+„Wir haben keine Wette.“
+
+„Noch nicht.“
+
+Er gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm. Du hältst seinen Kragen einen Moment fest, damit er einen Atemzug länger bleibt.
+
+„Das war nicht Routine“, murmelt er.
+
+„Das war Absicht.“
+
+„Ich mag das nicht, wenn du so früh Absicht hast.“
+
+Draußen ist es stockdunkel. Unten macht er nur das Licht in der Küche an, die Kaffeemaschine gluckert für dich, er trinkt sein Glas Wasser im Stehen und sucht den Snack für die Bahn zusammen. Für ein paar Minuten steht ihr nebeneinander an der Arbeitsplatte und sagt fast nichts. Das Haus schläft noch.
+
+„Das ist ziemlich schön“, sagt er irgendwann leise. „Dass du hier stehst. Um fünf. In Socken.“
+
+„Du stehst jeden Montag um fünf hier. Allein.“
+
+„Eben. Deshalb ist es ja schön.“
+
+Du siehst ihm zu, wie er sich für die Woche zusammensetzt: Schal, Mantel, Schlüssel, der Snack in der Tasche. Du hast das zu selten gesehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
+
+Im Flur schultert er den Rucksack, und du lehnst dich mit verschränkten Armen an die Wand.
 
 „Bis nachher. Du schuldest mir heute Abend etwas.“
 
@@ -325,17 +204,15 @@ Um Viertel nach fünf stehst du mit ihm im Flur. Er schultert den Rucksack, und 
 
 „Das wirst du sehen.“
 
-Er zieht die Augenbrauen hoch, gibt dir den Abschiedskuss, kurz und warm, und flüstert dicht an deinem Ohr: „Du hast diesen Ton. Der Ton, bei dem ich später etwas bereue.“
+Er zieht die Augenbrauen hoch, gibt dir den Abschiedskuss und flüstert dicht an deinem Ohr: „Du hast diesen Ton. Der Ton, bei dem ich später etwas bereue.“
 
 „Du bereust nie etwas.“
 
-„Ich bereue es nur vorher.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. Dann geht er hinaus, und du hörst das Auto starten, das Knirschen auf der Einfahrt, und dann nichts mehr.
+„Ich bereue es nur vorher.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. Dann hörst du das Auto starten und das Knirschen auf der Einfahrt.
 
-Seine Bettseite ist noch warm. Du legst dich genau in die Mulde, die er hinterlassen hat, ziehst die Decke bis ans Kinn und atmest ein. Es riecht nach ihm, nach Schlaf und Seife, und du schließt die Augen, nur für einen Moment. Als dein Wecker um halb sieben klingelt, hast du zum ersten Mal seit Wochen geschlafen wie jemand, der nicht auf etwas wartet.
+Seine Bettseite ist noch warm. Du legst dich genau in die Mulde, die er hinterlassen hat, und atmest ein: Schlaf und Seife. Als dein Wecker um halb sieben klingelt, hast du zum ersten Mal seit Wochen geschlafen wie jemand, der nicht auf etwas wartet.
 
-Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke über dem Kopf und einen Pullover, der kratzt.
-
-„Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
+Die Große weckst du allein, ohne Kitzelmonster. „Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
 
 „Seit einer Stunde.“
 
@@ -345,71 +222,37 @@ Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke üb
 
 „Samstag ist super.“
 
-„Dann hast du ja etwas, worauf du dich freuen kannst.“
+Du schreibst Oma kurz, dass du die Große zur Schule fährst, und sie antwortet mit einem Daumen. Das genügt euch beiden. Vor dem Schultor will die Große einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, dass der Ranzen bei jedem Schritt wippt.
 
-Sie überlegt, spuckt aus und ist offenbar versöhnt. Die Kleine schläft nebenan weiter, ausgestreckt wie ein Seestern, und auf deinem Handy läuft die Babyphone-App, ein ruhiges, gleichmäßiges Atmen. Du schreibst Oma kurz eine Nachricht, dass du die Große zur Schule fährst. Sie antwortet mit einem Daumen. Das genügt euch beiden.
-
-Vor dem Schultor will die Große einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, mit dem Ranzen auf dem Rücken, dass er bei jedem Schritt wippt. Als du zurückkommst und Oma schreibst, dass du wieder da bist, kommt schnell die Antwort:
-
-„Alles ruhig“, sagt sie. „Sie hat einmal geseufzt, sonst nichts.“
-
-„Danke.“
-
-„Gern.“
-
-Mehr wird nicht gesagt, und das ist in Ordnung so. Du gehst in dein Haus zurück, und gerade als du die Jacke aufhängst, ruft es von oben: „Mama! Mama da?“
-
-Du nimmst zwei Stufen auf einmal. Die Kleine steht in ihrem Bett, mit beiden Händen an der Kante, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen.
-
-„Mama da!“
-
-„Mama ist da.“
-
-„Papa?“
+Als du zurück bist, ruft es von oben: „Mama! Mama da?“ Die Kleine steht in ihrem Bett, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen. „Papa?“
 
 „Papa ist im Zug. Tut tut.“
 
-„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das nach Windel und Schlaf riecht und dir die Nase an den Hals drückt.
+„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das dir die Nase an den Hals drückt.
 
 Der Vormittag gehört euch beiden. {{w:d7_runde_n}}
 
-Zu Hause gibt es ein Mürbchen und warme Milch, und du hörst, wie sie beim Kauen vor sich hin brabbelt.
-
-„Mama Kuss“, stellt sie fest.
-
-„Ja, Mama Kuss.“
-
-„Papa auch Kuss?“
+Zu Hause gibt es ein Mürbchen und warme Milch. „Mama Kuss“, stellt sie fest. „Papa auch Kuss?“
 
 „Heute Abend. Wenn er da ist.“
 
 „Papa da“, sagt sie, als sei das eine Abmachung.
 
-Mittags schläft sie, im Bett, mit Pupi im Arm. Du lässt die Tür einen Spalt offen und gehst die Treppe hinunter, das Handy mit der App in der Hand. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden. Du hast zwei Stunden, vielleicht etwas mehr, und eine ganze Liste von Dingen, die du tun könntest. Die Wäsche. Die Spülmaschine. Das Geschenk für die Schulfeier.
+Mittags schläft sie, mit Pupi im Arm. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden. Du hast zwei Stunden und eine Liste von Dingen, die du tun könntest. Stattdessen setzt du dich mit einer Tasse Tee an die Küchentheke.
 
-Stattdessen setzt du dich mit einer Tasse Tee an die Küchentheke.
+Du hast ihm eine Antwort versprochen. Das war ein Impuls, im Halbschlaf entstanden, aber seitdem lässt er dich nicht mehr los. Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, ohne richtig hinzusehen: das Sofa mit der grauen Wolldecke, der Esstisch, die Tür zum Hauswirtschaftsraum, hinter der es nach Waschmittel riecht, die Treppe, deren Stufen jeden Abend unter seinen Schritten knarren. Du siehst das Haus zum ersten Mal nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände.
 
-Du hast ihm eine Antwort versprochen. Das war ein Impuls, im Halbschlaf entstanden, aber seitdem lässt er dich nicht mehr los. Karten, hast du gedacht, ziehst du abends aus einem Beutel. Aber du kannst dich ja schon mal vorbereiten.
-
-Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, ohne richtig hinzusehen. Das Sofa mit der grauen Wolldecke. Der Esstisch, die Kommode im Flur, die Tür zum Hauswirtschaftsraum, hinter der es nach Waschmittel riecht. Die Treppe, die schmalen Stufen, die jeden Abend unter seinen Schritten knarren. Du siehst das Haus zum ersten Mal nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände.
-
-Du musst lachen, ganz leise, allein in der Küche, weil du gerade eine Art Inventur machst. Bei manchen Räumen kannst du sofort Nein sagen, aus ganz praktischen Gründen. Bei anderen spürst du einen kleinen, unerwarteten Stich im Bauch, so wie bei einer Idee, die man sich gerade erst erlaubt.
-
-Du beschließt, dich noch nicht zu entscheiden. Aber du beschließt, ihn warten zu lassen.
+Du musst lachen, ganz leise, weil du gerade eine Art Inventur machst. Bei manchen Räumen kannst du sofort Nein sagen, aus ganz praktischen Gründen. Bei anderen spürst du einen kleinen, unerwarteten Stich im Bauch, so wie bei einer Idee, die man sich gerade erst erlaubt. Du beschließt, ihn warten zu lassen.
 
 Um zehn nach zwölf tippst du: „Ich habe eine Wette für heute Abend.“
 
-Die Antwort kommt nach zwei Minuten, er sitzt vermutlich in der Mittagspause vor seinem Brötchen. „Ich ahne Unheil.“
+„Ich ahne Unheil.“
 
 „Du darfst raten. Wo.“
 
 „Wo was?“
 
-„Das ist die Wette.“
-
-Die Punkte erscheinen, verschwinden, erscheinen wieder. „Das ist eine sehr unfaire Wette.“
-
-„Das ist eine sehr faire Wette. Du hast drei Versuche. Wenn du richtig rätst, bestimmst du, wie der Abend weitergeht. Wenn nicht, bestimme ich.“
+„Das ist die Wette. Du hast drei Versuche. Wenn du richtig rätst, bestimmst du, wie der Abend weitergeht. Wenn nicht, bestimme ich.“
 
 „Und was ist, wenn ich gar nicht rate?“
 
@@ -419,17 +262,11 @@ Die Punkte erscheinen, verschwinden, erscheinen wieder. „Das ist eine sehr unf
 
 „Das ist Strategie.“ Kuss-Emoji.
 
-Er schickt ein Foto: sein Schreibtisch, der Bildschirm, ein halb gegessenes Brötchen, und im Spiegel des Monitors sein Gesicht, ein bisschen verzweifelt, ein bisschen amüsiert. Darunter steht: „Ich fange an zu denken. Das wird ein langer Nachmittag.“
+Er schickt ein Foto: Schreibtisch, Bildschirm, ein halb gegessenes Brötchen, und im Spiegel des Monitors sein Gesicht, ein bisschen verzweifelt, ein bisschen amüsiert. „Ich fange an zu denken. Das wird ein langer Nachmittag.“
 
-„Gut“, schreibst du. „Das ist der Plan.“
+„Gut. Das ist der Plan.“
 
-Um zehn vor drei schreibst du Oma eine kurze Nachricht, dass die Kleine noch schläft und du die Große holst. Sie schickt wieder einen Daumen. Du holst die Große um Punkt fünfzehn Uhr mit dem Auto ab. Der Parkplatz vor der Schule ist ein Ballett aus Daunenjacken und Elterntaxis mit laufenden Motoren, und als die Tür aufgeht und die Kinder wie ein Fluss aus Mützen herausströmen, entdeckt dich die Große sofort und klettert auf die Rückbank.
-
-„Mama, wir haben heute den Weihnachtsbaum vom Hausmeister bekommen. Der steht im Foyer. Er ist viel kleiner als unserer.“
-
-„Das ist schade.“
-
-„Nee, das ist gut. Unserer ist besser.“ Sie schnallt sich an und beugt sich vor. „Mama, du summst.“
+Um Punkt fünfzehn Uhr holst du die Große ab. Sie klettert auf die Rückbank und erzählt vom Weihnachtsbaum des Hausmeisters im Foyer, der viel kleiner ist als eurer. „Nee, das ist gut. Unserer ist besser.“ Dann beugt sie sich vor. „Mama, du summst.“
 
 „Tue ich nicht.“
 
@@ -437,21 +274,13 @@ Um zehn vor drei schreibst du Oma eine kurze Nachricht, dass die Kleine noch sch
 
 Du hörst auf zu summen. Du fährst sehr konzentriert die Straße entlang.
 
-Als ihr nach Hause kommt, ist die Kleine schon wach. Du siehst es an der App, bevor du die Tür aufschließt, und als du hineingehst, steht sie im Flur an Omas Hand, mit roter Wange und platten Haaren, und streckt beide Arme nach dir aus.
-
-„Mama da! Ella auch!“
-
-„Ja, die Ella auch.“
-
-„Papa da?“
+Zu Hause steht die Kleine schon an Omas Hand im Flur, mit roter Wange und platten Haaren, und streckt beide Arme nach dir aus. „Mama da! Papa da?“
 
 „Papa kommt später. Mit dem Zug.“
 
 „Tut tut!“
 
-Oma gibt dir die Kleine, wünscht dir einen schönen Nachmittag und geht zurück in ihr Haus. Es ist ein kurzer, höflicher Wechsel, wie zwischen Menschen, die einander seit Jahren kennen und eingespielt in ihren Abläufen sind. Du bist froh darüber, und ein bisschen traurig. Dann hat die Kleine dir die Nase an den Hals gedrückt, und der Gedanke ist weg.
-
-Der Nachmittag zieht sich dunkel und warm. Die Große macht am Esstisch ihre Hausaufgaben, mit der Zunge im Mundwinkel, die Kleine sortiert Bauklötze nach Regeln, die nur sie kennt, und du machst Kartoffelauflauf mit viel zu viel Käse. Gegen vier ist es draußen so dunkel, dass das Küchenfenster nur noch dein eigenes Spiegelbild zeigt. Dein Handy vibriert.
+Der Nachmittag zieht sich dunkel und warm. Du machst Kartoffelauflauf mit viel zu viel Käse, und gegen vier zeigt das Küchenfenster nur noch dein Spiegelbild. Dein Handy vibriert.
 
 „Erster Tipp“, schreibt er. „Sofa.“
 
@@ -469,15 +298,9 @@ Der Nachmittag zieht sich dunkel und warm. Die Große macht am Esstisch ihre Hau
 
 „Du bist ein Mann, der seit zwanzig Minuten an nichts anderes denkt.“
 
-„Das ist Verleumdung.“ Dahinter das Kuss-Emoji, das ihr euch fast immer am Ende eurer Nachrichten schickt.
+„Das ist Verleumdung.“ Dahinter das Kuss-Emoji.
 
-Du lächelst und legst das Handy weg, mit dem Display nach unten, und schiebst den Auflauf in den Ofen. Die Große sieht von ihren Hausaufgaben auf.
-
-„Mama, du guckst komisch.“
-
-„Ich gucke ganz normal.“
-
-„Nee. Du guckst, als hättest du ein Geheimnis.“
+Die Große sieht von ihren Hausaufgaben auf. „Mama, du guckst, als hättest du ein Geheimnis.“
 
 „Ich habe viele Geheimnisse.“
 
@@ -489,59 +312,39 @@ Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Sch
 
 „Papa da! Papa da!“
 
-„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm mit beiden Händen die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
+„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
 
 {{w:d7_papa}}
 
 „Genau.“
 
-Er sieht dich über den Kopf der Kleinen hinweg an, und es ist kein langer Blick. Aber er hat etwas Herausforderndes darin, das nur du verstehst. Du gehst zu ihm, nimmst ihm den Rucksack ab und flüsterst so leise, dass es die Kinder nicht hören: „Noch ein Versuch.“
+Er sieht dich über ihren Kopf hinweg an, mit etwas Herausforderndem im Blick, das nur du verstehst. Du nimmst ihm den Rucksack ab und flüsterst so leise, dass es die Kinder nicht hören: „Noch ein Versuch.“
 
 „Ich spare ihn mir auf.“
 
 „Das ist schlau.“
 
-„Das ist Taktik.“ Er streift dabei mit den Fingerspitzen deine Hand, kurz, kaum spürbar, und geht dann mit der Kleinen auf dem Arm ins Esszimmer, um sich die Hausaufgaben der Großen zeigen zu lassen.
+„Das ist Taktik.“ Er streift mit den Fingerspitzen deine Hand, kaum spürbar, und geht mit der Kleinen ins Esszimmer.
 
-Das Abendessen ist laut und warm. Die Große erzählt vom Foyerbaum und von einem Jungen, der Recht haben will, obwohl er keines hat, und die Kleine isst Lauch mit den Fingern und nennt ihn „Lau“. Er sagt: „Lauch.“ Sie nickt und sagt: „Lau.“ Unter dem Tisch stellt er seinen Fuß neben deinen, ganz leicht, und du hast den deinen schon dort, bevor er ankommt.
+Beim Abendessen isst die Kleine Lauch mit den Fingern und nennt ihn „Lau“. Er sagt: „Lauch.“ Sie nickt und sagt: „Lau.“ Unter dem Tisch stellt er seinen Fuß neben deinen, und du hast den deinen schon dort, bevor er ankommt.
 
-„Ihr guckt euch so komisch an“, stellt die Große fest.
+„Ihr guckt euch so komisch an“, stellt die Große fest. „Wie bei Wetten.“
 
-„Wir gucken nicht komisch.“
-
-„Doch. Wie bei Wetten.“
-
-„Wir haben eine ganz kleine“, sagt er.
-
-„Um was?“
-
-„Um das Wetter.“
+„Wir haben eine ganz kleine“, sagt er. „Um das Wetter.“
 
 „Das ist langweilig.“
 
 „Eben“, sagt er. „Deshalb muss man sich anstrengen.“
 
-Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Dasselbe Ritual wie jeden Tag. Es dauert heute länger als sonst. Als er herunterkommt, hat er einen müden, zufriedenen Zug um den Mund.
-
-„Sie wollte noch Bobo hören“, sagt er. „Ich habe ihn ihr kurz angemacht. Ich bin schwach.“
+Um neunzehn Uhr bringt er die Kleine ins Bett. Es dauert länger als sonst. „Sie wollte noch Bobo hören“, sagt er, als er herunterkommt. „Ich habe ihn ihr kurz angemacht. Ich bin schwach.“
 
 „Du bist sehr schwach.“
 
 „Gegenüber Kindern. Bei dir bin ich eisern.“
 
-„Das werden wir sehen.“
+Die Große darf noch „Baum gucken“. Er schaltet die Lichterkette an, und das Wohnzimmer wird zu einem warmen, gelben Raum. Die Große liegt in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß. „Der riecht nach Weihnachten. Noch siebzehn Tage“, murmelt sie, gähnt und schläft ein.
 
-Die Große darf bis zwanzig Uhr aufbleiben, und sie hat sich etwas ausgesucht. „Baum gucken“, verkündet sie. Also macht ihr das große Licht aus, und er schaltet die Lichterkette an, und das Wohnzimmer verwandelt sich in einen warmen, gelben Raum, in dem alles weicher aussieht. Die Große liegt eingewickelt in die graue Wolldecke auf dem Sofa, den Kopf auf deinem Schoß, und sagt nach einer Weile leise: „Der riecht echt gut.“
-
-„Ja, das tut er.“
-
-„Der riecht nach Weihnachten.“
-
-„Es ist ja fast Weihnachten.“
-
-„Noch siebzehn Tage.“ Sie gähnt, so ausgiebig, dass man ihr in den Rachen sehen kann. Dann schließt sie die Augen, und du streichst ihr über die Haare und hörst, wie ihr Atem tiefer wird.
-
-Er sitzt auf der anderen Sofaecke, den Kopf zurückgelehnt, und sieht euch an. Das Licht des Baumes liegt auf seinem Gesicht. Er formt mit den Lippen lautlos: „Dritter Tipp.“
+Er sitzt auf der anderen Sofaecke, den Kopf zurückgelehnt, das Licht des Baumes auf dem Gesicht. Er formt lautlos mit den Lippen: „Dritter Tipp.“
 
 Du schüttelst den Kopf.
 
@@ -551,35 +354,17 @@ Du hebst eine Augenbraue und sagst lautlos: „Das war einer.“
 
 Er presst die Lippen aufeinander, damit er nicht lacht, und die Große murmelt im Halbschlaf: „Seid doch leise.“
 
-Um zwanzig Uhr bringt ihr sie nach oben. Sie ist längst eingeschlafen, mit der Decke wie einen Umhang um die Schultern. Du gehst hinter ihm, eine Hand an seinem Rücken, und schlägst im Kinderzimmer die Decke zurück. Sie legt sich hinein, sie murmelt etwas von Tannenbäumen und dreht sich zur Wand. Du deckst sie zu, er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus.
+Um zwanzig Uhr bringt ihr sie nach oben, die Decke wie einen Umhang um die Schultern. Im Flur lehnt er sich mit dem Rücken an die Wand und lässt den Kopf zurücksinken.
 
-Dann lehnt er sich mit dem Rücken an die Wand und lässt den Kopf zurücksinken.
-
-„Ich habe verloren“, sagt er leise.
-
-„Du hast drei Tipps gehabt.“
-
-„Drei Tipps, drei Fehler. Ich gebe auf.“
+„Ich habe verloren“, sagt er leise. „Drei Tipps, drei Fehler. Ich gebe auf.“
 
 „Das ist unrühmlich.“
 
-„Das ist realistisch.“ Er sieht dich an, und das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Also bestimmst du. Ich habe es ja angenommen.“
+„Das ist realistisch.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Also bestimmst du. Und jetzt? Sag mir, wohin.“
 
-„Das habe ich dir gleich gesagt.“
+„Nicht sagen. Zeigen.“ Du nimmst seine Hand. „Aber erst die Karte. Ich möchte, dass sie mitentscheidet.“
 
-„Ich war zu stolz.“
-
-„Das bist du immer.“
-
-„Ich weiß.“ Er stößt sich von der Wand ab und kommt einen Schritt näher, so nah, dass du seinen Atem spüren kannst. „Und jetzt? Sag mir, wohin.“
-
-„Nicht sagen. Zeigen.“ Du nimmst seine Hand. „Aber erst die Karte.“
-
-„Die Karte?“
-
-„Ich möchte, dass sie mitentscheidet.“
-
-Er hebt eine Augenbraue. „Du überlässt das Schicksal einem Beutel?“
+„Du überlässt das Schicksal einem Beutel?“
 
 „Ich überlasse es uns beiden. Und dem Beutel.“
 
@@ -587,15 +372,13 @@ Er hebt eine Augenbraue. „Du überlässt das Schicksal einem Beutel?“
 
 „Das klingt wie eine Frau, die sie gemacht hat.“
 
-Er lacht leise, an deiner Stirn, und für einen Moment lehnt er seine gegen deine. Dann fragt er, ganz ruhig: „Ohne Umwege?“
+Er lacht leise, an deiner Stirn. Dann fragt er, ganz ruhig: „Ohne Umwege?“
 
 „Ohne Umwege.“
 
-„Das habe ich gehört.“
+Er geht mit dir ins Schlafzimmer und lässt die Tür hinter euch ins Schloss gleiten, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Socken, und von unten zieht ganz schwach der Duft nach Tanne herauf. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
 
-Er nimmt deine Hand und geht mit dir ins Schlafzimmer, Schritt für Schritt, die Lüftung im Rücken, den Flur vor euch im Halbdunkel. Im Schlafzimmer lässt er die Tür hinter euch ins Schloss gleiten, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, und das Laminat ist kühl unter deinen Socken. Der Raum riecht nach euch und, ganz schwach, nach Tanne, die von unten heraufzieht. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
-
-Er bleibt vor dir stehen und sieht dich an, lange, ohne Eile, mit dem Blick eines Mannes, der den ganzen Tag auf etwas gewartet hat und es nicht mehr verbergen will.
+Er sieht dich an, lange, ohne Eile, mit dem Blick eines Mannes, der den ganzen Tag auf etwas gewartet hat und es nicht mehr verbergen will.
 
 „Du hast mich warten lassen“, sagt er.
 
@@ -603,13 +386,9 @@ Er bleibt vor dir stehen und sieht dich an, lange, ohne Eile, mit dem Blick eine
 
 „Das ist dasselbe.“
 
-„Nein. Das eine tut weh, das andere macht Appetit.“
+„Nein. Das eine tut weh, das andere macht Appetit. Und du hast heute Appetit bekommen.“
 
-„Und?“
-
-„Und“, sagst du, „du hast heute Appetit bekommen.“
-
-Er sagt nichts. Sein Daumen reibt langsam über den Stoff seiner Hose. Du gehst zum Bett, nimmst den Beutel zwischen den Kissen hervor und hältst ihn in beiden Händen. Er ist weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten.
+Du nimmst den Beutel zwischen den Kissen hervor. Er ist weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten.
 
 „Zieh“, sagt er leise. „Aber ich warne dich: Ich habe heute den ganzen Tag verloren. Das macht mich gefährlicher, als ich aussehe.“
 
@@ -619,24 +398,21 @@ Er sagt nichts. Sein Daumen reibt langsam über den Stoff seiner Hose. Du gehst 
 
 „Der zweite wäre, dir das zu glauben.“
 
-Er lacht, kurz und atemlos, und für einen Moment steht ihr nur da und seht euch an, mit dem Beutel zwischen euch, wie zwei Menschen, die gleich etwas tun werden, das keiner von beiden mehr aufhalten will.
+Er lacht, kurz und atemlos, und für einen Moment steht ihr nur da, mit dem Beutel zwischen euch, wie zwei Menschen, die gleich etwas tun werden, das keiner von beiden mehr aufhalten will.
 
-Du holst tief Luft. Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
-
+Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
     } else {
         return `Der siebte Dezember beginnt mit einem Satz auf einem Spiegel.
 
-Es ist halb sieben, dein Wecker klingelt in ein dunkles Schlafzimmer, und seine Bettseite ist schon kühl. Er ist seit zwanzig nach fünf unterwegs, wie jeden Montag. Du hast nichts davon gehört, weil du so tief geschlafen hast, wie man es nur an einem freien Tag tut. Der Boden ist kühl wie immer. Du angelst mit den Zehen nach den dicken Socken und gehst in die Ankleide, um dir einen Pullover zu holen.
+Es ist halb sieben, dein Wecker klingelt in ein dunkles Schlafzimmer, und seine Bettseite ist schon kühl. Er ist seit zwanzig nach fünf unterwegs, wie jeden Montag. Du hast nichts davon gehört, weil du so tief geschlafen hast, wie man es nur an einem freien Tag tut. Du angelst mit den Zehen nach den dicken Socken und gehst in die Ankleide, um dir einen Pullover zu holen.
 
 Im Spiegel steht etwas, quer über deinem eigenen Gesicht, in blauer Schrift, die aussieht, als hätte sie es eilig. Es ist der Fensterstift der Großen, und du erkennst die Handschrift, bevor du den ersten Satz gelesen hast.
 
 „Heute Abend führe ich. Eine einzige Sache entscheidest du: einen Ort im Haus. Nicht das Schlafzimmer. Sag es niemandem, auch mir nicht. Wisch das hier ab, bevor die Große es sehen kann. Aber vergiss es nicht.“
 
-Du liest es zweimal. Dann stehst du eine ganze Weile da, den Pullover in der Hand, und merkst, dass dein Herz schon jetzt schneller schlägt, als es um diese Uhrzeit sollte. Du wischst die Schrift mit dem Ärmel weg, Buchstabe für Buchstabe, und die blauen Streifen bleiben auf dem Glas wie ein Geheimnis, das nicht ganz verschwinden will.
+Du liest es zweimal. Dein Herz schlägt schon jetzt schneller, als es um diese Uhrzeit sollte. Du wischst die Schrift mit dem Ärmel weg, Buchstabe für Buchstabe, und die blauen Streifen bleiben auf dem Glas wie ein Geheimnis, das nicht ganz verschwinden will.
 
-Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke über dem Kopf und einen Pullover, der kratzt.
-
-„Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
+Die Große weckst du allein, ohne Kitzelmonster. „Ist Papa schon weg?“, fragt sie mit der Zahnbürste im Mund.
 
 „Seit einer Stunde.“
 
@@ -646,53 +422,33 @@ Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke üb
 
 „Samstag ist super.“
 
-Sie überlegt, spuckt aus und ist offenbar versöhnt. Die Kleine schläft nebenan weiter, ausgestreckt wie ein Seestern, und auf deinem Handy läuft die Babyphone-App, ein ruhiges, gleichmäßiges Atmen. Du schreibst Oma kurz, dass du die Große zur Schule bringst. Sie antwortet mit einem Daumen. Das genügt euch beiden.
+Vor dem Schultor will sie einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, dass der Ranzen bei jedem Schritt wippt. Zurück im Haus ruft es von oben: „Mama! Mama da?“
 
-Vor dem Schultor will die Große einen zweiten Abschiedskuss, den sie sich selbst genehmigt, und rennt dann los, mit dem Ranzen auf dem Rücken, dass er bei jedem Schritt wippt. Als du zurückkommst und Oma schreibst, dass du wieder da bist, kommt eine kurze Rückmeldung.
-
-„Alles ruhig“, sagt sie. „Sie hat einmal geseufzt.“
-
-„Danke.“
-
-„Gern.“
-
-Mehr wird nicht gesagt, und das ist in Ordnung so. Du gehst in dein Haus zurück, und gerade als du die Jacke aufhängst, ruft es von oben: „Mama! Mama da?“
-
-Du nimmst zwei Stufen auf einmal. Die Kleine steht in ihrem Bett, mit beiden Händen an der Kante, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen.
-
-„Mama da!“
-
-„Mama ist da.“
-
-„Papa?“
+Die Kleine steht in ihrem Bett, die Haare in alle Richtungen, und strahlt dich an, als hättest du sie wochenlang nicht gesehen. „Papa?“
 
 „Papa ist im Zug. Tut tut.“
 
-„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das nach Schlaf riecht und dir die Nase an den Hals drückt.
+„Tut tut“, bestätigt sie ernst und lässt sich hochheben, dieses warme, schwere, verschlafene Bündel, das dir die Nase an den Hals drückt.
 
 {{w:d7_runde_f}}
 
-In Wahrheit läufst du mit deinen Gedanken durch das Haus. Du tust es nicht, weil du es dir vorgenommen hast. Der Spiegel hat es dir aufgetragen, und der Satz läuft in dir mit, wie ein Lied. Ein Ort im Haus. Nicht das Schlafzimmer. Du gehst Zimmer für Zimmer durch und merkst, dass du nicht nach dem Praktischen suchst, sondern nach dem, was dich nervös macht. Bei manchen Orten kannst du sofort Nein sagen. Bei anderen bekommst du einen kleinen, unerwarteten Stich im Bauch.
+In Wahrheit läufst du mit deinen Gedanken durch das Haus. Der Spiegel hat es dir aufgetragen, und der Satz läuft in dir mit, wie ein Lied. Ein Ort im Haus. Nicht das Schlafzimmer. Du gehst Zimmer für Zimmer durch und merkst, dass du nicht nach dem Praktischen suchst, sondern nach dem, was dich nervös macht. Bei manchen Orten kannst du sofort Nein sagen. Bei anderen bekommst du einen kleinen, unerwarteten Stich im Bauch.
 
-{{w:d7_see}} Du lachst, und für einen Moment bist du nur eine Frau mit einer Zweijährigen {{w:d7_feldweg}}. Dann fällt dir der Satz wieder ein, und du spürst, wie dir von den Wangen abwärts die Wärme in den Körper sinkt.
+{{w:d7_see}} Du lachst, und für einen Moment bist du nur eine Frau mit einer Zweijährigen {{w:d7_feldweg}}. Dann fällt dir der Satz wieder ein, und die Wärme sinkt dir von den Wangen abwärts in den Körper.
 
-Zu Hause gibt es ein Mürbchen und warme Milch, und du hörst, wie die Kleine beim Kauen vor sich hin brabbelt. Mittags schläft sie, im Bett, mit Pupi im Arm. Du lässt die Tür einen Spalt offen und gehst mit dem Handy in der Hand die Treppe hinunter. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden.
+Mittags schläft die Kleine, mit Pupi im Arm. Du lässt die Tür einen Spalt offen und gehst mit dem Handy die Treppe hinunter. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden.
 
-Um zehn nach zwölf vibriert das Handy.
+Um zehn nach zwölf vibriert das Handy. „Hast du entschieden?“
 
-„Hast du entschieden?“
-
-Du siehst eine Weile auf die Frage. Dann tippst du: „Ja.“
+Du tippst: „Ja.“
 
 „Lüg nicht.“
 
 „Noch nicht ganz.“
 
-„Gut. Ehrlichkeit ist erlaubt. Lügen nicht.“ Dahinter das Kuss-Emoji, das ihr euch fast immer am Ende eurer Nachrichten schickt.
+„Gut. Ehrlichkeit ist erlaubt. Lügen nicht.“ Dahinter das Kuss-Emoji, das ihr euch fast immer schickt.
 
-Du legst das Handy mit dem Display nach unten auf die Küchentheke. Es dauert keine Minute, bis es wieder vibriert.
-
-„Noch etwas. Du suchst dir den Ort selbst aus, aber du verrätst ihn niemandem. Auch nicht, wenn ich frage.“
+Du legst das Handy mit dem Display nach unten auf die Küchentheke. Es dauert keine Minute, bis es wieder vibriert. „Du suchst dir den Ort selbst aus, aber du verrätst ihn niemandem. Auch nicht, wenn ich frage.“
 
 „Du fragst doch schon.“
 
@@ -700,19 +456,13 @@ Du legst das Handy mit dem Display nach unten auf die Küchentheke. Es dauert ke
 
 „Ich halte mich daran.“
 
-„Das ist die Antwort, die ich hören wollte.“ Kuss-Emoji.
+„Das ist die Antwort, die ich hören wollte.“
 
-Du stehst da und merkst, dass dir gleichzeitig heiß und kalt ist, und dass es ein Gefühl ist, das du seit Langem nicht mehr hattest: Du darfst entscheiden, aber nicht darüber reden. Du darfst wählen, und er führt. Es ist verrückt, wie sehr dich das beruhigt.
+Dir ist gleichzeitig heiß und kalt, und es ist ein Gefühl, das du lange nicht hattest: Du darfst entscheiden, aber nicht darüber reden. Du darfst wählen, und er führt. Es ist verrückt, wie sehr dich das beruhigt.
 
-Um zehn vor drei schreibst du Oma, dass die Kleine noch schläft und du die Große holst. Sie schickt wieder einen Daumen. Die Kleine ist inzwischen aufgewacht, und als du das auf der App siehst, nimmst du sie einfach mit. Sie sitzt hinten in ihrem Sitz, Pupi im Arm, und erklärt {{w:d7_scheibe}} etwas, das nur sie versteht.
+Um zehn vor drei nimmst du die Kleine, die inzwischen aufgewacht ist, einfach mit zur Schule. Sie sitzt hinten in ihrem Sitz, Pupi im Arm, und erklärt {{w:d7_scheibe}} etwas, das nur sie versteht.
 
-Um Punkt fünfzehn Uhr steht ihr vor der Schule, im Ballett aus Daunenjacken und Elterntaxis. Die Tür geht auf, die Kinder strömen heraus wie ein Fluss aus Mützen, und die Große entdeckt dich sofort und klettert auf die Rückbank.
-
-„Mama, wir haben heute den Weihnachtsbaum vom Hausmeister bekommen. Der steht im Foyer. Er ist viel kleiner als unserer.“
-
-„Das ist schade.“
-
-„Nee, das ist gut. Unserer ist besser.“ Sie schnallt sich an und beugt sich vor. „Mama, du summst.“
+Um Punkt fünfzehn Uhr strömen die Kinder aus der Tür wie ein Fluss aus Mützen, und die Große klettert auf die Rückbank. „Mama, wir haben heute den Weihnachtsbaum vom Hausmeister bekommen. Er ist viel kleiner als unserer. Nee, das ist gut. Unserer ist besser.“ Sie beugt sich vor. „Mama, du summst.“
 
 „Tue ich nicht.“
 
@@ -726,7 +476,7 @@ Du hörst auf zu summen. Du fährst sehr konzentriert die Straße entlang.
 
 „Tut tut!“
 
-Der Nachmittag zieht sich dunkel und warm. Die Große macht am Esstisch ihre Hausaufgaben, mit der Zunge im Mundwinkel. Die Kleine sortiert Bauklötze nach Regeln, die nur sie kennt. Du machst Kartoffelauflauf mit viel zu viel Käse, und das Küchenfenster zeigt gegen vier nur noch dein eigenes Spiegelbild. Immer wieder gehst du in Gedanken durch das Haus, und immer wieder landest du an derselben Stelle, bei einem Ort, der dir erst gar nicht in den Sinn kam und jetzt nicht mehr loslässt. Du beschließt, ihn zu nehmen. Du bist so aufgeregt, dass du dich beim Käsereiben beinahe in den Finger schneidest.
+Der Nachmittag zieht sich dunkel und warm. Du machst Kartoffelauflauf mit viel zu viel Käse, und das Küchenfenster zeigt gegen vier nur noch dein Spiegelbild. Immer wieder gehst du in Gedanken durch das Haus, und immer wieder landest du bei einem Ort, der dir erst gar nicht in den Sinn kam und jetzt nicht mehr loslässt. Du beschließt, ihn zu nehmen. Du bist so aufgeregt, dass du dich beim Käsereiben beinahe in den Finger schneidest.
 
 Um halb fünf hörst du den Schlüssel.
 
@@ -734,73 +484,49 @@ Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Sch
 
 „Papa da! Papa da!“
 
-„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm mit beiden Händen die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
+„Da bin ich.“ Er hebt sie hoch, ohne den Rucksack abzusetzen, und lässt zu, dass sie ihm die Mütze vom Kopf zieht. „Hallo, kleine Maus.“
 
 {{w:d7_papa}}
 
 „Genau.“
 
-Die Große ruft aus dem Esszimmer, dass sie ihre Hausaufgaben fertig hat, und er sagt: „Gleich.“ Er sieht dich über den Kopf der Kleinen hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Du spürst ihn bis in die Zehen. Dann kommt er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
+Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Dann kommt er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
 
 „Und?“, sagt er, so leise, dass es keiner hört.
 
 „Ich habe entschieden.“
 
-„Gut.“ Mehr nicht. Er nimmt die Hand weg und geht mit der Kleinen auf dem Arm ins Esszimmer.
+„Gut.“ Mehr nicht. Er nimmt die Hand weg und geht mit der Kleinen ins Esszimmer.
 
-Das Abendessen ist laut und warm. Die Große erzählt vom Foyerbaum und von einem Jungen, der Recht haben will, obwohl er keines hat. Die Kleine isst mit den Fingern. Du siehst ihm zu, wie er langsam isst, mit der Müdigkeit eines Mannes, der um fünf Uhr aufgestanden ist, und wie er dabei nicht ein einziges Mal in deine Richtung schaut. Er ist so konsequent damit, dass es dich fast wahnsinnig macht.
+Beim Abendessen erzählt die Große vom Foyerbaum, die Kleine isst mit den Fingern, und er schaut nicht ein einziges Mal in deine Richtung. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sagt nichts, er sieht nicht her. Aber der Fuß bleibt, schwer und warm, bis das Brot aufgegessen ist, und dein Löffel ist nicht mehr ganz gerade.
 
-Unter dem Tisch stellt er seinen Fuß gegen deinen. Fest, ruhig, ohne Hast. Er sagt nichts, er sieht nicht her. Aber der Fuß bleibt, schwer und warm, bis das Brot aufgegessen ist, und dein Löffel ist nicht mehr ganz gerade.
+Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große darf noch „Baum gucken“. Er schaltet die Lichterkette an, und das Wohnzimmer wird zu einem warmen, gelben Raum. Sie liegt in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß. „Der riecht nach Weihnachten. Noch siebzehn Tage“, murmelt sie, gähnt und schläft fast ein.
 
-Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Dasselbe Ritual, wie jeden Abend.
+Er sitzt auf der Couchecke gegenüber, ein Bein über dem anderen, und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Du spürst ihn zwischen den Schulterblättern, und in dir zieht sich alles zusammen und weitet sich gleichzeitig.
 
-Die Große darf bis zwanzig Uhr aufbleiben, und sie verkündet, dass sie „Baum gucken“ will. Also schaltet er die Lichterkette an, und das Wohnzimmer verwandelt sich in einen warmen, gelben Raum, in dem alles weicher aussieht. Sie liegt eingewickelt in die graue Wolldecke auf dem Sofa, den Kopf auf deinem Schoß, und sagt nach einer Weile leise: „Der riecht echt gut.“
-
-„Ja, das tut er.“
-
-„Der riecht nach Weihnachten.“
-
-„Es ist ja fast Weihnachten.“
-
-„Noch siebzehn Tage.“ Sie gähnt, so ausgiebig, dass man ihr in den Rachen sehen kann. Dann schließt sie die Augen, und du streichst ihr über die Haare und hörst, wie ihr Atem tiefer wird.
-
-Er sitzt auf der Couchecke gegenüber, schlägt ein Bein über das andere und legt die Hände locker neben sich. Er sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Du spürst ihn zwischen den Schulterblättern, und in dir zieht sich alles zusammen und weitet sich gleichzeitig. Die Große merkt nichts. Sie schläft schon fast.
-
-Um zwanzig Uhr schickt ihr sie nach oben, mit der Decke wie einen Umhang um die Schultern. Du gehst hinter ihm, eine Hand an seinem Rücken, und schlägst im Kinderzimmer die Decke zurück. Sie legt sich hinein, sie murmelt etwas von Tannenbäumen und dreht sich zur Wand. Du deckst sie zu, er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus.
-
-Seine Hand legt sich flach an deinen Rücken. Er beugt sich zu deinem Ohr.
+Um zwanzig Uhr bringt ihr die Große nach oben, die Decke wie einen Umhang um die Schultern. Im Flur legt sich seine Hand flach an deinen Rücken. Er beugt sich zu deinem Ohr.
 
 „Du hast dreißig Minuten“, flüstert er. „Mach, was du willst. Aber um halb neun bist du im Schlafzimmer. Sitzend. Auf dem Bett.“
 
 „Und dann?“
 
-„Das ist eine Frage.“
+„Das ist eine Frage. Dann beantworte ich sie nicht.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Ich sage dir nur, was ich dir heute früh geschrieben habe. Du entscheidest eine Sache. Alles andere gehört mir. Versprich es mir noch einmal.“
 
-„Ich weiß.“
+„Ich entscheide eine Sache. Alles andere gehört dir.“
 
-„Dann beantworte ich sie nicht.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. „Ich sage dir nur, was ich dir heute früh geschrieben habe. Du entscheidest eine Sache. Alles andere gehört mir. Und ich möchte, dass du es mir trotzdem noch einmal versprichst.“
-
-„Ich entscheide eine Sache.“
-
-„Und?“
-
-„Alles andere gehört dir.“
-
-„Gut.“ Seine Lippen streifen dein Ohr, ganz leicht. „Und wenn dir etwas zu viel wird, sagst du es. Laut. Ich höre dann sofort auf. Ohne Fragen.“
+„Gut.“ Seine Lippen streifen dein Ohr. „Und wenn dir etwas zu viel wird, sagst du es. Laut. Ich höre dann sofort auf. Ohne Fragen.“
 
 „Ich sage es.“
 
-„Das war alles, was ich wissen musste.“
+Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst im Flur zurück, mit einem Herzschlag, der so laut ist, dass er die Kinder wecken müsste.
 
-Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst im Flur zurück, mit einem Herzschlag, der so laut ist, dass du sicher bist, er müsste die Kinder wecken.
+Du duschst langsam, mit dem Gesicht im Wasserstrahl. Du suchst dir etwas aus, das du darunter trägst, und merkst, dass du es für ihn tust und nicht für dich. Im Bademantel stehst du vor dem Spiegel in der Ankleide, auf dem immer noch die blauen Streifen von heute früh zu sehen sind, und siehst eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
 
-Du nutzt die dreißig Minuten, ohne zu wissen, wie. Du duschst, langsam, mit dem Gesicht im Wasserstrahl. Du suchst dir etwas aus, das du darunter trägst, und merkst, dass du es für ihn tust und nicht für dich. Du stehst im Bademantel vor dem Spiegel in der Ankleide, auf dem immer noch die blauen Streifen von heute früh zu sehen sind, und siehst dich an. Eine Frau, mit nassen Haaren, zwei Kindern. Und du siehst, wie sie lächelt, langsam, mit einem Blick, den du lange nicht an dir gesehen hast.
-
-Um halb neun sitzt du auf der Bettkante. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, und das Laminat ist kühl unter deinen Füßen. Der Raum riecht nach euch und, ganz schwach, nach Tanne, die von unten heraufzieht. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst ihn an. Du berührst ihn nicht.
+Um halb neun sitzt du auf der Bettkante. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Füßen, und von unten zieht ganz schwach der Duft nach Tanne herauf. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst ihn an. Du berührst ihn nicht.
 
 Um fünf nach halb neun hörst du ihn unten die Lichter ausmachen, die Haustür kontrollieren, dann die Treppe. Er lässt sich Zeit. Er weiß, dass du es hörst.
 
-Er kommt herein, schließt die Tür hinter sich, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Er trägt einen schlichten dunklen Pullover, die Hausschuhe hat er an den Füßen, und die Haare sind noch ein wenig feucht an den Schläfen. Er bleibt vor dir stehen, die Hände locker an den Seiten, und sieht dich an.
+Er schließt die Tür hinter sich, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist, und bleibt vor dir stehen, die Haare noch ein wenig feucht an den Schläfen.
 
 „Du bist fünf Minuten zu spät“, sagst du.
 
@@ -812,33 +538,24 @@ Er kommt herein, schließt die Tür hinter sich, leise, mit einem Klicken, das i
 
 Du schluckst. Er hebt mit zwei Fingern dein Kinn, ganz leicht.
 
-„Du hast heute den ganzen Tag nichts verraten“, sagt er. „Ich habe es gemerkt. Nicht einmal ein Wort, nicht einmal ein Blick.“
+„Du hast heute den ganzen Tag nichts verraten. Nicht einmal einen Blick.“
 
 „Du hast es verboten.“
 
 „Und du hast gehorcht.“ Seine Stimme ist die tiefste, die eine, die nur für dich ist. „Das ist nicht selbstverständlich. Ich nehme es nicht als selbstverständlich.“
 
-Du spürst, wie dir etwas durch den Körper läuft, von den Schultern bis in die Zehen, das nach Erleichterung riecht und nach noch etwas anderem. Er lässt dein Kinn los und tritt einen Schritt zurück. Dann setzt er sich neben dich auf die Bettkante, nicht mitten hinein, sondern so, dass eure Schultern sich berühren und er dich ansehen kann, ohne sich zu drehen. Er legt die Hände auf die Knie, ruhig, aufrecht. Sein Daumen reibt langsam über den Stoff seiner Hose, und du erkennst darin das Einzige, was ihn verrät.
+Dann setzt er sich neben dich auf die Bettkante, so dass sich eure Schultern berühren. Sein Daumen reibt langsam über den Stoff seiner Hose, und du erkennst darin das Einzige, was ihn verrät.
 
-„Ich sage dir jetzt, wie das hier läuft“, sagt er. „Du ziehst gleich eine Karte. Und was darauf steht, geschieht. Du kennst den Ort, den du gewählt hast. Ich kenne ihn nicht. Wenn du die Karte gelesen hast, stehst du auf, nimmst meine Hand und führst mich hin. Ohne ein Wort. Und von dem Moment an, in dem wir dort sind, gehört alles mir.“
+„Ich sage dir jetzt, wie das hier läuft“, sagt er. „Du ziehst gleich eine Karte. Und was darauf steht, geschieht. Wenn du sie gelesen hast, stehst du auf, nimmst meine Hand und führst mich zu dem Ort, den du gewählt hast. Ohne ein Wort. Und von dem Moment an, in dem wir dort sind, gehört alles mir. Das Tempo. Die Reihenfolge. Jede Entscheidung, die danach noch zu treffen ist. Du musst nichts leisten. Du musst nur da sein und spüren. Und wenn dir etwas zu viel wird …“
 
-„Alles?“
+„Sage ich es. Laut.“
 
-„Das Tempo. Die Reihenfolge. Jede Entscheidung, die danach noch zu treffen ist.“ Er sieht dich an, lange, ohne Eile. „Du musst nichts leisten, nichts richtig machen. Du musst nur da sein und spüren. Und wenn dir etwas zu viel wird …“
+„Gut.“ Er legt dir den Beutel in beide Hände, und seine bleiben einen Atemzug lang auf deinen liegen, warm und fest. „Du hast heute den ganzen Tag ein Geheimnis getragen. Jetzt gibst du es mir.“
 
-„Sage ich es.“
-
-„Sag es laut.“
-
-„Ich sage es laut.“
-
-„Gut.“ Er legt dir den Beutel, den er zwischen den Kissen hervorgeholt hat, in beide Hände, und seine bleiben einen Atemzug lang auf deinen liegen, warm und fest. „Du hast heute den ganzen Tag ein Geheimnis getragen. Jetzt gibst du es mir.“
-
-Dein Herz schlägt so, dass du es im Hals fühlst. Der Stoff ist weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten. Du fährst mit den Fingerspitzen darüber, und in dir wird es ganz still und ganz weit.
+Der Stoff ist weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten. In dir wird es ganz still und ganz weit.
 
 „Sieh mich an, wenn du ziehst“, sagt er leise.
 
-Du siehst ihn an. Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:
-`;
+Du siehst ihn an. Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
     }
 };

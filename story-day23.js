@@ -2,109 +2,77 @@ window.getStoryText = function(vibe) {
     if (vibe === 'hingabe') {
         return `Der dreiundzwanzigste Dezember beginnt damit, dass du aus Gewohnheit um sechs Uhr aufwachst und er neben dir liegt, als hätte er sich in den Schlaf zurückgezogen wie in einen warmen Mantel.
 
-Der Boden im Schlafzimmer ist kühl wie immer, das spürst du schon am Luftzug, als du die Decke zurückschlägst. Draußen ist es tiefe Nacht. Er liegt auf dem Bauch, ein Arm unter dem Kissen, der Mund einen Spalt offen, und seine Haare stehen auf der linken Seite ab. Es ist sein erster Urlaubstag, und sein Körper hat es offenbar früher begriffen als sein Kopf, denn er hat den Wecker nicht einmal gestellt. Auch du hast ab heute frei, aber dein Körper weiß es noch nicht.
+Der Boden im Schlafzimmer ist kühl wie immer, das spürst du schon am Luftzug, als du die Decke zurückschlägst. Draußen ist es tiefe Nacht. Er liegt auf dem Bauch, ein Arm unter dem Kissen, der Mund einen Spalt offen, und seine Haare stehen auf der linken Seite ab. Es ist sein erster Urlaubstag, und sein Körper hat es offenbar früher begriffen als sein Kopf, denn er hat den Wecker nicht einmal gestellt.
 
-Du sitzt eine Weile auf der Bettkante und siehst ihm beim Schlafen zu. Es ist lange her, dass du ihn so gesehen hast, ohne Zug, ohne Eile, ohne dass sein Gesicht schon im Schlaf damit rechnet, gleich gebraucht zu werden.
+Du sitzt eine Weile auf der Bettkante und siehst ihm beim Schlafen zu. Es ist lange her, dass du ihn so gesehen hast, ohne Eile, ohne dass sein Gesicht schon im Schlaf damit rechnet, gleich gebraucht zu werden.
 
 „Du starrst“, murmelt er, ohne die Augen zu öffnen.
 
 „Ich schaue.“
 
-„Das ist dasselbe, nur mit mehr Verantwortung.“ Er tastet nach deiner Hand und findet sie. „Bleib liegen, Liebste. Du hast frei, ich habe frei. Ich halte das Bett warm, bis du wiederkommst.“
+„Das ist dasselbe, nur mit mehr Verantwortung.“ Er tastet nach deiner Hand und findet sie. „Bleib liegen, Liebste. Du hast frei, ich habe frei.“
 
-Er zieht dich noch einmal zu sich herunter und gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund. Dann schläft er wieder ein, mit einem Gesichtsausdruck, den du für den Rest des Tages in der Manteltasche mit dir herumträgst.
+Er zieht dich noch einmal zu sich herunter und gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund. Dann schläft er wieder ein, mit einem Gesichtsausdruck, den du für den Rest des Tages mit dir herumträgst.
 
-Unten brennt nur das Licht über der Küchenzeile. Die Kaffeemaschine gluckert für dich, und neben deiner Tasse klebt ein gelber Zettel in seiner eiligen Schrift, den er offenbar gestern Abend noch geschrieben hat: „Ab heute hast du frei. Ich kümmere mich um die Kleine und backe mit der Großen, sobald ich wach bin. Setz dich irgendwohin und lass dich bedienen.“
+Unten brennt nur das Licht über der Küchenzeile. Die Kaffeemaschine gluckert für dich, und neben deiner Tasse klebt ein gelber Zettel in seiner eiligen Schrift: „Ab heute hast du frei. Ich kümmere mich um die Kleine und backe mit der Großen, sobald ich wach bin. Setz dich irgendwohin und lass dich bedienen.“
 
-Du setzt dich mit dem Kaffee ans Fenster und siehst zu, wie draußen die Lichter angehen. An den Gartenzäunen hängen Lichterketten, die die ganze Nacht gebrannt haben, und über den Dächern steht {{w:d23_stern}}. Die Große muss heute nicht geweckt werden. Du schleichst nur kurz in ihr Zimmer und siehst sie schlafen, mit dem Gesicht in der Decke, ein Büschel blonder Haare auf dem Kissen. Ferien, denkst du, und es überkommt dich ein warmes, albernes Glück. Nebenan schläft die Kleine, ausgestreckt wie ein Seestern.
+Du setzt dich mit dem Kaffee ans Fenster und siehst zu, wie draußen die Lichter angehen. An den Gartenzäunen hängen Lichterketten, die die ganze Nacht gebrannt haben, und über den Dächern steht {{w:d23_stern}}. Ferien, denkst du, und es überkommt dich ein warmes, albernes Glück.
 
-Gegen halb neun kommt er mit zerzausten Haaren die Treppe herunter, hält sich am Geländer fest und sieht dich an wie jemand, der nicht weiß, ob er noch träumt. „Fahr einkaufen“, sagt er. „Butter, Puderzucker, Mandarinen, Silberperlen. Ich übernehme die Kinder.“
+Gegen halb neun kommt er mit zerzausten Haaren die Treppe herunter und sieht dich an wie jemand, der nicht weiß, ob er noch träumt. „Fahr einkaufen“, sagt er. „Butter, Puderzucker, Mandarinen, Silberperlen. Ich übernehme die Kinder.“
 
 „Ist das ein Befehl?“
 
 „Das ist Urlaub.“
 
-Der Vormittag gehört den letzten Besorgungen. Du fährst allein in die Stadt, Butter, Puderzucker, Mandarinen, eine Packung Silberperlen, und im Auto läuft etwas Leises. Im Laden stehen alle mit vollen Wagen und dem gleichen leicht gehetzten Lächeln, und du gehörst zum ersten Mal seit Wochen nicht dazu, weil du nirgends mehr hinmusst.
+Der Vormittag gehört den letzten Besorgungen. Du fährst allein in die Stadt, und im Laden stehen alle mit vollen Wagen und dem gleichen leicht gehetzten Lächeln, und du gehörst zum ersten Mal seit Wochen nicht dazu, weil du nirgends mehr hinmusst.
 
-Um zehn vibriert dein Handy. Ein Foto von ihm: die Küche, das Chaos aus Mehl, Butter und Ausstechern, mittendrin die Große mit Schürze und Zuckerguss an der Nase, und im Hintergrund, auf einem Stuhl, die Kleine mit beiden Händen im Teig. Darunter schreibt er: „Wir haben schon zwölf Sterne. Fünf davon sind Kometen.“
+Um zehn vibriert dein Handy. Ein Foto von ihm: die Küche, das Chaos aus Mehl, Butter und Ausstechern, mittendrin die Große mit Zuckerguss an der Nase, und im Hintergrund auf einem Stuhl die Kleine mit beiden Händen im Teig. Darunter schreibt er: „Wir haben schon zwölf Sterne. Fünf davon sind Kometen.“
 
 Du tippst: „Wie viele hat die Kleine gegessen?“
 
 „Roh. Sieben. Ich zähle nicht mit.“ Dahinter das Kuss-Emoji, das ihr euch fast immer am Ende eurer Nachrichten schickt. „Es geht uns allen sehr gut.“
 
-Du legst das Handy auf den Beifahrersitz und siehst eine Weile durch die Windschutzscheibe, ohne loszufahren. Ein Mann schiebt einen vollen Einkaufswagen über den Parkplatz und singt dabei, ohne es zu merken. Du merkst, wie sich die Woche in deinen Schultern löst, Stück für Stück. Der Rest des Jahres ist nur noch ein Atemzug.
+Du legst das Handy auf den Beifahrersitz und siehst eine Weile durch die Windschutzscheibe, ohne loszufahren. Du merkst, wie sich die Woche in deinen Schultern löst, Stück für Stück. Der Rest des Jahres ist nur noch ein Atemzug.
 
-Gegen zwölf hast du alles zusammen und fährst nach Hause. Die Fahrt dauert zehn Minuten, und du fährst langsam. Im Radio läuft etwas Leises, und an der Ampel hältst du neben einem Mann, der in seinem Wagen laut zu einem Weihnachtslied mitsingt, mit geschlossenen Augen, völlig versunken. Du lächelst ihn an, obwohl er es nicht sieht.
-
-Im Flur riecht es nach Vanille und Zimt. Du hängst den Mantel auf und bleibst einen Moment stehen, die Hand an der Garderobe, und hörst dem Haus zu: Kindergeräusche aus der Küche, ein metallisches Klirren, dazu seine tiefe, ruhige Stimme, die gerade etwas über die richtige Dicke von Teig erklärt.
+Im Flur riecht es nach Vanille und Zimt. Du hängst den Mantel auf und hörst dem Haus zu: Kindergeräusche aus der Küche, ein metallisches Klirren, dazu seine tiefe, ruhige Stimme, die gerade etwas über die richtige Dicke von Teig erklärt.
 
 „Mama da!“, ruft die Kleine, kaum dass du in der Tür stehst, und streckt dir beide Hände entgegen, weiß von Mehl bis zu den Ellbogen. „Pätzche! Mama Pätzche!“
 
 „Ich sehe es. Das sind sehr viele.“
 
-„Papa Stern! Pupi Stern!“
-
-„Pupi hat auch einen?“
-
 „Pupi Stern!“, bestätigt sie ernst, und du nimmst sie hoch, mit Mehl und allem, dieses warme, schwere Bündel, das nach Butter und Pupi riecht, und sie legt dir die klebrige Hand an den Hals. „Mama warm.“
 
-Die Große steht auf der Leiter am Küchentresen, die Zunge im Mundwinkel, und setzt mit der Pinzette eines Uhrmachers einzelne Silberperlen auf einen Stern. „Mama, nicht stören. Das ist Präzisionsarbeit.“
+Die Große steht auf der Leiter am Küchentresen, die Zunge im Mundwinkel, und setzt mit der Pinzette eines Uhrmachers einzelne Silberperlen auf einen Stern. „Mama, nicht stören. Das ist Präzisionsarbeit. Du stehst im Licht.“
 
-„Ich störe nicht.“
-
-„Du stehst im Licht.“
-
-„Dann gehe ich aus dem Licht.“
-
-Er steht am Herd, im Pullover mit hochgekrempelten Ärmeln, ein Geschirrtuch über der Schulter, Mehl auf der Wange. Er sieht dich an, und das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. Er kommt zu dir, ohne ein Wort, bleibt vor dir stehen und legt dir die Hand an die Wange, mit dem Daumen auf dem Wangenknochen.
-
-„Das ging schnell“, sagt er leise.
-
-„Der Laden war leer.“
-
-„Das ist der schönste Einkauf des Jahres.“ Er gibt dir einen Kuss auf die Stirn, lang, ohne Eile. „Ich dachte, du freust dich, wenn es hier nach Zuhause riecht.“
+Er steht am Herd, die Ärmel hochgekrempelt, ein Geschirrtuch über der Schulter, Mehl auf der Wange. Er sieht dich an, und das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln. Er kommt zu dir, legt dir die Hand an die Wange und gibt dir einen Kuss auf die Stirn, lang, ohne Eile. „Ich dachte, du freust dich, wenn es hier nach Zuhause riecht.“
 
 „Es riecht nach Zuhause.“
 
 „Dann habe ich alles richtig gemacht.“
 
-Der Nachmittag zerfließt in weichen Stunden. Ihr esst die ersten verbrannten Sterne mit Tee im Wohnzimmer, auf dem Sofa unter der grauen Wolldecke, die Große an deiner einen, die Kleine an deiner anderen Seite. Er sitzt auf der Couchseite gegenüber, die Füße hochgelegt, und sieht euch an. Draußen sinkt das Licht früh, wie immer im Dezember. Die Lichterkette am Baum glimmt. Der Boden unter euren Socken ist kühl, aber hier, unter der Decke, ist es so warm, dass du für einen Moment vergisst, dass überhaupt Winter ist.
+Der Nachmittag zerfließt in weichen Stunden. Ihr esst die ersten verbrannten Sterne mit Tee auf dem Sofa unter der grauen Wolldecke, die Große an deiner einen, die Kleine an deiner anderen Seite. Er sitzt gegenüber, die Füße hochgelegt, und sieht euch an. Draußen sinkt das Licht früh, die Lichterkette am Baum glimmt.
 
-„Mama?“, fragt die Große.
-
-„Ja?“
-
-„Kommt das Christkind morgen wirklich, auch wenn wir es nicht sehen?“
+„Mama?“, fragt die Große. „Kommt das Christkind morgen wirklich, auch wenn wir es nicht sehen?“
 
 „Es kommt immer.“
-
-„Und wenn wir ganz leise sind und aufpassen?“
-
-„Dann kommt es trotzdem. Es ist sehr geschickt.“
 
 „Wie Papa“, sagt sie nach einer Weile nachdenklich, „wenn er leise ist.“
 
 Er hebt eine Augenbraue, sehr unschuldig. „Wann bin ich denn leise?“
 
-„Wenn du nachts die Geschenke versteckst.“
-
-„Das habe ich noch nie getan.“
-
-„Doch. Letztes Jahr hast du den Bauernhof im Schrank versteckt, und ich habe gehört, wie du auf Zehenspitzen gegangen bist.“
+„Wenn du nachts die Geschenke versteckst. Letztes Jahr hast du den Bauernhof im Schrank versteckt, und ich habe gehört, wie du auf Zehenspitzen gegangen bist.“
 
 Er sieht dich an. Du siehst ihn an. Ihr beide beißt euch auf die Lippen. „Das war das Christkind“, sagt er mit großer Würde.
 
 „Das Christkind hat nicht so große Füße“, stellt die Große fest, ohne Groll, und kuschelt sich tiefer in die Decke.
 
-Gegen fünf kommt Oma mit einer Schüssel Mandarinen und Opa, der im Mantel an der Tür stehen bleibt und sich ein wenig verlegen die Handschuhe auszieht. Sie wollen die Geschenke für morgen bringen, in einer großen Tasche, die Opa trägt, als wäre sie aus Glas. Oma bleibt im Flur stehen und sieht dich an, kurz und sachlich.
+Gegen fünf kommt Oma mit einer Schüssel Mandarinen und Opa, der im Mantel an der Tür stehen bleibt. Sie bringen die Geschenke für morgen in einer großen Tasche, die Opa trägt, als wäre sie aus Glas. Oma sieht dich an, kurz und sachlich.
 
-„Ihr habt es gemütlich“, sagt sie.
+„Ihr habt es gemütlich.“
 
 „Ja.“
 
-„Gut so.“ Ein knappes Nicken, der Mundwinkel zuckt. „Dann bis morgen. Und sorgt dafür, dass sie früh schlafen. Sonst traut sich das Christkind nicht ins Haus.“
-
-„Wir geben uns Mühe.“
+„Gut so.“ Ein knappes Nicken, der Mundwinkel zuckt. „Sorgt dafür, dass sie früh schlafen. Sonst traut sich das Christkind nicht ins Haus.“
 
 Sie sieht an dir vorbei zu ihm. „Und du schläfst morgen aus, wenn es geht.“
 
@@ -112,55 +80,23 @@ Sie sieht an dir vorbei zu ihm. „Und du schläfst morgen aus, wenn es geht.“
 
 „Nein“, sagt sie. „Aber der Gedanke ist schön.“
 
-Als Oma und Opa gegangen sind, steht die Tasche mit den Geschenken im Flur, und die Große tippt sie schon mit dem Fuß an, prüfend, wie ein Detektiv. „Das ist ein Buch. Und das ist was Weiches.“ Er fängt ihren Blick ab und sagt ruhig: „Die bleibt bis morgen im Flur. Und du schaust nicht hinein.“
-
-„Und wenn ich ganz leise bin?“
-
-„Dann hört das Christkind dich trotzdem.“
-
-Sie überlegt mit gerunzelter Stirn, mit der Würde einer Gutachterin, und nickt. „Dann stelle ich meinen Engel davor. Als Wache.“
-
 Das Abendessen ist früh und einfach. Unter dem Tisch liegt sein Fuß in Wollsocken neben deinem, ganz leicht, nur so, dass du weißt, dass er da ist. Es ist die einzige Berührung, und sie reicht.
 
-Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Du hörst von unten die allabendliche Frage nach Pupi, dann das tiefe, gleichmäßige Murmeln. Heute dauert es länger. Als er herunterkommt, hat er einen müden, zufriedenen Zug um den Mund. „Sie wollte wissen, ob das Christkind auch Puppen mag.“
-
-„Und?“
-
-„Ich habe gesagt: besonders Puppen.“
-
-Die Große darf heute länger aufbleiben und liegt neben dir unter der grauen Wolldecke, bis ihr der Kopf zur Seite rutscht. Auf dem Weg nach oben murmelt sie: „Heute ist der Tag vor dem Tag.“
-
-„Genau.“
-
-„Dann muss man heute besonders lieb sein.“
+Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr. Du hörst von unten die allabendliche Frage nach Pupi, dann das tiefe, gleichmäßige Murmeln. Die Große liegt später neben dir unter der Wolldecke, bis ihr der Kopf zur Seite rutscht. Auf dem Weg nach oben murmelt sie: „Heute ist der Tag vor dem Tag. Dann muss man heute besonders lieb sein.“
 
 „Ich glaube, das ist heute Abend unsere Aufgabe“, sagt er, und seine Stimme ist ein wenig rau.
 
 Du deckst sie zu, er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Zwei Atemzüge, die sich langsam angleichen.
 
-„Ich habe nichts vorbereitet“, sagt er leise.
-
-„Ich weiß.“
-
-„Das ist ungewöhnlich für mich.“
-
-„Ich weiß auch das.“
-
-„Ich habe in diesem Dezember so viel geplant, so viele Zettel, so viele Abende. Und heute möchte ich einfach nur bei dir sein.“ Er sieht dich an, im Schein der Lichterkette, die von unten heraufschimmert. „Nichts Besonderes. Nur du und ich und ein Haus, das endlich ruhig ist.“
+„Ich habe nichts vorbereitet“, sagt er leise. „Das ist ungewöhnlich für mich. Ich habe in diesem Dezember so viel geplant, so viele Zettel, so viele Abende. Und heute möchte ich einfach nur bei dir sein.“ Er sieht dich an, im Schein der Lichterkette, die von unten heraufschimmert. „Nichts Besonderes. Nur du und ich und ein Haus, das endlich ruhig ist.“
 
 „Das ist besonders genug.“
 
-Er lächelt, das schiefe Lächeln, und nimmt deine Hand.
+Unten ist das Haus still. Die Lüftung atmet leise in den Wänden, und im Wohnzimmer glimmt der Baum. Er kommt aus der Küche mit zwei Bechern Kakao zurück, ein weißer, ein dunkler. Er weiß, wie du ihn gerne trinkst. Du ziehst die Füße unter dich und die Wolldecke über die Knie, und er sinkt neben dich, so nah, dass sein Oberschenkel an deinem liegt.
 
-Unten ist das Haus still. Die Lüftung atmet leise in den Wänden, der Boden unter deinen Socken ist kühl, und im Wohnzimmer glimmt der Baum. Heute Abend ruft niemand mehr. Er geht in die Küche und kommt mit zwei Bechern Kakao zurück, ein weißer, ein dunkler. Er weiß, wie du ihn gerne trinkst. Du setzt dich auf das Sofa, ziehst die Füße unter dich und die graue Wolldecke über die Knie, und er sinkt neben dich, so nah, dass sein Oberschenkel an deinem liegt.
+Er legt den Arm um dich. Du lässt den Kopf an seine Schulter sinken, wie du es seit achtzehn Jahren tust, ohne nachzudenken. Er riecht nach Seife, Butter und Zimt.
 
-Er legt den Arm um dich. Du lässt den Kopf an seine Schulter sinken, wie du es seit achtzehn Jahren tust, ohne nachzudenken. Er riecht nach Seife, Butter und Zimt, und seine Hand streicht langsam über deinen Oberarm, auf und ab.
-
-„Weißt du, was ich heute Morgen gedacht habe, als du auf der Bettkante gesessen hast?“, sagt er.
-
-„Dass ich starre?“
-
-„Dass ich gar nicht wusste, wie sehr ich das vermisst habe. Dass du morgens auf der Bettkante sitzt und mich ansiehst, als wäre ich etwas, das man nicht aufhören möchte zu betrachten.“
+„Weißt du, was ich heute Morgen gedacht habe, als du auf der Bettkante gesessen hast?“, sagt er. „Dass ich gar nicht wusste, wie sehr ich das vermisst habe. Dass du mich ansiehst, als wäre ich etwas, das man nicht aufhören möchte zu betrachten.“
 
 „Du bist etwas.“
 
@@ -168,13 +104,9 @@ Er legt den Arm um dich. Du lässt den Kopf an seine Schulter sinken, wie du es 
 
 „Eben.“
 
-Er lacht leise, an deinem Haar. Dann wird er still, und ihr sitzt eine Weile einfach da, den Kakao in den Händen, und hört dem Haus zu. Es ist das erste Mal seit Wochen, dass kein Programm ansteht, keine Wette, kein Zettel, keine Aufgabe. Nur zwei Menschen auf einem Sofa, in der Nacht vor der Nacht vor Weihnachten.
+Er lacht leise, an deinem Haar. Dann wird er still, und ihr sitzt eine Weile einfach da, den Kakao in den Händen. Es ist das erste Mal seit Wochen, dass kein Programm ansteht, keine Wette, kein Zettel, keine Aufgabe.
 
-„Ich habe dir etwas zu sagen“, flüstert er.
-
-„Ich höre.“
-
-„Danke.“ Er sagt es ganz einfach, ohne Pathos. „Für diesen Dezember. Dafür, dass du dich auf all den Unsinn eingelassen hast. Die Wetten, die Zettel, den Käse. Ich habe mich noch nie so gesehen gefühlt.“
+„Danke“, sagt er ganz einfach, ohne Pathos. „Für diesen Dezember. Dafür, dass du dich auf all den Unsinn eingelassen hast. Die Wetten, die Zettel, den Käse. Ich habe mich noch nie so gesehen gefühlt.“
 
 „Du hast mir die Windschutzscheibe freigekratzt.“
 
@@ -182,15 +114,11 @@ Er lacht leise, an deinem Haar. Dann wird er still, und ihr sitzt eine Weile ein
 
 „Das war ein Spachtel.“
 
-Ihr lacht beide, leise, und es ist das Lachen von zwei Menschen, die sich gut kennen. Dann hebt er mit zwei Fingern dein Kinn und küsst dich, langsam, ohne Eile, einen Kuss, bei dem keiner etwas will, außer dem anderen nahe zu sein. Seine Lippen sind warm und schmecken nach Honig und Tee. Du schließt die Augen, und die Welt wird klein und sicher und ganz auf diesen Punkt zusammengezogen.
+Ihr lacht beide, leise. Dann hebt er mit zwei Fingern dein Kinn und küsst dich, langsam, einen Kuss, bei dem keiner etwas will, außer dem anderen nahe zu sein. Seine Lippen schmecken nach Honig und Tee. Du schließt die Augen, und die Welt wird klein und sicher.
 
 Als ihr euch löst, bleibt seine Stirn an deiner liegen. Ihr atmet im selben Takt.
 
-„Da ist sie“, flüstert er.
-
-„Wer?“
-
-„Die Frau, in die ich mich verliebt habe. Sie war nie weg.“
+„Da ist sie“, flüstert er. „Die Frau, in die ich mich verliebt habe. Sie war nie weg.“
 
 „Sie hatte nur gerade viel zu tun.“
 
@@ -198,19 +126,13 @@ Als ihr euch löst, bleibt seine Stirn an deiner liegen. Ihr atmet im selben Tak
 
 „Ich habe ihn mir ausgeliehen.“
 
-Er lacht, und du spürst das Lachen an deiner Stirn. Das Feuer, das keins ist, wirft sein Licht über die Wand, denn er hat vorhin den Kamin angemacht, ohne dass du es gemerkt hast, und im Holzfach darunter knistert es, tief und gleichmäßig. Ein Feuer braucht Geräusche, sonst ist es nur ein Bild.
+Er lacht, und du spürst das Lachen an deiner Stirn. „Der Beutel liegt oben, zwischen den Kissen“, sagt er schließlich leise. „Ich habe ihn heute Morgen hineingelegt, bevor ich wieder eingeschlafen bin. Er hat den ganzen Tag gewartet.“
 
-„Der Beutel“, sagt er schließlich leise.
+Er steht auf und reicht dir die Hand. Du nimmst sie. Ihr löscht unten das Licht, und hinter euch senken sich die Lampen von selbst auf ein Minimum. Ihr steigt die hölzerne Treppe hinauf, Stufe für Stufe, die Lüftung im Rücken. Vor dem Kinderzimmer bleibt ihr kurz stehen und lauscht. Zwei Atemzüge, ruhig. Dann geht ihr weiter.
 
-„Ich weiß.“
+Im Schlafzimmer lässt er die Tür hinter euch ins Schloss gleiten, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, das Laminat ist kühl unter deinen Socken, und der Raum riecht nach frischer Bettwäsche und ein wenig nach Zimt. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
 
-„Er liegt oben, zwischen den Kissen. Ich habe ihn heute Morgen hineingelegt, bevor ich wieder eingeschlafen bin. Er hat den ganzen Tag gewartet.“
-
-Er steht auf und reicht dir die Hand. Du nimmst sie. Ihr löscht unten das Licht, er streicht mit der Hand über das Holzfach, und das Knistern verstummt, mit einem letzten Klick erlischt das Orange hinter dem Glas. Hinter euch senken sich die Lampen von selbst auf ein Minimum. Ihr steigt die hölzerne Treppe hinauf, Stufe für Stufe, die Lüftung im Rücken. Vor dem Kinderzimmer bleibt ihr kurz stehen und lauscht. Zwei Atemzüge, ruhig. Dann geht ihr weiter.
-
-Im Schlafzimmer lässt er die Tür hinter euch ins Schloss gleiten, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, das Laminat ist kühl unter deinen Socken, und der Raum riecht nach frischer Bettwäsche und ein wenig nach Zimt. Auf der Kommode steht der HomePod, still und dunkel. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
-
-Er setzt sich auf die Bettkante und zieht dich zwischen seine Knie, sodass du vor ihm stehst und er zu dir aufsieht. Seine Hände liegen an deiner Taille, ruhig, warm. Er sieht dich lange an, ohne Eile, mit diesem Blick, der immer wieder einen Satz findet, der ihm neu ist.
+Er setzt sich auf die Bettkante und zieht dich zwischen seine Knie, sodass du vor ihm stehst und er zu dir aufsieht. Seine Hände liegen an deiner Taille, ruhig, warm.
 
 „Morgen ist Weihnachten“, sagt er.
 
@@ -227,7 +149,6 @@ Du nimmst den Beutel zwischen den Kissen hervor, weich und ein wenig kühl, mit 
 Du holst tief Luft. Du fährst mit den Fingerspitzen über den Stoff, und in dir wird es ganz still und ganz weit.
 
 Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
-
     } else if (vibe === 'naehe') {
         return `Der dreiundzwanzigste Dezember beginnt mit einem Wecker, den keiner gestellt hat und der trotzdem klingelt.
 
@@ -267,7 +188,7 @@ Der Vormittag gehört dem Pancaketeig und dem Chaos. Er steht am Herd, im Schlaf
 
 „Ja, die Pfanne ist heiß. Deshalb schauen wir nur.“
 
-Du musst nicht arbeiten. Du hast frei, bis zum zweiten Januar, und das Wort fühlt sich auf der Zunge an wie ein warmes Bonbon. Gegen zehn kommt Oma, mit Opa und einer großen Tasche voller Geschenke, die er trägt, als wäre sie aus Glas. Seine Mutter bleibt im Flur stehen und sieht dich an, kurz und sachlich.
+Gegen zehn kommt Oma, mit Opa und einer großen Tasche voller Geschenke, die er trägt, als wäre sie aus Glas. Seine Mutter bleibt im Flur stehen und sieht dich an, kurz und sachlich.
 
 „Ihr habt Urlaub“, sagt sie. „Das sieht man.“
 
@@ -283,15 +204,9 @@ Sie sieht an dir vorbei zu ihm, der am Herd steht und sich plötzlich sehr für 
 
 Mittags verwandelt ihr das Wohnzimmer in eine Packstation für die kleinen Geschenke, die die Kinder selbst für Oma, Opa und den Onkel gebastelt haben. Auf dem Boden liegen Rollen Geschenkpapier, Schleifen, Klebeband und Etiketten, und die Große bekommt die Aufgabe, jedes Paket mit einem Namen zu versehen. Sie nimmt sie mit der Würde einer Notarin an. Die Kleine sitzt mitten im Papier und wickelt Pupi ein. „Geschenk! Papa Geschenk!“
 
-„Pupi wird nicht verschenkt“, sagt er.
+„Pupi wird nicht verschenkt“, sagt er, und sie wickelt ihn wieder aus.
 
-„Geschenk!“
-
-„Das bleibt bei dir.“
-
-„Gut!“, entscheidet sie und wickelt ihn wieder aus.
-
-Du sitzt neben ihm auf dem Teppich und hältst das Klebeband, während er ein Paket faltet. Er arbeitet sehr genau, mit der Konzentration eines Mannes, der Dinge gern ordentlich macht, und du siehst ihm zu, wie sich beim Falzen seine Stirn in Falten legt. Irgendwann sagt er leise, ohne aufzusehen:
+Du sitzt neben ihm auf dem Teppich und hältst das Klebeband, während er ein Paket faltet. Er arbeitet sehr genau, die Stirn in Falten. Irgendwann sagt er leise, ohne aufzusehen:
 
 „Wette.“
 
@@ -309,11 +224,7 @@ Du verschluckst dich fast. „Als was?“
 
 Das Abendessen ist früh und einfach. Unter dem Tisch tastet sich sein Fuß in Wollsocken an deinem entlang, und du trittst zurück, zweimal.
 
-„Ihr guckt euch so komisch an“, stellt die Große fest.
-
-„Wir gucken nicht komisch.“
-
-„Doch. Wie bei Wetten.“
+„Ihr guckt euch so komisch an“, stellt die Große fest. „Wie bei Wetten.“
 
 „Wir haben eine ganz kleine“, sagst du.
 
@@ -353,7 +264,7 @@ Ihr setzt euch auf die Decke vor dem Baum, nebeneinander, mit einem Glas Wasser 
 
 „Dann wird es Zeit.“
 
-Du lehnst dich zurück, auf die Hände gestützt, und siehst ihn an. Er sitzt im Schneidersitz, im Pullover, mit Mehl im Ohr, und sieht aus wie ein sehr ernster Junge, der gleich etwas Verbotenes tun wird. Dein Herz schlägt so, dass du es im Hals fühlst.
+Er sitzt im Schneidersitz, mit Mehl im Ohr, und sieht aus wie ein sehr ernster Junge, der gleich etwas Verbotenes tun wird. Dein Herz schlägt so, dass du es im Hals fühlst.
 
 „Der Beutel liegt oben“, sagst du.
 
@@ -390,7 +301,6 @@ Du gehst zum Bett, nimmst den Beutel zwischen den Kissen hervor, weich und ein w
 Du holst tief Luft. Du fährst mit den Fingerspitzen über den Stoff, und in dir wird es ganz still und ganz weit.
 
 Du öffnest die Kordel. Deine Hand taucht in den Beutel. Du bist gespannt, welche Karte heute auf dich wartet. Hier ist die Auflösung:`;
-
     } else {
         return `Der dreiundzwanzigste Dezember beginnt mit einem Zettel, der an der Innenseite der Badezimmertür klebt, genau auf Augenhöhe.
 
