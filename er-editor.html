@@ -204,7 +204,7 @@
   <div id="liste"></div>
 
   <div id="unten">
-  <label style="display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;font-size:.88rem;line-height:1.4"><input type="checkbox" id="kommGeben" onchange="kommSchalter(this)" style="margin-top:3px;width:auto"><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
+  <label style="display:flex;gap:12px;align-items:center;margin:0 0 12px;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="kommGeben" onchange="kommSchalter(this)"><i></i></span><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
   <button class="aktion" onclick="exportieren()">er.js erzeugen</button>
   <button class="aktion zweit" onclick="ladeAusDatei(false, true)">Auswahl auf den Stand der er.js zurücksetzen</button>
   <div id="meldung"></div>
@@ -228,7 +228,7 @@
     <label><input type="checkbox" id="ghTest" checked> TEST (vanallen84/testkalender)</label>
     <label><input type="checkbox" id="ghLive"> LIVE (VanAllen84/advent26)</label>
     <div id="ghTokenBox"></div>
-    <label style="display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;font-size:.88rem;line-height:1.4"><input type="checkbox" id="ghKommGeben" onchange="kommSchalter(this)" style="margin-top:3px;width:auto"><span>Kommentare mitsenden. Sie sieht sie ab 25.12. nur nach Tipp auf „Seine Kommentare ansehen“.</span></label>
+    <label style="display:flex;gap:12px;align-items:center;margin:12px 0 0;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="ghKommGeben" onchange="kommSchalter(this)"><i></i></span><span>Kommentare mitsenden. Sie sieht sie ab 25.12. nur nach Tipp auf „Seine Kommentare ansehen“.</span></label>
     <button class="aktion" id="ghSenden" onclick="anGithub()" style="margin-top:14px">er.js jetzt an GitHub senden</button>
     <div id="ghErgebnis" class="hinweis"></div>
   </div>
