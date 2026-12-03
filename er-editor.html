@@ -273,6 +273,7 @@ const GESTERN = (function () {
 })();
 let nurOffen = false;
 function bildUrl(t) { return "bilder/karte-" + String(t.k).padStart(2, "0") + ".jpg"; }
+window.__sprungTag = (function () { const m = /[?&]tag=(\d{1,2})(?:&|$)/.exec(location.search); const d = m ? Number(m[1]) : 0; return d >= 1 && d <= 24 ? d : 0; })();
 function aktuellerTag() { const m = /^#t=(\d+)$/.exec(location.hash); const d = m ? Number(m[1]) : 0; return TAGE.some(t => t.d === d) ? d : 0; }
 function oeffne(d) { location.hash = "t=" + d; }
 function zurueck() { location.hash = ""; }
@@ -604,6 +605,7 @@ function eStandalone() { return !!((window.matchMedia && window.matchMedia("(dis
 function eInfo() { const c = cfg(); return c.url ? { url: c.url.replace(/\/+$/, ""), slot: c.slotTest + "-er" } : null; }
 function eText(t) { const e = document.getElementById("ePushStatus"); if (e) e.innerText = t || ""; }
 function ePost(a, body) { const i = eInfo(); return fetch(i.url + "/" + a + "/" + i.slot, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body || {}) }); }
+function eLinks() { const c = cfg(), l = []; if (c.slotLive) l.push(c.slotLive); if (c.slotTest && c.slotTest !== c.slotLive) l.push(c.slotTest); return l; }
 function eKey() { const t = (E_PUSH_PUB + "====".slice(E_PUSH_PUB.length % 4 || 4)).replace(/-/g, "+").replace(/_/g, "/"); const r = atob(t), a = new Uint8Array(r.length); for (let i = 0; i < r.length; i++) a[i] = r.charCodeAt(i); return a; }
 async function eAbo(neu) {
   const reg = await navigator.serviceWorker.ready;
@@ -622,7 +624,7 @@ async function ePushUmschalten(an) {
       const p = await Notification.requestPermission();
       if (p !== "granted") { cb.checked = false; eText("Mitteilungen sind nicht erlaubt. Bitte in den Handy-Einstellungen unter Mitteilungen erlauben."); return; }
       const s = await eAbo(true);
-      const r = await ePost("psub", { sub: s.toJSON(), zeit: "2000", art: "er" });
+      const r = await ePost("psub", { sub: s.toJSON(), zeit: "2000", art: "er", links: eLinks() });
       if (!r.ok) throw new Error("worker");
       lsSet("adventErPush26", true);
       await ePost("pstate", { rated: eBewertet() });
@@ -658,7 +660,7 @@ function ePushStart() {
   ePushAnzeige();
   if (lsGet("adventErPush26", false)) {
     if (Notification.permission !== "granted") { lsSet("adventErPush26", false); ePushAnzeige(); return; }
-    eAbo(true).then(function (s) { if (s) return ePost("psub", { sub: s.toJSON(), zeit: "2000", art: "er" }); }).then(function () { return ePost("pstate", { rated: eBewertet() }); }).catch(function () {});
+    eAbo(true).then(function (s) { if (s) return ePost("psub", { sub: s.toJSON(), zeit: "2000", art: "er", links: eLinks() }); }).then(function () { return ePost("pstate", { rated: eBewertet() }); }).catch(function () {});
   }
 }
 
@@ -856,6 +858,7 @@ function zeichneAnsicht(box, av) {
   const d = document.createElement("div");
   d.innerHTML = av === "einrichtung" ? htmlEinrichtung() : av === "status" ? htmlHealth() : htmlAntworten();
   box.appendChild(d);  notizStand();
+  if (av === "antworten" && AW.daten && window.__sprungTag) { const tg = window.__sprungTag; window.__sprungTag = null; setTimeout(function () { awSpringe(tg); }, 80); }
 }
 function mel(id, t, fehler) { const e = document.getElementById(id); if (e) { e.className = "hinweis " + (fehler ? "fehler" : "ok"); e.innerText = t; } }
 function htmlEinrichtung() {
