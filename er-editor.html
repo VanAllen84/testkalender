@@ -793,8 +793,8 @@ function htmlHealth() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
   let h = '<div class="gh"><h3>Health-Check</h3><p style="margin:0 0 8px;opacity:.8">Zeigt, ob alles läuft: Push-Anmeldungen, letzte Kontakte, letzte Erinnerungen. Keine Inhalte, nur Status.</p>' +
-    '<input type="password" id="hcPw" placeholder="Passwort" autocomplete="current-password"' + (HC.token ? ' style="display:none"' : '') + '>' +
-    '<div class="zeile2"><button class="mini" onclick="hcAbrufen()"' + (HC.laeuft ? " disabled" : "") + '>' + (HC.token ? "Aktualisieren" : "Prüfen") + '</button></div>' +
+    '<form onsubmit="hcAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="hcPw" name="password" placeholder="Passwort" autocomplete="current-password"' + (HC.token ? ' style="display:none"' : '') + '>' +
+    '<div class="zeile2"><button type="submit" class="mini"' + (HC.laeuft ? " disabled" : "") + '>' + (HC.token ? "Aktualisieren" : "Prüfen") + '</button></div></form>' +
     '<div id="hcM" class="hinweis ' + (HC.fehler ? "fehler" : "ok") + '">' + ve(HC.meldung) + '</div></div>';
   if (HC.test || HC.live) {
     const d = HC.test || HC.live, jetzt = d.jetzt, heute = d.heute;
@@ -863,7 +863,7 @@ function htmlEinrichtung() {
     ? '<p class="ok">Schlüssel vorhanden.</p><div class="zeile2"><button class="mini" onclick="schluesselDatei()">Schlüsselsicherung herunterladen</button><label class="mini" style="cursor:pointer">Schlüsselsicherung laden<input type="file" accept=".json" style="display:none" onchange="schluesselLaden(this)"></label></div><p class="hinweis" style="text-align:left">Die Sicherungsdatei enthält den geschützten Schlüssel und die Einstellungen. Ohne dein Passwort ist sie nutzlos. Bitte im Passwortmanager ablegen.</p>'
     : '<input type="password" id="pw1" placeholder="Passwort wählen" autocomplete="new-password"><input type="password" id="pw2" placeholder="Passwort wiederholen" autocomplete="new-password" style="margin-top:8px"><div class="zeile2"><button class="mini" onclick="schluesselNeu()">Schlüssel erzeugen</button><label class="mini" style="cursor:pointer">oder vorhandene Sicherung laden<input type="file" accept=".json" style="display:none" onchange="schluesselLaden(this)"></label></div><p class="hinweis" style="text-align:left">Das Passwort wird nirgends gespeichert. Wer es vergisst, kann die Sicherungen nicht mehr lesen.</p>';
   return '<div class="gh"><h3>1 · Passwort und Schlüssel</h3>' + stufe1 + '<div id="m1" class="hinweis"></div></div>' +
-    '<div class="gh"><h3>2 · Zugangs-Hash für Cloudflare</h3><p style="margin:0 0 8px">Diesen Wert trägst du in Cloudflare als Geheimnis <b>ADMIN_HASH</b> ein.</p><input type="password" id="pw3" placeholder="Passwort" autocomplete="current-password"><div class="zeile2"><button class="mini" onclick="hashZeigen()">Zugangs-Hash anzeigen</button></div><input type="text" id="hashFeld" readonly style="margin-top:8px;display:none"><div class="zeile2"><button class="mini" id="hashKop" style="display:none" onclick="hashKopieren()">Kopieren</button></div><div id="m2" class="hinweis"></div></div>' +
+    '<div class="gh"><h3>2 · Zugangs-Hash für Cloudflare</h3><p style="margin:0 0 8px">Diesen Wert trägst du in Cloudflare als Geheimnis <b>ADMIN_HASH</b> ein.</p><form onsubmit="hashZeigen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="pw3" name="password" placeholder="Passwort" autocomplete="current-password"><div class="zeile2"><button type="submit" class="mini">Zugangs-Hash anzeigen</button></div></form><input type="text" id="hashFeld" readonly style="margin-top:8px;display:none"><div class="zeile2"><button class="mini" id="hashKop" style="display:none" onclick="hashKopieren()">Kopieren</button></div><div id="m2" class="hinweis"></div></div>' +
     '<div class="gh"><h3>3 · Worker-Adresse</h3><input type="text" id="urlFeld" placeholder="https://…workers.dev" value="' + ve(c.url) + '" autocapitalize="off" spellcheck="false"><div class="zeile2"><button class="mini" onclick="urlSpeichern()">Speichern</button></div><div id="m3" class="hinweis"></div></div>' +
     '<div class="gh"><h3>4 · Konfiguration an die Apps senden</h3><label><input type="checkbox" id="aktTest"' + (c.aktivTest ? " checked" : "") + ' onchange="aktSpeichern()"> TEST sichert (eigener Speicherplatz)</label><label><input type="checkbox" id="aktLive"' + (c.aktivLive ? " checked" : "") + ' onchange="aktSpeichern()"> LIVE sichert (ihr Speicherplatz)</label><p class="hinweis" style="text-align:left">Die Konfiguration enthält die Worker-Adresse, den öffentlichen Schlüssel und einen zufälligen Speicherplatz-Namen. Sie wird als Datei <b>sicherung-config.js</b> in das Repository geschrieben, mit dem Token aus „An GitHub senden“.</p><div class="zeile2"><button class="mini" onclick="configSenden([\'test\'])">Nur an TEST senden</button><button class="mini" onclick="configSenden([\'test\',\'live\'])">An TEST und LIVE senden</button></div><div class="zeile2"><button class="mini" onclick="configDatei(\'test\')">Datei TEST</button><button class="mini" onclick="configDatei(\'live\')">Datei LIVE</button></div><div id="m4" class="hinweis"></div></div>';
 }
@@ -934,13 +934,25 @@ async function configSenden(qs) {
   mel("m4", z.join(" · "), z.some(x => x.indexOf("gesendet") < 0));
 }
 
+const PWUSER = '<input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none">';
+function awNachgeholt(oa, tag) { const T = oa % 100, M = Math.floor(oa / 100) % 100, J = Math.floor(oa / 10000); return J !== 2026 || M !== 12 || T > tag; }
+function awFilter(k) {
+  AW.filter = k;
+  document.querySelectorAll("[data-tok]").forEach(function (c) { const t = (c.getAttribute("data-tok") || "").split(" "); c.style.display = (k === "alle" || t.indexOf(k) >= 0) ? "" : "none"; });
+  document.querySelectorAll("#awFilter button").forEach(function (b) { b.style.borderColor = b.getAttribute("data-f") === k ? "var(--gold)" : ""; b.style.color = b.getAttribute("data-f") === k ? "var(--gold)" : ""; });
+}
+function awSpringe(d) {
+  const el = document.getElementById("tk" + d); if (!el) return;
+  if (el.style.display === "none") awFilter("alle");
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
 function htmlAntworten() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
   const c = cfg();
   const ansicht = '<div class="gh"><h3>Ihre Antworten</h3>' +
     '<label>Quelle <select id="awQ" style="background:#0b0b0f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px"><option value="live"' + (AW.quelle === "live" ? " selected" : "") + '>LIVE</option><option value="test"' + (AW.quelle === "test" ? " selected" : "") + '>TEST</option></select></label>' +
-    '<input type="password" id="awPw" placeholder="Passwort" autocomplete="current-password" style="margin-top:8px"><div class="zeile2"><button class="mini" onclick="awAbrufen()">Abrufen</button></div>' +
+    '<form onsubmit="awAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="awPw" name="password" placeholder="Passwort" autocomplete="current-password" style="margin-top:8px"><div class="zeile2"><button type="submit" class="mini">Abrufen</button></div></form>' +
     '<label style="margin-top:10px"><input type="checkbox" id="awNotiz"' + (lsGet(NSK, false) ? " checked" : "") + ' onchange="awNotizSchalter()"> Ihre Notizen anzeigen</label>' +
     '<div id="awM" class="hinweis ' + (AW.fehler ? "fehler" : "ok") + '">' + ve(AW.meldung) + '</div></div>';
   return ansicht + (AW.daten ? htmlAwDaten() : "");
@@ -992,6 +1004,7 @@ function htmlAwDaten() {
   const zeigeNotiz = lsGet(NSK, false), w2 = awTeil("adventWunsch26");
   let sie = 0, gleich = 0, abw = 0;
   const aktuellNeu = AW.stand === AW.versionen[0];
+  const tokZ = {}, kartenTage = [];
   const karten2 = TAGE.map(t => {
     const k = karten ? karten[t.k] : null, b = bew[t.d] || {};
     let zeilen = "";
@@ -1018,13 +1031,35 @@ function htmlAwDaten() {
     if (oa) extra += '<div style="margin:6px 0"><b>Ge\u00f6ffnet am:</b> ' + oaT + "." + oaM + "." + (nachgeholt ? ' <span style="opacity:.75">(nachgeholt)</span>' : "") + '</div>';
     zeilen += extra;
     if (!zeilen && !(zeigeNotiz && (n || nb))) return "";
+    const abwK = VER.some(function (v) { const ih = b[v[0]], m = wert(wahl, t.d, v[0]); return ih !== undefined && m && m !== HERBUCH[String(ih)]; });
+    const bewK = b.a !== undefined || b.b !== undefined;
+    const tok = (hz.length ? " h" : "") + (oa && !erled[t.d] && !bewK ? " ne" : "") + (abwK ? " a" : "") + (aktuellNeu && AW.neu[t.d] ? " n" : "");
+    tok.split(" ").forEach(function (x) { if (x) tokZ[x] = (tokZ[x] || 0) + 1; });
+    kartenTage.push(t.d);
+    const zeigen = (AW.filter || "alle") === "alle" || tok.split(" ").indexOf(AW.filter) >= 0;
     const her = (k ? k.w : t.w) !== "Er";
-    return '<div class="zeile ' + (her ? "her" : "his") + '" style="padding:14px 16px 14px"><div class="kopf" style="margin-bottom:6px"><div class="nr" style="font-size:1.5rem"><small>Türchen</small>' + t.d + (aktuellNeu && AW.neu[t.d] ? '<span class="gtag">Neu</span>' : "") + '</div><div class="karte">Karte ' + t.k + '</div></div>' +
+    return '<div class="zeile ' + (her ? "her" : "his") + '" id="tk' + t.d + '" data-tok="' + tok + '" style="padding:14px 16px 14px' + (zeigen ? '' : ';display:none') + '"><div class="kopf" style="margin-bottom:6px"><div class="nr" style="font-size:1.5rem"><small>Türchen</small>' + t.d + (aktuellNeu && AW.neu[t.d] ? '<span class="gtag">Neu</span>' : "") + '</div><div class="karte">Karte ' + t.k + '</div></div>' +
       '<div style="opacity:.8;font-size:.85rem;margin-bottom:6px">' + ve(kurzText(k)) + '</div>' + zeilen +
       (zeigeNotiz && n ? '<div style="margin:8px 0;padding:8px 10px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);font-size:.9rem">Aufgabe: „' + ve(n) + '“</div>' : "") +
       (zeigeNotiz && nb ? '<div style="margin:8px 0;padding:8px 10px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);font-size:.9rem">Alternative: „' + ve(nb) + '“</div>' : "") +
       '<textarea rows="2" maxlength="600" data-v="' + t.d + '" oninput="verbTippen(this)" placeholder="Für nächstes Mal …" style="height:auto;margin-top:6px;font-size:.88rem">' + ve(verb[t.d] || "") + '</textarea></div>';
   }).join("");
+  let nHerz = 0, nErl = 0, nNach = 0, nOff = 0; const sv = { hingabe: 0, naehe: 0, feuer: 0 };
+  TAGE.forEach(function (t) {
+    const hh = herzen[t.d]; if (hh) nHerz += Object.keys(hh).filter(function (x) { return hh[x]; }).length;
+    const bb = bew[t.d] || {}; if (erled[t.d] || bb.a !== undefined || bb.b !== undefined) nErl++;
+    const oa2 = Number(oeAm[t.d]) || 0; if (oa2) { nOff++; if (awNachgeholt(oa2, t.d)) nNach++; }
+    const w3 = stWahl[t.d], o3 = w3 && (w3.o || w3.v); if (sv[o3] !== undefined) sv[o3]++;
+  });
+  const kachel = function (zahl, text) { return '<div style="background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center"><div style="font-size:1.25rem;line-height:1.2">' + zahl + '</div><div style="font-size:.72rem;opacity:.75">' + text + '</div></div>'; };
+  const raster = function (inh) { return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:10px 0 0">' + inh + '</div>'; };
+  const statHtml = raster(kachel(nOff, "geöffnet") + kachel(nErl, "erledigt") + kachel(sie, "Bewertungen") + kachel("&#9829; " + nHerz, "Herzen") + kachel(nNach, "nachgeholt")) +
+    '<div style="font-size:.8rem;opacity:.8;margin:12px 0 0">Gewählte Stimmungen</div>' +
+    raster(kachel(sv.hingabe, "Geborgen") + kachel(sv.naehe, "Verspielt") + kachel(sv.feuer, "Intensiv"));
+  const chip = function (k, text) { const an = (AW.filter || "alle") === k; return '<button type="button" class="mini" data-f="' + k + '" onclick="awFilter(\'' + k + '\')"' + (an ? ' style="border-color:var(--gold);color:var(--gold)"' : '') + '>' + text + '</button>'; };
+  const navHtml = '<div class="gh" style="margin-top:14px"><div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Abweichend (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
+    '<div style="font-size:.8rem;opacity:.8;margin:12px 0 6px">Springe zu Türchen</div><div style="display:flex;flex-wrap:wrap;gap:6px">' +
+    kartenTage.map(function (d) { return '<button type="button" class="mini" style="padding:6px 0;min-width:36px;text-align:center" onclick="awSpringe(' + d + ')">' + d + '</button>'; }).join("") + '</div></div>';
   const vers = '<select onchange="awVersion(this)" style="background:#0b0b0f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;max-width:100%">' + AW.versionen.map(v => '<option value="' + v + '"' + (v === AW.stand ? " selected" : "") + '>' + new Date(v).toLocaleString("de-DE") + '</option>').join("") + '</select>';
   const neuest = AW.versionen[0], alter = Date.now() - neuest, jetztD = new Date();
   const imDez = jetztD.getFullYear() === 2026 && jetztD.getMonth() === 11 && jetztD.getDate() <= 24;
@@ -1034,8 +1069,8 @@ function htmlAwDaten() {
   const neuZeile = !aktuell ? "" : (!AW.hatBasis ? '<p style="margin:6px 0 0;opacity:.8">Erster Abruf auf diesem Gerät: ab jetzt wird „Neu“ markiert.</p>' : (nNeu ? '<p style="margin:6px 0 0"><b>' + nNeu + ' neu seit dem letzten Abruf.</b></p>' : '<p style="margin:6px 0 0;opacity:.8">Nichts Neues seit dem letzten Abruf.</p>'));
   const wunschT = WUNSCH.map(f => w2[f[0]] ? '<div style="margin:8px 0 0"><b>' + f[1] + '</b><div style="margin-top:3px;padding:8px 10px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);white-space:pre-wrap">' + ve(w2[f[0]]) + '</div></div>' : "").join("");
   const wunschKarte = wunschT ? '<div class="gh" style="margin-top:14px"><h3>Für ein nächstes Mal ' + (aktuell && AW.neu.w ? '<span class="gtag">Neu</span>' : "") + '</h3>' + wunschT + '</div>' : "";
-  return '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p><label>Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
-    '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
+  return '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
+    (karten2 ? navHtml : "") + '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
     '<h3 style="margin-top:14px">Handywechsel</h3><p class="hinweis" style="text-align:left;margin:0 0 6px">Der Link enthält ihre Angaben im Klartext. Nur direkt an sie senden.</p><div class="zeile2"><button class="mini" onclick="linkErzeugen()">Wiederherstellungs-Link erzeugen</button><button class="mini" onclick="wiederherstellungsDatei()">Datei herunterladen</button></div>' +
     '<input type="text" id="awLink" readonly style="margin-top:8px;display:' + (AW.link ? "" : "none") + '" value="' + ve(AW.link) + '"><div class="zeile2"><button class="mini" id="awLinkK" style="display:' + (AW.link ? "" : "none") + '" onclick="linkKopieren()">Link kopieren</button></div><div id="awM2" class="hinweis"></div></div>';
@@ -1044,13 +1079,25 @@ function verbTippen(el) { const v = lsGet(VNK, {}); const d = el.getAttribute("d
 function rueckblickKopieren() {
   const bew = awTeil("adventBewertung26"), verb = lsGet(VNK, {});
   const zl = [];
+  const stW = awTeil("adventWahl26"), hzK = awTeil("adventHerz26"), erK = awTeil("adventErledigt26"), oeK = awTeil("adventOeffnetAm26");
+  const SN = { hingabe: "Geborgen", naehe: "Verspielt", feuer: "Intensiv" }, svz = { hingabe: 0, naehe: 0, feuer: 0 };
+  let nH = 0, nE = 0;
   TAGE.forEach(t => {
-    const b = bew[t.d] || {}, teile = [];
+    const b = bew[t.d] || {}, teile = [], zus = [];
+    const sw = stW[t.d], so = sw && (sw.o || sw.v);
+    if (so && SN[so]) { svz[so]++; zus.push("Stimmung: " + SN[so] + (sw.v && sw.v !== so && SN[sw.v] ? " (zuletzt: " + SN[sw.v] + ")" : "")); }
+    const hh = hzK[t.d] ? ["hingabe", "naehe", "feuer"].filter(x => hzK[t.d][x] && SN[x]).map(x => SN[x]) : [];
+    if (hh.length) { nH += hh.length; zus.push("Herz: " + hh.join(", ")); }
+    if (erK[t.d] || b.a !== undefined || b.b !== undefined) nE++;
+    if (erK[t.d]) zus.push("erledigt");
+    const oa = Number(oeK[t.d]) || 0;
+    if (oa) zus.push("geöffnet am " + (oa % 100) + "." + (Math.floor(oa / 100) % 100) + "." + (awNachgeholt(oa, t.d) ? " (nachgeholt)" : ""));
     VER.forEach(v => { const ihr = b[v[0]], meins = wert(wahl, t.d, v[0]); if (ihr !== undefined || meins) teile.push(v[1] + ": Sie " + (ihr === undefined ? "–" : HER[String(ihr)]) + ", ich " + (meins ? SYM[meins] : "–")); });
-    if (teile.length || verb[t.d]) zl.push("Türchen " + t.d + " (Karte " + t.k + "): " + teile.join(" | ") + (verb[t.d] ? "\n   Für nächstes Mal: " + verb[t.d] : ""));
+    if (teile.length || verb[t.d] || zus.length) zl.push("Türchen " + t.d + " (Karte " + t.k + "): " + teile.join(" | ") + (zus.length ? "\n   " + zus.join(" · ") : "") + (verb[t.d] ? "\n   Für nächstes Mal: " + verb[t.d] : ""));
   });
   const w3 = awTeil("adventWunsch26"), wz = WUNSCH.filter(f => w3[f[0]]).map(f => f[1] + ": " + w3[f[0]]);
-  const text = zl.join("\n") + (wz.length ? "\n\nFür ein nächstes Mal (Sie):\n" + wz.join("\n") : "");
+  const kopf = "Stimmungen: Geborgen " + svz.hingabe + "×, Verspielt " + svz.naehe + "×, Intensiv " + svz.feuer + "× · Herzen: " + nH + " · erledigt: " + nE + "\n\n";
+  const text = kopf + zl.join("\n") + (wz.length ? "\n\nFür ein nächstes Mal (Sie):\n" + wz.join("\n") : "");
   try { navigator.clipboard.writeText(text); mel("awM2", "Kopiert.", false); } catch (e) { mel("awM2", "Kopieren nicht möglich.", true); }
 }
 function wiederherstellungsNutzlast() { return JSON.stringify({ v: 1, keys: AW.daten.keys || {} }); }
