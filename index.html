@@ -1700,7 +1700,7 @@
                 localStorage.removeItem("adventWahl26");
                 localStorage.removeItem("adventBewertung26"); localStorage.removeItem("adventBewDatum26");
                 localStorage.removeItem("adventSpaeter26");
-                localStorage.removeItem("adventNotiz26"); localStorage.removeItem("adventErledigt26"); localStorage.removeItem("adventHerz26"); localStorage.removeItem("adventOeffnetAm26"); localStorage.removeItem("adventMeld26");
+                localStorage.removeItem("adventNotiz26"); localStorage.removeItem("adventErledigt26"); localStorage.removeItem("adventHerz26"); localStorage.removeItem("adventOeffnetAm26"); localStorage.removeItem("adventMeld26"); localStorage.removeItem("adventKommAn26");
                 localStorage.removeItem("adventLese26"); localStorage.removeItem("adventWunsch26");
                 history.replaceState(null, "", location.pathname);
             }
@@ -2092,8 +2092,23 @@
             try { document.execCommand("copy"); } catch (e) {}
             ta.remove();
         }
+        // Kommentare von ihm (er.js, ER_KOMMENTARE): erst ab dem 25.12., und nur wenn sie selbst "Seine Kommentare ansehen" antippt
+        function erKomm(d, ver) {
+            const r = (window.ER_KOMMENTARE || {})[d];
+            const x = Array.isArray(r) ? r[ver === "a" ? 0 : 1] : "";
+            return typeof x === "string" ? x.trim().slice(0, 600) : "";
+        }
+        function erKommVorhanden() { const k = window.ER_KOMMENTARE; return !!(k && typeof k === "object" && Object.keys(k).some(d => erKomm(d, "a") || erKomm(d, "b"))); }
+        function kommAn() { try { return localStorage.getItem("adventKommAn26") === "1"; } catch (e) { return false; } }
+        function kommUmschalten() {
+            try { localStorage.setItem("adventKommAn26", kommAn() ? "0" : "1"); } catch (e) {}
+            if (AW && AW.box && AW.schritt >= 0) awZeichne(); else auswertungRendern();
+        }
+        function kommKnopfHtml() {
+            return erKommVorhanden() ? '<button class="aw-link" onclick="kommUmschalten()">\u{1F4AC} ' + (kommAn() ? "Seine Kommentare ausblenden" : "Seine Kommentare ansehen") + '</button>' : "";
+        }
         function notizKnopfHtml() {
-            return (Object.keys(notizAlle()).length ? '<button class="aw-link" onclick="notizenKopieren(this)">\u{1F4DD} Alle meine Notizen kopieren</button>' : "") +
+            return kommKnopfHtml() + (Object.keys(notizAlle()).length ? '<button class="aw-link" onclick="notizenKopieren(this)">\u{1F4DD} Alle meine Notizen kopieren</button>' : "") +
                 '<button class="aw-link" onclick="erinnerungSpeichern(this)">\uD83D\uDCBE Meine Erinnerung speichern (Bilder + Text)</button>';
         }
         const BEW_TEXT = { "1": "👍 Gefiel mir", "0": "😐 War OK", "-1": "👎 Nicht nochmal" };
@@ -2339,6 +2354,7 @@
                 '<span>' + (e.ver === "a" ? "Aufgabe" : "Alternative") + '</span><span>·</span><span>Karte ' + nr + '</span><span>·</span><span>Türchen ' + e.d + '</span><span class="pf">\u25BE</span></div>' +
                 (text ? '<div class="ak-text">' + text + '</div>' : '') + zeile +
                 (notizZeige(e.d, e.ver) ? '<div class="ak-notiz">\u{1F4DD} ' + esc(notizAlle()[notizKey(e.d, e.ver)]) + '</div>' : '') +
+                (kommAn() && erKomm(e.d, e.ver) ? '<div class="ak-notiz" style="border-left-color:#e07a8f;background:rgba(224,122,143,0.08);">\u{1F4AC} Sein Kommentar: \u201E' + esc(erKomm(e.d, e.ver)) + '\u201C</div>' : '') +
                 '</div>';
         }
         let notizGezeigt = {};
@@ -3793,7 +3809,7 @@ function testResetAusfuehren() {
     if (!window.confirm("Testkalender zur\u00fccksetzen?\n\nAlle Wahlen, Bewertungen, Notizen, Herzen und ge\u00f6ffneten T\u00fcrchen in DIESER App werden gel\u00f6scht.")) return;
     try {
         const ks = [];
-        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf("advent") === 0 && !/^adventEr(Editor|Gesehen|Gh|Key|NotizSehen|Push|Sich|Verb)/.test(k)) ks.push(k); }
+        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf("advent") === 0 && !/^adventEr(Editor|Gesehen|Gh|Key|Komm|NotizSehen|Push|Sich|Verb)/.test(k)) ks.push(k); }
         ks.forEach(function (k) { localStorage.removeItem(k); });
     } catch (e) {}
     location.replace(location.pathname);

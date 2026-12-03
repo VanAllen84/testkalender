@@ -204,6 +204,7 @@
   <div id="liste"></div>
 
   <div id="unten">
+  <label style="display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;font-size:.88rem;line-height:1.4"><input type="checkbox" id="kommGeben" onchange="kommSchalter(this)" style="margin-top:3px;width:auto"><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
   <button class="aktion" onclick="exportieren()">er.js erzeugen</button>
   <button class="aktion zweit" onclick="ladeAusDatei(false, true)">Auswahl auf den Stand der er.js zurücksetzen</button>
   <div id="meldung"></div>
@@ -412,8 +413,15 @@ function dateiInhalt() {
     const key = (t.d + ":").padEnd(4, " ");
     s += "    " + key + '["' + wert(wahl, t.d, "a") + '", "' + wert(wahl, t.d, "b") + '"],   // T' + t.d + " · Karte " + t.k + " \n";
   });
-  return s + "};\n";
+  s += "};\n";
+  if (lsGet("adventErKommGeben26", false)) {
+    const vv = lsGet(VNK, {}), zl = [];
+    TAGE.forEach(t => { const a = String(vv[t.d] || "").trim(), b2 = String(vv[t.d + "b"] || "").trim(); if (a || b2) zl.push("    " + t.d + ": " + JSON.stringify([a, b2]) + ","); });
+    if (zl.length) s += "\n// Kommentare von ihm (Aufgabe, Alternative). Sie sieht sie ab dem 25. Dezember nur, wenn sie in ihrer App auf \"Seine Kommentare ansehen\" tippt.\nwindow.ER_KOMMENTARE = {\n" + zl.join("\n") + "\n};\n";
+  }
+  return s;
 }
+function kommSchalter(el) { lsSet("adventErKommGeben26", !!el.checked); }
 function exportieren() {
   document.getElementById("exportText").value = dateiInhalt();
   document.getElementById("exportBox").style.display = "";
@@ -1021,11 +1029,15 @@ function htmlAwDaten() {
     let zeilen = "";
     VER.forEach(v => {
       const ihr = b[v[0]], meins = wert(wahl, t.d, v[0]);
-      if (ihr === undefined && !meins) return;
+      if (ihr === undefined && !meins && !(verb[v[0] === "a" ? String(t.d) : t.d + "b"]) && !(zeigeNotiz && notiz[v[0] === "a" ? String(t.d) : t.d + "b"])) return;
       const ihrBuch = ihr === undefined ? "" : HERBUCH[String(ihr)];
       if (ihr !== undefined) { sie++; if (meins) { if (meins === ihrBuch) gleich++; else abw++; } }
       const abwChip = (ihr !== undefined && meins) ? (meins === ihrBuch ? '<span class="chip">gleich</span>' : '<span class="chip" style="border-color:var(--gold);color:#f3e7c0">abweichend</span>') : "";
-      zeilen += '<div style="margin:6px 0"><b>' + v[1] + ' ' + (v[0] === "a" ? "Aufgabe" : "Alternative") + ':</b> Sie ' + (ihr === undefined ? "–" : HER[String(ihr)]) + ' · Du ' + (meins ? SYM[meins] : "–") + ' ' + abwChip + '</div>';
+      const vk = v[0] === "a" ? String(t.d) : t.d + "b", ihrN = zeigeNotiz ? (notiz[vk] || "") : "";
+      const sieBox = ihrN ? '<div style="font-size:.85rem;padding:6px 8px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);border-radius:6px"><div style="opacity:.7;font-size:.72rem;margin-bottom:2px">Sie</div>' + ve(ihrN) + '</div>' : "";
+      const duBox = '<div><div style="opacity:.7;font-size:.72rem;margin-bottom:2px">Du</div><textarea rows="3" maxlength="600" data-v="' + vk + '" oninput="verbTippen(this)" placeholder="Mein Kommentar …" style="height:auto;font-size:.85rem;width:100%;box-sizing:border-box;font-family:inherit">' + ve(verb[vk] || "") + '</textarea></div>';
+      const komm = sieBox ? '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px">' + sieBox + duBox + '</div>' : '<div style="margin-top:6px">' + duBox + '</div>';
+      zeilen += '<div style="margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:10px"><div><b>' + v[1] + ' ' + (v[0] === "a" ? "Aufgabe" : "Alternative") + ':</b> Sie ' + (ihr === undefined ? "–" : HER[String(ihr)]) + ' · Du ' + (meins ? SYM[meins] : "–") + ' ' + abwChip + '</div>' + komm + '</div>';
     });
     const n = notiz[t.d], nb = notiz[t.d + "b"];
     const sw = stWahl[t.d], swO = sw ? (sw.o || sw.v) : "";
@@ -1051,9 +1063,7 @@ function htmlAwDaten() {
     const her = (k ? k.w : t.w) !== "Er";
     return '<div class="zeile ' + (her ? "her" : "his") + '" id="tk' + t.d + '" data-tok="' + tok + '" style="padding:14px 16px 14px' + (zeigen ? '' : ';display:none') + '"><div class="kopf" style="margin-bottom:6px"><div class="nr" style="font-size:1.5rem"><small>Türchen</small>' + t.d + (aktuellNeu && AW.neu[t.d] ? '<span class="gtag">Neu</span>' : "") + '</div><div class="karte">Karte ' + t.k + '</div></div>' +
       '<div style="opacity:.8;font-size:.85rem;margin-bottom:6px">' + ve(kurzText(k)) + '</div>' + zeilen +
-      (zeigeNotiz && n ? '<div style="margin:8px 0;padding:8px 10px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);font-size:.9rem">Aufgabe: „' + ve(n) + '“</div>' : "") +
-      (zeigeNotiz && nb ? '<div style="margin:8px 0;padding:8px 10px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);font-size:.9rem">Alternative: „' + ve(nb) + '“</div>' : "") +
-      '<textarea rows="2" maxlength="600" data-v="' + t.d + '" oninput="verbTippen(this)" placeholder="Für nächstes Mal …" style="height:auto;margin-top:6px;font-size:.88rem">' + ve(verb[t.d] || "") + '</textarea></div>';
+      '</div>';
   }).join("");
   let nHerz = 0, nErl = 0, nNach = 0, nOff = 0; const sv = { hingabe: 0, naehe: 0, feuer: 0 }, svH = { hingabe: 0, naehe: 0, feuer: 0 }, svR = { hingabe: 0, naehe: 0, feuer: 0 }, svU = { hingabe: 0, naehe: 0, feuer: 0 };
   TAGE.forEach(function (t) {
@@ -1106,27 +1116,72 @@ function htmlAwDaten() {
   return heuteBtn + '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
     (karten2 ? navHtml : "") + '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
-    '<h3 style="margin-top:14px">Meine Notizen „Für nächstes Mal“</h3><p id="awNotizStand" class="hinweis" style="text-align:left;margin:0 0 6px"></p><div class="zeile2"><button class="mini" onclick="notizenSichern()">Notizen sichern (Datei)</button><label class="mini" style="cursor:pointer">Notizen laden<input type="file" accept=".json" style="display:none" onchange="notizenLaden(this)"></label></div>' +
+    '<h3 style="margin-top:14px">Meine Kommentare</h3><p id="awNotizStand" class="hinweis" style="text-align:left;margin:0 0 6px"></p><div class="zeile2"><button class="mini" onclick="notizenSichern()">Kommentare sichern (Datei)</button><label class="mini" style="cursor:pointer">Kommentare laden<input type="file" accept=".json" style="display:none" onchange="notizenLaden(this)"></label><button class="mini" onclick="notizenVomServer()">Kommentare vom Server laden</button></div>' +
     '<h3 style="margin-top:14px">Handywechsel</h3><p class="hinweis" style="text-align:left;margin:0 0 6px">Der Link enthält ihre Angaben im Klartext. Nur direkt an sie senden.</p><div class="zeile2"><button class="mini" onclick="linkErzeugen()">Wiederherstellungs-Link erzeugen</button><button class="mini" onclick="wiederherstellungsDatei()">Datei herunterladen</button></div>' +
     '<input type="text" id="awLink" readonly style="margin-top:8px;display:' + (AW.link ? "" : "none") + '" value="' + ve(AW.link) + '"><div class="zeile2"><button class="mini" id="awLinkK" style="display:' + (AW.link ? "" : "none") + '" onclick="linkKopieren()">Link kopieren</button></div><div id="awM2" class="hinweis"></div></div>';
 }
-function verbTippen(el) { const v = lsGet(VNK, {}); const d = el.getAttribute("data-v"); if (el.value) v[d] = el.value; else delete v[d]; lsSet(VNK, v); lsSet("adventErVerbGeaendert26", Date.now()); notizStand(); }
+function verbTippen(el) { const v = lsGet(VNK, {}); const d = el.getAttribute("data-v"); if (el.value) v[d] = el.value; else delete v[d]; lsSet(VNK, v); lsSet("adventErVerbGeaendert26", Date.now()); notizStand(); notizServerPlanen(); }
 function notizStand() {
   const e = document.getElementById("awNotizStand"); if (!e) return;
   const g = lsGet("adventErVerbGesichert26", 0), ae = lsGet("adventErVerbGeaendert26", 0), n = Object.keys(lsGet(VNK, {})).length;
-  if (!n) { e.textContent = "Noch keine eigenen Notizen."; e.style.color = ""; return; }
+  if (!n) { e.textContent = "Noch keine eigenen Kommentare."; e.style.color = ""; return; }
   const dt = g ? new Date(g).toLocaleString("de-DE") : "noch nie";
   const offen = !g || ae > g;
-  e.textContent = n + " Notiz" + (n === 1 ? "" : "en") + " · zuletzt gesichert: " + dt + (offen ? " · seitdem geändert" : "");
-  e.style.color = offen ? "var(--gold)" : "";
+  const sv = lsGet("adventErVerbServer26", 0), svOffen = !sv || ae > sv;
+  e.innerHTML = n + " Kommentar" + (n === 1 ? "" : "e") + "<br>Datei: " + dt + (offen ? " · seitdem geändert" : "") + "<br>Server: " + (sv ? new Date(sv).toLocaleString("de-DE") : "noch nicht gesichert") + (sv && svOffen ? " · wird gesichert …" : "");
+  e.style.color = (offen && svOffen) ? "var(--gold)" : "";
+}
+let nSyncT = null;
+function notizServerPlanen() { clearTimeout(nSyncT); nSyncT = setTimeout(notizServerSichern, 4000); }
+async function notizVerschluesseln(obj, pubJwk) {
+  const pk = await crypto.subtle.importKey("jwk", pubJwk, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["encrypt"]);
+  const aes = await crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, true, ["encrypt"]);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const klar = new TextEncoder().encode(JSON.stringify({ v: 1, t: Date.now(), keys: obj }));
+  const c = await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, aes, klar);
+  const k = await crypto.subtle.encrypt({ name: "RSA-OAEP" }, pk, await crypto.subtle.exportKey("raw", aes));
+  const b64 = function (buf) { const b = new Uint8Array(buf); let s = ""; for (let i = 0; i < b.length; i++) s += String.fromCharCode(b[i]); return btoa(s); };
+  return { v: 1, k: b64(k), iv: b64(iv), c: b64(c) };
+}
+async function notizServerSichern() {
+  try {
+    const c = cfg(), b = schluesselBlob(); if (!c.url || !c.slotTest || !b || !b.pub) return;
+    const v = lsGet(VNK, {}); if (!Object.keys(v).length) return;
+    const t0 = lsGet("adventErVerbGeaendert26", 0);
+    const paket = await notizVerschluesseln({ notizen: v }, b.pub);
+    const r = await fetch(c.url.replace(/\/+$/, "") + "/put/" + c.slotTest + "-n", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(paket) });
+    if (r.status === 429) { nSyncT = setTimeout(notizServerSichern, 7000); return; }
+    if (!r.ok) throw new Error("worker");
+    lsSet("adventErVerbServer26", Math.max(Date.now(), t0 + 1)); notizStand();
+  } catch (e) { nSyncT = setTimeout(notizServerSichern, 60000); }
+}
+function notizenZusammenfuehren(notizen, quelle) {
+  const alt = lsGet(VNK, {}), nAlt = Object.keys(alt).length, nNeu = Object.keys(notizen).length;
+  if (nAlt && !confirm("Auf diesem Gerät gibt es schon " + nAlt + " Kommentare. Mit den " + nNeu + " Kommentaren " + quelle + " zusammenführen? Bei gleichem Feld gewinnt " + quelle + ".")) return false;
+  const neu = Object.assign({}, alt);
+  Object.keys(notizen).forEach(function (k) { if (/^\d+b?$/.test(k) && typeof notizen[k] === "string") neu[k] = notizen[k].slice(0, 600); });
+  lsSet(VNK, neu); lsSet("adventErVerbGesichert26", Date.now()); lsSet("adventErVerbGeaendert26", Date.now() - 1);
+  return true;
+}
+async function notizenVomServer() {
+  try {
+    if (!AW.priv || !AW.token) { mel("awM2", "Bitte zuerst oben mit dem Passwort abrufen.", true); return; }
+    const c = cfg();
+    const r = await workerGet("/get/" + c.slotTest + "-n?v=latest", AW.token);
+    const d = await entschluesseln(r.paket, AW.priv);
+    const n = d && d.keys && d.keys.notizen;
+    if (!n || typeof n !== "object") throw new Error("Auf dem Server liegen keine Kommentare.");
+    if (!notizenZusammenfuehren(n, "vom Server")) return;
+    zeichne(); mel("awM2", "Kommentare vom Server geladen (Stand " + new Date(r.t).toLocaleString("de-DE") + ").", false);
+  } catch (e) { mel("awM2", e.message || "Nicht möglich.", true); }
 }
 function notizenSichern() {
   const v = lsGet(VNK, {});
-  if (!Object.keys(v).length) { mel("awM2", "Es gibt noch keine eigenen Notizen.", true); return; }
+  if (!Object.keys(v).length) { mel("awM2", "Es gibt noch keine eigenen Kommentare.", true); return; }
   const blob = new Blob([JSON.stringify({ v: 1, art: "notizen-fuer-naechstes-mal", t: Date.now(), notizen: v })], { type: "application/json" });
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "meine-notizen.json"; document.body.appendChild(a); a.click(); a.remove();
   lsSet("adventErVerbGesichert26", Date.now()); notizStand();
-  mel("awM2", "Notizen als Datei gespeichert.", false);
+  mel("awM2", "Kommentare als Datei gespeichert.", false);
 }
 function notizenLaden(inp) {
   const f = inp.files[0]; if (!f) return;
@@ -1135,12 +1190,8 @@ function notizenLaden(inp) {
     try {
       const d = JSON.parse(r.result);
       if (!d || d.art !== "notizen-fuer-naechstes-mal" || typeof d.notizen !== "object") throw new Error("falsche Datei");
-      const alt = lsGet(VNK, {}), nAlt = Object.keys(alt).length, nNeu = Object.keys(d.notizen).length;
-      if (nAlt && !confirm("Auf diesem Gerät gibt es schon " + nAlt + " Notizen. Mit den " + nNeu + " Notizen aus der Datei zusammenführen? Bei gleichem Türchen gewinnt die Datei.")) return;
-      const neu = Object.assign({}, alt);
-      Object.keys(d.notizen).forEach(function (k) { if (/^\d+$/.test(k) && typeof d.notizen[k] === "string") neu[k] = d.notizen[k].slice(0, 600); });
-      lsSet(VNK, neu); lsSet("adventErVerbGesichert26", Date.now()); lsSet("adventErVerbGeaendert26", Date.now() - 1);
-      zeichne(); mel("awM2", "Notizen geladen.", false);
+      if (!notizenZusammenfuehren(d.notizen, "aus der Datei")) return;
+      zeichne(); mel("awM2", "Kommentare geladen.", false);
     } catch (e) { mel("awM2", "Die Datei passt nicht.", true); }
     inp.value = "";
   };
@@ -1163,7 +1214,7 @@ function rueckblickKopieren() {
     const oa = Number(oeK[t.d]) || 0;
     if (oa) zus.push("geöffnet am " + (oa % 100) + "." + (Math.floor(oa / 100) % 100) + "." + (awNachgeholt(oa, t.d) ? " (nachgeholt)" : ""));
     VER.forEach(v => { const ihr = b[v[0]], meins = wert(wahl, t.d, v[0]); if (ihr !== undefined || meins) teile.push(v[1] + ": Sie " + (ihr === undefined ? "–" : HER[String(ihr)]) + ", ich " + (meins ? SYM[meins] : "–")); });
-    if (teile.length || verb[t.d] || zus.length) zl.push("Türchen " + t.d + " (Karte " + t.k + "): " + teile.join(" | ") + (zus.length ? "\n   " + zus.join(" · ") : "") + (verb[t.d] ? "\n   Für nächstes Mal: " + verb[t.d] : ""));
+    if (teile.length || verb[t.d] || verb[t.d + "b"] || zus.length) zl.push("Türchen " + t.d + " (Karte " + t.k + "): " + teile.join(" | ") + (zus.length ? "\n   " + zus.join(" · ") : "") + (verb[t.d] ? "\n   Kommentar (Aufgabe): " + verb[t.d] : "") + (verb[t.d + "b"] ? "\n   Kommentar (Alternative): " + verb[t.d + "b"] : ""));
   });
   const w3 = awTeil("adventWunsch26"), wz = WUNSCH.filter(f => w3[f[0]]).map(f => f[1] + ": " + w3[f[0]]);
   const kopf = "Stimmungen: Geborgen " + svz.hingabe + "×, Verspielt " + svz.naehe + "×, Intensiv " + svz.feuer + "× · Herzen: " + nH + " · erledigt: " + nE + "\n\n";
@@ -1182,6 +1233,7 @@ function wiederherstellungsDatei() {
 window.addEventListener("hashchange", () => { zeichne(); window.scrollTo(0, 0); });
 const hatGespeichert = laden();
 ladeAusDatei(true, !hatGespeichert);
+try { document.getElementById("kommGeben").checked = !!lsGet("adventErKommGeben26", false); } catch (e) {}
 zeichne();
 try { ePushStart(); } catch (e) {}
 setTimeout(() => { const g = document.querySelector('.kachel.gestern'); if (g && !aktuellerTag()) g.scrollIntoView({ block: 'center' }); }, 200);
