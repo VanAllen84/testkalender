@@ -1076,6 +1076,21 @@ function htmlAwDaten() {
     '<div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Abweichend (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
     '<div style="font-size:.8rem;opacity:.8;margin:14px 0 6px">Springe zu Türchen</div><div style="display:flex;flex-wrap:wrap;gap:6px">' +
     kartenTage.map(function (d) { return '<button type="button" class="mini" style="padding:6px 0;min-width:36px;text-align:center" onclick="awSpringe(' + d + ')">' + d + '</button>'; }).join("") + '</div></div></div>';
+  let heuteBtn = "";
+  { const jetztH = new Date();
+    if (jetztH.getFullYear() === 2026 && jetztH.getMonth() === 11) {
+      const hd = Math.min(jetztH.getDate(), 24);
+      let geoL = []; try { geoL = JSON.parse((AW.daten.keys || {}).adventGeoeffnet26 || "[]") || []; } catch (e) {}
+      const offen = !!(oeAm[hd] || geoL.indexOf(hd) >= 0), bh = bew[hd] || {};
+      const dau = function (v) { return v === undefined ? "–" : (HER[String(v)] || "–"); };
+      const wh = stWahl[hd], so = wh && (wh.o || wh.v), hzH = herzen[hd] && Object.keys(herzen[hd]).some(function (x) { return herzen[hd][x]; });
+      const teile = [offen ? '<span style="color:#6fcf97;font-weight:700">&#10003; ge\u00f6ffnet</span>' : '<span style="color:#eb5757;font-weight:700">&#10007; noch nicht ge\u00f6ffnet</span>'];
+      if (so && STNAME[so]) teile.push(STNAME[so]);
+      if (bh.a !== undefined || bh.b !== undefined) teile.push("A " + dau(bh.a) + " \u00b7 B " + dau(bh.b));
+      if (hzH) teile.push("&#9829;");
+      if (erled[hd]) teile.push("&#10003; erledigt");
+      heuteBtn = '<button type="button" onclick="awSpringe(' + hd + ')" style="display:block;width:100%;margin-top:14px;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid var(--gold);background:rgba(255,255,255,.04);color:var(--text);font-family:inherit;font-size:.92rem;cursor:pointer"><span style="color:var(--gold);font-size:.78rem;letter-spacing:1px;text-transform:uppercase">Heute \u00b7 T\u00fcrchen ' + hd + '</span><br>' + teile.join(' &nbsp;\u00b7&nbsp; ') + '</button>';
+    } }
   const vers = '<select onchange="awVersion(this)" style="background:#0b0b0f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;max-width:100%">' + AW.versionen.map(v => '<option value="' + v + '"' + (v === AW.stand ? " selected" : "") + '>' + new Date(v).toLocaleString("de-DE") + '</option>').join("") + '</select>';
   const neuest = AW.versionen[0], alter = Date.now() - neuest, jetztD = new Date();
   const imDez = jetztD.getFullYear() === 2026 && jetztD.getMonth() === 11 && jetztD.getDate() <= 24;
@@ -1085,7 +1100,7 @@ function htmlAwDaten() {
   const neuZeile = !aktuell ? "" : (!AW.hatBasis ? '<p style="margin:6px 0 0;opacity:.8">Erster Abruf auf diesem Gerät: ab jetzt wird „Neu“ markiert.</p>' : (nNeu ? '<p style="margin:6px 0 0"><b>' + nNeu + ' neu seit dem letzten Abruf.</b></p>' : '<p style="margin:6px 0 0;opacity:.8">Nichts Neues seit dem letzten Abruf.</p>'));
   const wunschT = WUNSCH.map(f => w2[f[0]] ? '<div style="margin:8px 0 0"><b>' + f[1] + '</b><div style="margin-top:3px;padding:8px 10px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);white-space:pre-wrap">' + ve(w2[f[0]]) + '</div></div>' : "").join("");
   const wunschKarte = wunschT ? '<div class="gh" style="margin-top:14px"><h3>Für ein nächstes Mal ' + (aktuell && AW.neu.w ? '<span class="gtag">Neu</span>' : "") + '</h3>' + wunschT + '</div>' : "";
-  return '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
+  return heuteBtn + '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
     (karten2 ? navHtml : "") + '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
     '<h3 style="margin-top:14px">Meine Notizen „Für nächstes Mal“</h3><p id="awNotizStand" class="hinweis" style="text-align:left;margin:0 0 6px"></p><div class="zeile2"><button class="mini" onclick="notizenSichern()">Notizen sichern (Datei)</button><label class="mini" style="cursor:pointer">Notizen laden<input type="file" accept=".json" style="display:none" onchange="notizenLaden(this)"></label></div>' +
