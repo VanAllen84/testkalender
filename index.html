@@ -1700,7 +1700,7 @@
                 localStorage.removeItem("adventWahl26");
                 localStorage.removeItem("adventBewertung26"); localStorage.removeItem("adventBewDatum26");
                 localStorage.removeItem("adventSpaeter26");
-                localStorage.removeItem("adventNotiz26"); localStorage.removeItem("adventErledigt26"); localStorage.removeItem("adventHerz26"); localStorage.removeItem("adventOeffnetAm26"); localStorage.removeItem("adventMeld26"); localStorage.removeItem("adventKommAn26");
+                localStorage.removeItem("adventNotiz26"); localStorage.removeItem("adventErledigt26"); localStorage.removeItem("adventHerz26"); localStorage.removeItem("adventOeffnetAm26"); localStorage.removeItem("adventMeld26"); localStorage.removeItem("adventLandingGesehen26"); localStorage.removeItem("adventKommAn26");
                 localStorage.removeItem("adventLese26"); localStorage.removeItem("adventWunsch26");
                 history.replaceState(null, "", location.pathname);
             }
@@ -3131,6 +3131,7 @@
         }
 
         function zeigeTuerenUebersicht() {
+            try { localStorage.setItem("adventLandingGesehen26", "1"); } catch (e) {}
             document.getElementById("finaleScreen").classList.add("hidden");
             document.getElementById("auswertungScreen").classList.add("hidden");
             document.getElementById("landingScreen").classList.add("hidden");
@@ -3814,6 +3815,18 @@ function testResetAusfuehren() {
     } catch (e) {}
     location.replace(location.pathname);
 }
+</script>
+<script>
+// Ab dem zweiten Start landet sie direkt auf der Türchen-Auswahl. Die Anleitung bleibt über "Zurück zur Anleitung" erreichbar.
+document.addEventListener("DOMContentLoaded", function () {
+    try {
+        const landing = document.getElementById("landingScreen");
+        if (!landing || landing.classList.contains("hidden")) return;
+        let schonGestartet = localStorage.getItem("adventLandingGesehen26") === "1";
+        if (!schonGestartet) { try { schonGestartet = geoeffnetListe().length > 0; } catch (e) {} }
+        if (schonGestartet) zeigeTuerenUebersicht();
+    } catch (e) {}
+});
 </script>
 </body>
 </html>
