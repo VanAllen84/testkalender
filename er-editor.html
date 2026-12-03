@@ -126,6 +126,7 @@
   @media (prefers-reduced-motion: reduce) { .sw i, .sw i::after { transition:none; } }
   .gh input[type=password], .gh input[type=text] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:.9rem; font-family:Consolas,Menlo,monospace; }
   .gh .zeile2 { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
+  #awOv button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.82rem; font-family:inherit; }
   .gh button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.82rem; font-family:inherit; }
   .hc { max-width:520px; margin:14px auto 0; display:grid; gap:12px; }
   .hc-stand { font-size:.78rem; opacity:.75; text-align:center; }
@@ -854,7 +855,7 @@ function zeichneAnsicht(box, av) {
   box.appendChild(kopf);
   const d = document.createElement("div");
   d.innerHTML = av === "einrichtung" ? htmlEinrichtung() : av === "status" ? htmlHealth() : htmlAntworten();
-  box.appendChild(d);
+  box.appendChild(d);  notizStand();
 }
 function mel(id, t, fehler) { const e = document.getElementById(id); if (e) { e.className = "hinweis " + (fehler ? "fehler" : "ok"); e.innerText = t; } }
 function htmlEinrichtung() {
@@ -936,13 +937,17 @@ async function configSenden(qs) {
 
 const PWUSER = '<input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none">';
 function awNachgeholt(oa, tag) { const T = oa % 100, M = Math.floor(oa / 100) % 100, J = Math.floor(oa / 10000); return J !== 2026 || M !== 12 || T > tag; }
+function awOverlay(an) { const o = document.getElementById("awOv"); if (o) o.style.display = an ? "flex" : "none"; }
 function awFilter(k) {
   AW.filter = k;
+  const dot = document.getElementById("awFabDot"); if (dot) dot.style.display = k === "alle" ? "none" : "block";
+  awOverlay(false);
   document.querySelectorAll("[data-tok]").forEach(function (c) { const t = (c.getAttribute("data-tok") || "").split(" "); c.style.display = (k === "alle" || t.indexOf(k) >= 0) ? "" : "none"; });
   document.querySelectorAll("#awFilter button").forEach(function (b) { b.style.borderColor = b.getAttribute("data-f") === k ? "var(--gold)" : ""; b.style.color = b.getAttribute("data-f") === k ? "var(--gold)" : ""; });
 }
 function awSpringe(d) {
   const el = document.getElementById("tk" + d); if (!el) return;
+  awOverlay(false);
   if (el.style.display === "none") awFilter("alle");
   el.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -980,15 +985,18 @@ async function awAbrufen(version) {
 function awNeuBerechnen() {
   // Merkt sich nur Kennzahlen (Hashes), keine lesbaren Inhalte. Markiert, was seit dem letzten Abruf neu oder geändert ist.
   const bew = awTeil("adventBewertung26"), notiz = awTeil("adventNotiz26"), w = awTeil("adventWunsch26"), zeigeNotiz = lsGet(NSK, false);
+  const hzN = awTeil("adventHerz26"), erN = awTeil("adventErledigt26"), oeN = awTeil("adventOeffnetAm26"), waN = awTeil("adventWahl26");
   const alt = lsGet(GESEHEN, null), neu = {}, jetzt = {};
   for (let d = 1; d <= 24; d++) {
     const r = hasch(JSON.stringify(bew[d] || null)), n = hasch((notiz[d] || "") + "|" + (notiz[d + "b"] || ""));
     const a = alt && alt[d];
+    const hatX = !!(hzN[d] || erN[d] || oeN[d] || waN[d]), x = hasch(JSON.stringify([hzN[d] || null, erN[d] || null, oeN[d] || null, waN[d] || null]));
     if (alt) {
       if (a ? a.r !== r : !!bew[d]) neu[d] = 1;
       else if (zeigeNotiz && (a ? a.n !== n : !!(notiz[d] || notiz[d + "b"]))) neu[d] = 1;
+      else if (a ? (a.x !== undefined && a.x !== x) : hatX) neu[d] = 1;
     }
-    jetzt[d] = { r: r, n: zeigeNotiz ? n : (a ? a.n : hasch("")) };
+    jetzt[d] = { r: r, n: zeigeNotiz ? n : (a ? a.n : hasch("")), x: x };
   }
   const wh = hasch(JSON.stringify(w));
   if (alt && alt.w !== wh && Object.keys(w).length) neu.w = 1;
@@ -1044,22 +1052,30 @@ function htmlAwDaten() {
       (zeigeNotiz && nb ? '<div style="margin:8px 0;padding:8px 10px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);font-size:.9rem">Alternative: „' + ve(nb) + '“</div>' : "") +
       '<textarea rows="2" maxlength="600" data-v="' + t.d + '" oninput="verbTippen(this)" placeholder="Für nächstes Mal …" style="height:auto;margin-top:6px;font-size:.88rem">' + ve(verb[t.d] || "") + '</textarea></div>';
   }).join("");
-  let nHerz = 0, nErl = 0, nNach = 0, nOff = 0; const sv = { hingabe: 0, naehe: 0, feuer: 0 };
+  let nHerz = 0, nErl = 0, nNach = 0, nOff = 0; const sv = { hingabe: 0, naehe: 0, feuer: 0 }, svH = { hingabe: 0, naehe: 0, feuer: 0 }, svR = { hingabe: 0, naehe: 0, feuer: 0 }, svU = { hingabe: 0, naehe: 0, feuer: 0 };
   TAGE.forEach(function (t) {
     const hh = herzen[t.d]; if (hh) nHerz += Object.keys(hh).filter(function (x) { return hh[x]; }).length;
     const bb = bew[t.d] || {}; if (erled[t.d] || bb.a !== undefined || bb.b !== undefined) nErl++;
     const oa2 = Number(oeAm[t.d]) || 0; if (oa2) { nOff++; if (awNachgeholt(oa2, t.d)) nNach++; }
     const w3 = stWahl[t.d], o3 = w3 && (w3.o || w3.v); if (sv[o3] !== undefined) sv[o3]++;
+    if (hh) Object.keys(svH).forEach(function (x) { if (hh[x]) svH[x]++; });
+    if (sv[o3] !== undefined) ["a", "b"].forEach(function (q) { if (bb[q] !== undefined) { svR[o3]++; if (Number(bb[q]) === 1) svU[o3]++; } });
   });
-  const kachel = function (zahl, text) { return '<div style="background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center"><div style="font-size:1.25rem;line-height:1.2">' + zahl + '</div><div style="font-size:.72rem;opacity:.75">' + text + '</div></div>'; };
+  const kachel = function (zahl, text, extra) { return '<div style="background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center"><div style="font-size:1.25rem;line-height:1.2">' + zahl + '</div><div style="font-size:.72rem;opacity:.75">' + text + '</div>' + (extra ? '<div style="font-size:.7rem;opacity:.85;margin-top:3px">' + extra + '</div>' : "") + '</div>'; };
+  const stimExtra = function (k) { return '&#9829; ' + svH[k] + (svR[k] ? ' · &#128077; ' + svU[k] + '/' + svR[k] : ''); };
   const raster = function (inh) { return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:10px 0 0">' + inh + '</div>'; };
   const statHtml = raster(kachel(nOff, "geöffnet") + kachel(nErl, "erledigt") + kachel(sie, "Bewertungen") + kachel("&#9829; " + nHerz, "Herzen") + kachel(nNach, "nachgeholt")) +
     '<div style="font-size:.8rem;opacity:.8;margin:12px 0 0">Gewählte Stimmungen</div>' +
-    raster(kachel(sv.hingabe, "Geborgen") + kachel(sv.naehe, "Verspielt") + kachel(sv.feuer, "Intensiv"));
+    raster(kachel(sv.hingabe, "Geborgen", stimExtra("hingabe")) + kachel(sv.naehe, "Verspielt", stimExtra("naehe")) + kachel(sv.feuer, "Intensiv", stimExtra("feuer"))) +
+    '<div style="font-size:.7rem;opacity:.6;margin:6px 0 0">&#9829; = Herzen für diese Stimmung · &#128077; = gut bewertete von allen bewerteten Aufgaben und Alternativen an Tagen mit dieser Stimmung</div>';
   const chip = function (k, text) { const an = (AW.filter || "alle") === k; return '<button type="button" class="mini" data-f="' + k + '" onclick="awFilter(\'' + k + '\')"' + (an ? ' style="border-color:var(--gold);color:var(--gold)"' : '') + '>' + text + '</button>'; };
-  const navHtml = '<div class="gh" style="margin-top:14px"><div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Abweichend (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
-    '<div style="font-size:.8rem;opacity:.8;margin:12px 0 6px">Springe zu Türchen</div><div style="display:flex;flex-wrap:wrap;gap:6px">' +
-    kartenTage.map(function (d) { return '<button type="button" class="mini" style="padding:6px 0;min-width:36px;text-align:center" onclick="awSpringe(' + d + ')">' + d + '</button>'; }).join("") + '</div></div>';
+  const trichter = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>';
+  const navHtml = '<button type="button" id="awFab" aria-label="Filter und Sprung" onclick="awOverlay(true)" style="position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,11,15,.94);color:var(--gold);display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.5)">' + trichter + '<span id="awFabDot" style="position:absolute;top:5px;right:5px;width:9px;height:9px;border-radius:50%;background:var(--gold);display:' + ((AW.filter || "alle") === "alle" ? "none" : "block") + '"></span></button>' +
+    '<div id="awOv" onclick="if(event.target===this)awOverlay(false)" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:70;background:rgba(0,0,0,.6);align-items:flex-end;justify-content:center"><div style="width:100%;max-width:520px;box-sizing:border-box;background:#121217;border:1px solid var(--line);border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-height:80vh;overflow:auto">' +
+    '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h3 style="margin:0">Filter und Sprung</h3><button type="button" class="mini" onclick="awOverlay(false)">Schließen</button></div>' +
+    '<div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Abweichend (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
+    '<div style="font-size:.8rem;opacity:.8;margin:14px 0 6px">Springe zu Türchen</div><div style="display:flex;flex-wrap:wrap;gap:6px">' +
+    kartenTage.map(function (d) { return '<button type="button" class="mini" style="padding:6px 0;min-width:36px;text-align:center" onclick="awSpringe(' + d + ')">' + d + '</button>'; }).join("") + '</div></div></div>';
   const vers = '<select onchange="awVersion(this)" style="background:#0b0b0f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;max-width:100%">' + AW.versionen.map(v => '<option value="' + v + '"' + (v === AW.stand ? " selected" : "") + '>' + new Date(v).toLocaleString("de-DE") + '</option>').join("") + '</select>';
   const neuest = AW.versionen[0], alter = Date.now() - neuest, jetztD = new Date();
   const imDez = jetztD.getFullYear() === 2026 && jetztD.getMonth() === 11 && jetztD.getDate() <= 24;
@@ -1072,10 +1088,46 @@ function htmlAwDaten() {
   return '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
     (karten2 ? navHtml : "") + '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
+    '<h3 style="margin-top:14px">Meine Notizen „Für nächstes Mal“</h3><p id="awNotizStand" class="hinweis" style="text-align:left;margin:0 0 6px"></p><div class="zeile2"><button class="mini" onclick="notizenSichern()">Notizen sichern (Datei)</button><label class="mini" style="cursor:pointer">Notizen laden<input type="file" accept=".json" style="display:none" onchange="notizenLaden(this)"></label></div>' +
     '<h3 style="margin-top:14px">Handywechsel</h3><p class="hinweis" style="text-align:left;margin:0 0 6px">Der Link enthält ihre Angaben im Klartext. Nur direkt an sie senden.</p><div class="zeile2"><button class="mini" onclick="linkErzeugen()">Wiederherstellungs-Link erzeugen</button><button class="mini" onclick="wiederherstellungsDatei()">Datei herunterladen</button></div>' +
     '<input type="text" id="awLink" readonly style="margin-top:8px;display:' + (AW.link ? "" : "none") + '" value="' + ve(AW.link) + '"><div class="zeile2"><button class="mini" id="awLinkK" style="display:' + (AW.link ? "" : "none") + '" onclick="linkKopieren()">Link kopieren</button></div><div id="awM2" class="hinweis"></div></div>';
 }
-function verbTippen(el) { const v = lsGet(VNK, {}); const d = el.getAttribute("data-v"); if (el.value) v[d] = el.value; else delete v[d]; lsSet(VNK, v); }
+function verbTippen(el) { const v = lsGet(VNK, {}); const d = el.getAttribute("data-v"); if (el.value) v[d] = el.value; else delete v[d]; lsSet(VNK, v); lsSet("adventErVerbGeaendert26", Date.now()); notizStand(); }
+function notizStand() {
+  const e = document.getElementById("awNotizStand"); if (!e) return;
+  const g = lsGet("adventErVerbGesichert26", 0), ae = lsGet("adventErVerbGeaendert26", 0), n = Object.keys(lsGet(VNK, {})).length;
+  if (!n) { e.textContent = "Noch keine eigenen Notizen."; e.style.color = ""; return; }
+  const dt = g ? new Date(g).toLocaleString("de-DE") : "noch nie";
+  const offen = !g || ae > g;
+  e.textContent = n + " Notiz" + (n === 1 ? "" : "en") + " · zuletzt gesichert: " + dt + (offen ? " · seitdem geändert" : "");
+  e.style.color = offen ? "var(--gold)" : "";
+}
+function notizenSichern() {
+  const v = lsGet(VNK, {});
+  if (!Object.keys(v).length) { mel("awM2", "Es gibt noch keine eigenen Notizen.", true); return; }
+  const blob = new Blob([JSON.stringify({ v: 1, art: "notizen-fuer-naechstes-mal", t: Date.now(), notizen: v })], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "meine-notizen.json"; document.body.appendChild(a); a.click(); a.remove();
+  lsSet("adventErVerbGesichert26", Date.now()); notizStand();
+  mel("awM2", "Notizen als Datei gespeichert.", false);
+}
+function notizenLaden(inp) {
+  const f = inp.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = function () {
+    try {
+      const d = JSON.parse(r.result);
+      if (!d || d.art !== "notizen-fuer-naechstes-mal" || typeof d.notizen !== "object") throw new Error("falsche Datei");
+      const alt = lsGet(VNK, {}), nAlt = Object.keys(alt).length, nNeu = Object.keys(d.notizen).length;
+      if (nAlt && !confirm("Auf diesem Gerät gibt es schon " + nAlt + " Notizen. Mit den " + nNeu + " Notizen aus der Datei zusammenführen? Bei gleichem Türchen gewinnt die Datei.")) return;
+      const neu = Object.assign({}, alt);
+      Object.keys(d.notizen).forEach(function (k) { if (/^\d+$/.test(k) && typeof d.notizen[k] === "string") neu[k] = d.notizen[k].slice(0, 600); });
+      lsSet(VNK, neu); lsSet("adventErVerbGesichert26", Date.now()); lsSet("adventErVerbGeaendert26", Date.now() - 1);
+      zeichne(); mel("awM2", "Notizen geladen.", false);
+    } catch (e) { mel("awM2", "Die Datei passt nicht.", true); }
+    inp.value = "";
+  };
+  r.readAsText(f);
+}
 function rueckblickKopieren() {
   const bew = awTeil("adventBewertung26"), verb = lsGet(VNK, {});
   const zl = [];

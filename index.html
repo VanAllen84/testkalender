@@ -3777,7 +3777,7 @@ function testResetAusfuehren() {
     if (!window.confirm("Testkalender zur\u00fccksetzen?\n\nAlle Wahlen, Bewertungen, Notizen, Herzen und ge\u00f6ffneten T\u00fcrchen in DIESER App werden gel\u00f6scht.")) return;
     try {
         const ks = [];
-        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf("advent") === 0) ks.push(k); }
+        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf("advent") === 0 && !/^adventEr(Editor|Gesehen|Gh|Key|NotizSehen|Push|Sich|Verb)/.test(k)) ks.push(k); }
         ks.forEach(function (k) { localStorage.removeItem(k); });
     } catch (e) {}
     location.replace(location.pathname);
