@@ -988,6 +988,7 @@ function awTeil(k) { try { return JSON.parse((AW.daten.keys || {})[k] || "{}") |
 function htmlAwDaten() {
   const bew = awTeil("adventBewertung26"), notiz = awTeil("adventNotiz26"), verb = lsGet(VNK, {});
   const stWahl = awTeil("adventWahl26"), STNAME = { hingabe: "Geborgen", naehe: "Verspielt", feuer: "Intensiv" };
+  const herzen = awTeil("adventHerz26"), erled = awTeil("adventErledigt26"), oeAm = awTeil("adventOeffnetAm26");
   const zeigeNotiz = lsGet(NSK, false), w2 = awTeil("adventWunsch26");
   let sie = 0, gleich = 0, abw = 0;
   const aktuellNeu = AW.stand === AW.versionen[0];
@@ -1008,6 +1009,14 @@ function htmlAwDaten() {
       const swJetzt = sw.v && sw.v !== swO && STNAME[sw.v] ? " (zuletzt gewählt: " + STNAME[sw.v] + ")" : "";
       zeilen = '<div style="margin:6px 0"><b>Stimmung:</b> ' + STNAME[swO] + swJetzt + '</div>' + zeilen;
     }
+    const hz = herzen[t.d] ? ["hingabe", "naehe", "feuer"].filter(function (x) { return herzen[t.d][x] && STNAME[x]; }).map(function (x) { return STNAME[x]; }) : [];
+    const oa = Number(oeAm[t.d]) || 0, oaT = oa % 100, oaM = Math.floor(oa / 100) % 100, oaJ = Math.floor(oa / 10000);
+    const nachgeholt = oa && (oaJ !== 2026 || oaM !== 12 || oaT > t.d);
+    let extra = "";
+    if (hz.length) extra += '<div style="margin:6px 0"><b>&#9829; Gef\u00e4llt ihr:</b> ' + hz.join(", ") + '</div>';
+    if (erled[t.d]) extra += '<div style="margin:6px 0"><b>&#10003; Aufgabe als erledigt markiert</b></div>';
+    if (oa) extra += '<div style="margin:6px 0"><b>Ge\u00f6ffnet am:</b> ' + oaT + "." + oaM + "." + (nachgeholt ? ' <span style="opacity:.75">(nachgeholt)</span>' : "") + '</div>';
+    zeilen += extra;
     if (!zeilen && !(zeigeNotiz && (n || nb))) return "";
     const her = (k ? k.w : t.w) !== "Er";
     return '<div class="zeile ' + (her ? "her" : "his") + '" style="padding:14px 16px 14px"><div class="kopf" style="margin-bottom:6px"><div class="nr" style="font-size:1.5rem"><small>Türchen</small>' + t.d + (aktuellNeu && AW.neu[t.d] ? '<span class="gtag">Neu</span>' : "") + '</div><div class="karte">Karte ' + t.k + '</div></div>' +
