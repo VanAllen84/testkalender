@@ -19,7 +19,7 @@
   .wrap { max-width:1000px; margin:0 auto; }
   header { text-align:center; padding:34px 0 14px; }
   h1 { font-family:Georgia,'Times New Roman',serif; font-weight:400; color:var(--gold); letter-spacing:2px; font-size:2rem; margin:0 0 6px; }
-  .sub { margin:0; opacity:.75; font-size:.95rem; }
+  .sub { margin:0; opacity:.75; font-size:.9rem; }
   .leiste { position:sticky; top:0; z-index:10; margin:10px -16px 22px; padding:10px 16px 12px; background:rgba(7,7,10,.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
   .leiste-in { max-width:1000px; margin:0 auto; display:flex; align-items:center; gap:14px; flex-wrap:wrap; justify-content:space-between; font-size:.9rem; }
   .bar { flex:1 1 180px; height:6px; border-radius:6px; background:rgba(255,255,255,.1); overflow:hidden; min-width:120px; }
@@ -31,32 +31,32 @@
   .zeile.her { --c:#d2507f; } .zeile.his { --c:#4a8fe0; }
   .kopf { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:14px; }
   .nr { font-family:Georgia,serif; font-size:2.2rem; line-height:1; color:#fff; min-width:2ch; }
-  .nr small { display:block; font-family:'Segoe UI',sans-serif; font-size:.65rem; letter-spacing:2px; text-transform:uppercase; opacity:.6; margin-bottom:2px; }
+  .nr small { display:block; font-family:'Segoe UI',sans-serif; font-size:.72rem; letter-spacing:2px; text-transform:uppercase; opacity:.6; margin-bottom:2px; }
   .chips { display:flex; gap:8px; flex-wrap:wrap; }
-  .chip { font-size:.76rem; letter-spacing:.4px; padding:4px 11px; border-radius:20px; border:1px solid var(--line); background:rgba(255,255,255,.05); }
+  .chip { font-size:.8rem; letter-spacing:.4px; padding:4px 11px; border-radius:20px; border:1px solid var(--line); background:rgba(255,255,255,.05); }
   .chip.her { border-color:#e58aa0; color:#ffd9e2; background:rgba(229,138,160,.14); }
   .chip.his { border-color:#7fb3e6; color:#d6e9fb; background:rgba(127,179,230,.14); }
   .karte { margin-left:auto; font-size:.8rem; opacity:.65; letter-spacing:1px; text-transform:uppercase; }
 
   .optionen { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  .opt { background:rgba(255,255,255,.035); border:1px solid var(--line); border-radius:10px; padding:12px 14px 14px; font-size:.95rem; }
+  .opt { background:rgba(255,255,255,.035); border:1px solid var(--line); border-radius:10px; padding:12px 14px 14px; font-size:.9rem; }
   .opt b { display:flex; align-items:center; gap:8px; font-size:.72rem; letter-spacing:1px; text-transform:uppercase; font-weight:600; color:var(--c); margin-bottom:6px; }
   .opt b span { display:inline-grid; place-items:center; width:20px; height:20px; border-radius:50%; background:var(--c); color:#000; font-size:.72rem; }
   .opt em { display:block; font-style:normal; font-size:.72rem; opacity:.6; margin:-2px 0 6px; }
 
   .opt .text { margin:0 0 12px; min-height:3.2em; }
-  .opt .status { font-size:.82rem; margin:0 0 10px; padding-top:10px; border-top:1px solid var(--line); }
+  .opt .status { font-size:.8rem; margin:0 0 10px; padding-top:10px; border-top:1px solid var(--line); }
   .opt .status b { display:inline; text-transform:none; letter-spacing:0; font-size:inherit; font-weight:600; color:#fff; margin:0; }
   .opt .status .alt { display:block; margin-top:2px; color:#f3e7c0; }
   .opt .btns { display:flex; flex-wrap:wrap; gap:6px; }
-  .opt .btns button { padding:7px 11px; font-size:.82rem; }
+  .opt .btns button { padding:7px 11px; font-size:.8rem; }
   .opt.bew-A { border-color:#4fa874; } .opt.bew-B { border-color:#d4af37; } .opt.bew-C { border-color:#c23b4c; }
   .opt.diff { box-shadow:0 0 0 1px rgba(212,175,55,.55); }
   .unten { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
-  .status { flex:1 1 220px; font-size:.88rem; }
+  .status { flex:1 1 220px; font-size:.9rem; }
   .status .alt { display:block; margin-top:2px; color:#f3e7c0; }
   .btns { display:flex; gap:8px; flex:0 1 auto; }
-  .btns button { display:flex; align-items:center; gap:8px; padding:9px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); cursor:pointer; font-size:.88rem; transition:all .15s; }
+  .btns button { display:flex; align-items:center; gap:8px; padding:9px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); cursor:pointer; font-size:.9rem; transition:all .15s; }
   .btns button:hover { border-color:var(--gold); }
   .btns .e { font-size:1.25rem; line-height:1; }
   .btns button.sel { color:#fff; font-weight:600; }
@@ -66,11 +66,11 @@
   .zeile.geaendert { box-shadow:0 0 0 1px rgba(212,175,55,.55), 0 8px 24px rgba(0,0,0,.35); }
 
   .aktion { display:block; width:100%; max-width:520px; margin:12px auto 0; padding:14px; font-size:1.05rem; font-weight:600; border:none; border-radius:10px; background:linear-gradient(180deg,#d4af37,#b8932a); color:#1a1405; cursor:pointer; }
-  .aktion.zweit { background:transparent; border:1px solid var(--line); color:var(--text); font-weight:normal; font-size:.92rem; }
-  textarea { width:100%; max-width:820px; display:block; margin:14px auto 0; height:300px; background:#0b0b0f; color:#d6d6db; border:1px solid var(--line); border-radius:10px; padding:12px; font-family:Consolas,Menlo,monospace; font-size:.78rem; }
-  .hinweis { text-align:center; font-size:.85rem; opacity:.75; margin:12px 0 0; }
+  .aktion.zweit { background:transparent; border:1px solid var(--line); color:var(--text); font-weight:normal; font-size:.9rem; }
+  textarea { width:100%; max-width:820px; display:block; margin:14px auto 0; height:300px; background:#0b0b0f; color:#d6d6db; border:1px solid var(--line); border-radius:10px; padding:12px; font-family:Consolas,Menlo,monospace; font-size:.8rem; }
+  .hinweis { text-align:center; font-size:.9rem; opacity:.75; margin:12px 0 0; }
   #meldung { text-align:center; min-height:1.4em; color:var(--gold); margin-top:10px; font-size:.9rem; }
-  .warn { background:rgba(212,175,55,.12); border:1px solid rgba(212,175,55,.4); color:#f3e7c0; padding:8px 12px; border-radius:8px; font-size:.85rem; margin-bottom:12px; }
+  .warn { background:rgba(212,175,55,.12); border:1px solid rgba(212,175,55,.4); color:#f3e7c0; padding:8px 12px; border-radius:8px; font-size:.9rem; margin-bottom:12px; }
 
   /* Türchen-Auswahl */
   .gestern-link { display:block; max-width:520px; margin:0 auto 18px; padding:12px 16px; text-align:center; border-radius:12px; border:1px solid rgba(212,175,55,.6); background:rgba(212,175,55,.12); color:#f3e7c0; font-size:.98rem; cursor:pointer; width:100%; font-family:inherit; }
@@ -81,23 +81,23 @@
   .kachel:hover img { filter:brightness(.9); transform:scale(1.03); }
   .kachel::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.88) 100%); pointer-events:none; }
   .kachel .nr2 { position:absolute; z-index:2; top:8px; left:10px; font-family:Georgia,serif; font-size:1.7rem; line-height:1; color:#fff; text-shadow:0 1px 6px #000; }
-  .kachel .mk { position:absolute; z-index:2; top:9px; right:9px; display:flex; gap:4px; font-size:.95rem; }
-  .kachel .mk i { font-style:normal; min-width:26px; text-align:center; padding:1px 5px; border-radius:12px; background:rgba(0,0,0,.55); border:1px solid rgba(255,255,255,.25); font-size:.78rem; }
+  .kachel .mk { position:absolute; z-index:2; top:9px; right:9px; display:flex; gap:4px; font-size:.9rem; }
+  .kachel .mk i { font-style:normal; min-width:26px; text-align:center; padding:1px 5px; border-radius:12px; background:rgba(0,0,0,.55); border:1px solid rgba(255,255,255,.25); font-size:.8rem; }
   .kachel .mk i.leer { opacity:.55; }
-  .kachel .kurz { position:absolute; z-index:2; left:10px; right:10px; bottom:8px; font-size:.74rem; line-height:1.3; color:#eee; text-shadow:0 1px 4px #000; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .kachel .kurz small { display:block; font-size:.62rem; letter-spacing:1px; text-transform:uppercase; opacity:.8; margin-bottom:1px; }
+  .kachel .kurz { position:absolute; z-index:2; left:10px; right:10px; bottom:8px; font-size:.8rem; line-height:1.3; color:#eee; text-shadow:0 1px 4px #000; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .kachel .kurz small { display:block; font-size:.72rem; letter-spacing:1px; text-transform:uppercase; opacity:.8; margin-bottom:1px; }
   .kachel.gestern { border:2px solid var(--gold); box-shadow:0 0 0 3px rgba(212,175,55,.25), 0 0 26px rgba(212,175,55,.45); animation:puls 2.6s ease-in-out infinite; }
   @keyframes puls { 0%,100% { box-shadow:0 0 0 3px rgba(212,175,55,.2), 0 0 16px rgba(212,175,55,.3); } 50% { box-shadow:0 0 0 5px rgba(212,175,55,.35), 0 0 34px rgba(212,175,55,.65); } }
   @media (prefers-reduced-motion: reduce) { .kachel.gestern { animation:none; } }
-  .kachel.gestern .band { position:absolute; z-index:3; left:0; top:0; background:var(--gold); color:#1a1405; font-size:.64rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:2px 10px; border-radius:0 0 10px 0; }
+  .kachel.gestern .band { position:absolute; z-index:3; left:0; top:0; background:var(--gold); color:#1a1405; font-size:.72rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:2px 10px; border-radius:0 0 10px 0; }
   .kachel.gestern .nr2 { top:22px; }
   .kachel.her { --c:#d2507f; } .kachel.his { --c:#4a8fe0; }
   .kachel { border:2px solid color-mix(in srgb, var(--c) 70%, #000); box-shadow:inset 0 -26px 40px -20px color-mix(in srgb, var(--c) 55%, transparent); }
-  .kachel .kurz { -webkit-line-clamp:3; font-size:.76rem; }
+  .kachel .kurz { -webkit-line-clamp:3; font-size:.8rem; }
   .kachel .nr2 { text-shadow:0 1px 6px #000, 0 0 14px color-mix(in srgb, var(--c) 80%, transparent); }
   .kachel.geaendert { outline:1px solid rgba(212,175,55,.7); }
   .navzeile { display:grid; grid-template-columns:1fr 1.2fr 1fr; gap:10px; margin:18px 0 0; }
-  .navzeile button { padding:14px 10px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:linear-gradient(180deg,#24242c,#18181e); color:#fff; font-size:.95rem; font-weight:600; letter-spacing:.3px; cursor:pointer; font-family:inherit; box-shadow:0 2px 8px rgba(0,0,0,.4); }
+  .navzeile button { padding:14px 10px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:linear-gradient(180deg,#24242c,#18181e); color:#fff; font-size:.9rem; font-weight:600; letter-spacing:.3px; cursor:pointer; font-family:inherit; box-shadow:0 2px 8px rgba(0,0,0,.4); }
   .navzeile button:active { transform:translateY(1px); }
   .navzeile button:hover { border-color:var(--gold); }
   .navzeile button.mitte { background:linear-gradient(180deg,#d4af37,#b8932a); color:#1a1405; border-color:#d4af37; }
@@ -111,8 +111,8 @@
   .gh textarea { height:auto; max-width:none; margin:6px 0 0; font-family:inherit; }
   body.detail .wrap { padding-top:18px; }
   /* GitHub-Upload */
-  .gh { max-width:520px; margin:22px auto 0; padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.03); font-size:.88rem; }
-  .gh h3 { margin:0 0 8px; font-size:.78rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); font-weight:600; }
+  .gh { max-width:520px; margin:22px auto 0; padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.03); font-size:.9rem; }
+  .gh h3 { margin:0 0 8px; font-size:.8rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); font-weight:600; }
   .gh label { display:flex; align-items:center; gap:8px; margin:6px 0; }
   .sw { position:relative; flex:none; width:50px; height:30px; display:inline-block; }
   .sw input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; z-index:1; -webkit-tap-highlight-color:transparent; }
@@ -126,14 +126,14 @@
   @media (prefers-reduced-motion: reduce) { .sw i, .sw i::after { transition:none; } }
   .gh input[type=password], .gh input[type=text] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:.9rem; font-family:Consolas,Menlo,monospace; }
   .gh .zeile2 { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
-  #awOv button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.82rem; font-family:inherit; }
-  .gh button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.82rem; font-family:inherit; }
+  #awOv button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.8rem; font-family:inherit; }
+  .gh button.mini { padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.8rem; font-family:inherit; }
   .hc { max-width:520px; margin:14px auto 0; display:grid; gap:12px; }
-  .hc-stand { font-size:.78rem; opacity:.75; text-align:center; }
-  .hc-karte { border:1px solid var(--line); border-radius:14px; background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015)); padding:14px 16px; font-size:.88rem; }
+  .hc-stand { font-size:.8rem; opacity:.75; text-align:center; }
+  .hc-karte { border:1px solid var(--line); border-radius:14px; background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015)); padding:14px 16px; font-size:.9rem; }
   .hc-kopf { display:flex; gap:12px; align-items:center; margin-bottom:8px; }
   .hc-kopf b { display:block; color:var(--head); font-weight:600; }
-  .hc-kopf small { display:block; opacity:.6; font-size:.76rem; margin-top:1px; }
+  .hc-kopf small { display:block; opacity:.6; font-size:.8rem; margin-top:1px; }
   .hc-punkt { flex:none; width:12px; height:12px; border-radius:50%; }
   .hc-punkt.an { background:#4fd18b; box-shadow:0 0 0 4px rgba(79,209,139,.18), 0 0 12px rgba(79,209,139,.55); }
   .hc-punkt.aus { background:#5d5d68; box-shadow:0 0 0 4px rgba(255,255,255,.06); }
@@ -145,11 +145,11 @@
   .hc-punkt.gelb { background:#e8c14a; box-shadow:0 0 0 4px rgba(232,193,74,.18), 0 0 12px rgba(232,193,74,.55); }
   .hc-punkt.rot { background:#ef5b5b; box-shadow:0 0 0 4px rgba(239,91,91,.2), 0 0 12px rgba(239,91,91,.6); }
   .hc-punkt.gross { width:20px; height:20px; }
-  .hc-pille { margin-left:auto; flex:none; font-size:.7rem; letter-spacing:.8px; text-transform:uppercase; padding:3px 9px; border-radius:20px; background:rgba(255,255,255,.07); }
+  .hc-pille { margin-left:auto; flex:none; font-size:.72rem; letter-spacing:.8px; text-transform:uppercase; padding:3px 9px; border-radius:20px; background:rgba(255,255,255,.07); }
   .hc-pille.ok { color:#7fd6a0; background:rgba(79,209,139,.13); }
   .hc-pille.gelb { color:#ecd27a; background:rgba(232,193,74,.15); }
   .hc-pille.rot { color:#ff9c9c; background:rgba(239,91,91,.17); }
-  .hc-grund { margin:0 0 6px; font-size:.82rem; }
+  .hc-grund { margin:0 0 6px; font-size:.8rem; }
   .hc-grund.gelb { color:#ecd27a; } .hc-grund.rot { color:#ff9c9c; }
   .hc-gesamt { display:flex; gap:14px; align-items:flex-start; padding:16px 18px; border-radius:16px; border:1px solid var(--line); background:rgba(255,255,255,.04); }
   .hc-gesamt.ok { background:rgba(79,209,139,.1); border-color:rgba(79,209,139,.35); }
@@ -158,11 +158,11 @@
   .hc-gesamt > div > b { display:block; font-size:1.05rem; color:var(--head); }
   .hc-gesamt li b { font-weight:600; }
   .hc-gesamt small { display:block; opacity:.7; margin-top:2px; }
-  .hc-gesamt ul { margin:6px 0 0; padding-left:18px; font-size:.84rem; }
+  .hc-gesamt ul { margin:6px 0 0; padding-left:18px; font-size:.8rem; }
   .hc-gesamt .hc-punkt { margin-top:3px; }
   @media (prefers-reduced-motion: no-preference) { .hc-punkt.rot { animation:hcPuls 1.8s ease-in-out infinite; } @keyframes hcPuls { 50% { box-shadow:0 0 0 7px rgba(239,91,91,.1), 0 0 16px rgba(239,91,91,.7); } } }
-  .hc-heute { margin-top:6px; padding:9px 12px; border-radius:10px; font-size:.84rem; background:rgba(255,255,255,.05); }
-  .hc-heute span { display:inline-block; margin-right:8px; font-size:.68rem; letter-spacing:1.4px; text-transform:uppercase; opacity:.65; }
+  .hc-heute { margin-top:6px; padding:9px 12px; border-radius:10px; font-size:.8rem; background:rgba(255,255,255,.05); }
+  .hc-heute span { display:inline-block; margin-right:8px; font-size:.72rem; letter-spacing:1.4px; text-transform:uppercase; opacity:.65; }
   .hc-heute.ok { background:rgba(79,209,139,.12); color:#a6e8c3; }
   .hc-heute.warn { background:rgba(212,175,55,.14); color:#ecd27a; }
   .hc-heute.grau { color:#a9a9b3; }
@@ -171,30 +171,103 @@
   .gh ul { margin:8px 0 0; padding-left:18px; }
   /* Filter */
   .filter { display:flex; justify-content:center; margin:0 0 16px; }
-  .filter button { padding:8px 16px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); font-size:.85rem; cursor:pointer; font-family:inherit; }
+  .filter button { padding:8px 16px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); font-size:.9rem; cursor:pointer; font-family:inherit; }
   .filter button.an { border-color:var(--gold); background:rgba(212,175,55,.18); color:#f3e7c0; }
   .leer-hinweis { text-align:center; padding:30px 10px; opacity:.8; }
   /* schlanke Kopfleiste */
-  .leiste-in { font-size:.82rem; row-gap:6px; }
+  .leiste-in { font-size:.8rem; row-gap:6px; }
   .leiste-in .bar { order:3; flex:1 1 100%; height:4px; }
   .zeile .bild { display:block; width:calc(100% + 40px); margin:-18px -20px 14px; border-radius:9px 9px 0 0; max-height:340px; object-fit:cover; }
-  .gtag { display:inline-block; margin-left:8px; padding:2px 10px; border-radius:20px; background:var(--gold); color:#1a1405; font-size:.68rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; vertical-align:middle; font-family:'Segoe UI',sans-serif; }
+  .gtag { display:inline-block; margin-left:8px; padding:2px 10px; border-radius:20px; background:var(--gold); color:#1a1405; font-size:.72rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; vertical-align:middle; font-family:'Segoe UI',sans-serif; }
   @media (max-width: 700px) {
     .raster { grid-template-columns:1fr 1fr; gap:10px; }
-    .kachel .kurz { font-size:.7rem; }
+    .kachel .kurz { font-size:.72rem; }
     .optionen { grid-template-columns:1fr; }
     .karte { margin-left:0; }
     .btns { width:100%; } .btns button { flex:1; justify-content:center; padding:10px 6px; }
     h1 { font-size:1.6rem; }
   }
+
+    /* ===== Umbau: Kopfleiste, Menü, Umgebung ===== */
+  :root { --kh:calc(54px + env(safe-area-inset-top,0px)); --kt:0px; }
+  body { padding-top:calc(var(--kh) + var(--kt)); }
+  body.modus-test { --kt:22px; }
+  .kopfleiste { position:fixed; top:0; left:0; right:0; z-index:80; padding:env(safe-area-inset-top,0px) 12px 0; background:rgba(7,7,10,.96); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  .kopfleiste-in { height:54px; max-width:1000px; margin:0 auto; display:flex; align-items:center; gap:10px; }
+  .burger { width:42px; height:42px; flex:none; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); display:grid; place-items:center; padding:0; cursor:pointer; }
+  .seitenname { flex:1; min-width:0; text-align:center; font-family:Georgia,'Times New Roman',serif; color:var(--gold); letter-spacing:1px; font-size:1.05rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ziel { flex:none; display:flex; border:1px solid var(--line); border-radius:30px; overflow:hidden; background:rgba(255,255,255,.04); }
+  .ziel button { border:0; background:transparent; color:var(--text); padding:8px 13px; font-size:.8rem; font-weight:700; letter-spacing:1px; cursor:pointer; font-family:inherit; }
+  .ziel button.an { background:#d4af37; color:#1a1405; }
+  body.modus-test .ziel button.an { background:#e9873a; }
+  body.modus-test .kopfleiste { border-bottom:2px solid #e9873a; }
+  .testband { display:none; position:fixed; top:var(--kh); left:0; right:0; height:22px; z-index:79; background:#e9873a; color:#1a1005; font-size:.72rem; font-weight:700; letter-spacing:.6px; text-align:center; line-height:22px; padding:0 8px; white-space:nowrap; overflow:hidden; }
+  body.modus-test .testband { display:block; }
+  .leiste { top:calc(var(--kh) + var(--kt)); }
+  .menue-ov { position:fixed; top:0; left:0; right:0; bottom:0; z-index:90; background:rgba(0,0,0,.6); display:none; }
+  .menue { position:absolute; top:0; bottom:0; left:0; width:min(310px,86vw); background:#121217; border-right:1px solid var(--line); padding:calc(18px + env(safe-area-inset-top,0px)) 14px 24px; overflow:auto; }
+  .menue h4 { margin:0 0 12px 10px; font-size:.8rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); font-weight:600; }
+  .menue a { display:flex; gap:14px; align-items:center; padding:12px; border-radius:12px; color:var(--text); text-decoration:none; font-size:.95rem; }
+  .menue a .mi { font-size:1.25rem; width:26px; text-align:center; flex:none; }
+  .menue a small { display:block; opacity:.6; font-size:.72rem; margin-top:1px; }
+  .menue a.an { background:rgba(212,175,55,.14); color:#f3e7c0; }
+  .menue .fuss { margin:16px 10px 0; padding-top:12px; border-top:1px solid var(--line); font-size:.8rem; opacity:.7; }
+  .seitentitel { font-family:Georgia,'Times New Roman',serif; font-weight:400; color:var(--gold); letter-spacing:1px; font-size:1.5rem; text-align:center; margin:8px 0 14px; }
+  body.detail .wrap { padding-top:8px; }
+  /* Sende-Leiste und feste Navigation */
+  .sendeleiste { display:none; position:fixed; left:0; right:0; bottom:0; z-index:50; padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); background:rgba(7,7,10,.96); border-top:1px solid var(--line); }
+  .sendeleiste button { display:block; margin:0 auto; width:100%; max-width:520px; padding:13px; border:0; border-radius:12px; font-weight:600; font-size:1rem; background:linear-gradient(180deg,#d4af37,#b8932a); color:#1a1405; cursor:pointer; font-family:inherit; }
+  body.modus-test .sendeleiste button { background:linear-gradient(180deg,#e9873a,#c76b22); }
+  .sendeleiste button[disabled] { opacity:.6; }
+  body.hatsenden .sendeleiste { display:block; }
+  body.hatsenden { padding-bottom:96px; }
+  .navzeile.fest { position:fixed; left:0; right:0; bottom:0; z-index:50; margin:0; padding:10px max(16px, calc((100vw - 520px) / 2)) calc(10px + env(safe-area-inset-bottom,0px)); background:rgba(7,7,10,.96); border-top:1px solid var(--line); }
+  body.detail { padding-bottom:100px; }
+  body.tippt .navzeile.fest, body.tippt .sendeleiste { display:none; }
+  textarea, input { scroll-margin-bottom:140px; }
+  html { scroll-padding-bottom:140px; }
+  /* Toast */
+  .toast { position:fixed; left:50%; bottom:calc(92px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%) translateY(16px); z-index:100; max-width:min(92vw,460px); padding:11px 18px; border-radius:30px; background:#1d1d25; border:1px solid var(--gold); color:#f3e7c0; font-size:.9rem; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; text-align:center; box-shadow:0 6px 24px rgba(0,0,0,.5); }
+  .toast.an { opacity:1; transform:translateX(-50%) translateY(0); }
+  .toast.fehler { border-color:#c23b4c; color:#ffb3bd; }
+  /* Türchen-Raster */
+  .fbar { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:0 0 14px; }
+  .fbtn { display:inline-flex; align-items:center; gap:8px; padding:9px 15px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); font-size:.9rem; cursor:pointer; font-family:inherit; }
+  .fbtn.an { border-color:var(--gold); background:rgba(212,175,55,.18); color:#f3e7c0; }
+  .fsum { font-size:.8rem; opacity:.75; }
+  .fstand { text-align:center; font-size:.8rem; opacity:.7; margin:-4px 0 14px; }
+  #gfOv button.mini { padding:9px 15px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.9rem; font-family:inherit; }
+  #gfOv button.mini.an { border-color:var(--gold); color:var(--gold); }
+  .kachel { background:linear-gradient(135deg,color-mix(in srgb,var(--c) 28%,#101014),#101014); }
+  .kachel img { opacity:0; transition:filter .2s, transform .3s, opacity .35s; }
+  .kachel img.ok { opacity:1; }
+  .kachel .mk i.of { border-color:rgba(111,207,151,.75); color:#6fcf97; }
+  .kachel .mk i.nof { border-color:rgba(235,87,87,.75); color:#eb7a7a; }
+  /* Bewertungsseite */
+  .zeile .nr { font-size:1.9rem; }
+  .zeile .opt .text { font-size:1.02rem; line-height:1.55; }
+  .btns button.sel::before { content:"\2713"; font-weight:700; }
+  .komm-d { margin-top:10px; }
+  .komm-d summary { cursor:pointer; list-style:none; font-size:.8rem; opacity:.8; padding:4px 0; }
+  .komm-d summary::-webkit-details-marker { display:none; }
+  /* Antworten */
+  .vgl { display:inline-block; margin-top:4px; padding:3px 11px; border-radius:20px; font-size:.8rem; font-weight:600; }
+  .vgl.ein { background:rgba(79,209,139,.14); color:#7fd6a0; border:1px solid rgba(79,209,139,.4); }
+  .vgl.versch { background:rgba(233,135,58,.14); color:#f0a468; border:1px solid rgba(233,135,58,.45); }
+  .sumzeile { font-size:1.05rem; color:#fff; margin:2px 0 6px; }
+  .stand { margin:0 0 8px; font-size:.8rem; opacity:.75; }
 </style>
 </head>
 <body>
+<div class="kopfleiste"><div class="kopfleiste-in">
+  <button type="button" class="burger" aria-label="Menü öffnen" onclick="menue(true)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="seitenname" id="seitenname">Türchen</div>
+  <div class="ziel" role="group" aria-label="Umgebung"><button type="button" id="zielLive" class="an" onclick="setZiel('live')">LIVE</button><button type="button" id="zielTest" onclick="setZiel('test')">TEST</button></div>
+</div></div>
+<div class="testband" id="testband">TEST-Umgebung aktiv</div>
+<div class="menue-ov" id="menueOv" onclick="if(event.target===this)menue(false)"><nav class="menue" id="menue"></nav></div>
+<div id="gfOv" onclick="if(event.target===this)gfZu()" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:70;background:rgba(0,0,0,.6);align-items:flex-end;justify-content:center"><div style="width:100%;max-width:520px;box-sizing:border-box;background:#121217;border:1px solid var(--line);border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-height:80vh;overflow:auto"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><h3 style="margin:0;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:600">Filter</h3><button type="button" class="mini" onclick="gfZu()">Schließen</button></div><div id="gfInhalt" style="display:flex;flex-wrap:wrap;gap:8px"></div></div></div>
 <div class="wrap">
-  <header>
-    <h1>His Rating</h1>
-    <p class="sub">Türchen antippen und bewerten, wann du willst. Am Ende erzeugst du daraus die fertige <b>er.js</b>.</p>
-  </header>
   <div class="leiste"><div class="leiste-in">
     <span id="zaehler">0 von 24 bewertet</span>
     <span class="chip-diff" id="diff">0 geändert</span>
@@ -203,37 +276,45 @@
 
   <div id="liste"></div>
 
-  <div id="unten">
-  <label style="display:flex;gap:12px;align-items:center;margin:0 0 12px;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="kommGeben" onchange="kommSchalter(this)"><i></i></span><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
-  <button class="aktion" onclick="exportieren()">er.js erzeugen</button>
-  <button class="aktion zweit" onclick="ladeAusDatei(false, true)">Auswahl auf den Stand der er.js zurücksetzen</button>
-  <div id="meldung"></div>
-  <div id="exportBox" style="display:none;">
-    <textarea id="exportText" readonly></textarea>
-    <button class="aktion" onclick="kopieren()">In die Zwischenablage kopieren</button>
-    <button class="aktion zweit" onclick="herunterladen()">Als er.js herunterladen</button>
-    <p class="hinweis">Oder von Hand: auf GitHub im Live-Repo die Datei <b>er.js</b> durch diesen Inhalt ersetzen (und im Test-Repo gern ebenfalls).</p>
-  </div>
-  <button class="aktion zweit" id="teilenBtn" style="display:none" onclick="teilen()">er.js teilen …</button>
+  <div id="seiten">
+  <section class="seite" id="pgErinnerung" style="display:none">
   <div class="gh" id="pushBoxEr"><h3>Erinnerung zum Bewerten</h3>
     <p class="hinweis" style="text-align:left;margin:0 0 8px">Jeden Abend um 20:00 Uhr (2. bis 25. Dezember), aber nur, wenn das Türchen von gestern noch nicht von dir bewertet ist.</p>
     <label><span class="sw"><input type="checkbox" role="switch" id="ePushAn" onchange="ePushUmschalten(this.checked)"><i></i></span> Erinnerung einschalten</label>
     <button class="aktion zweit" id="ePushTest" style="display:none" onclick="ePushTest()">Testnachricht senden</button>
     <div id="ePushStatus" class="hinweis"></div>
   </div>
-  <div class="gh"><h3>Ihre Antworten</h3><button class="aktion" onclick="location.hash='antworten'">Ihre Antworten ansehen</button><button class="aktion zweit" onclick="location.hash='einrichtung'">Sicherung einrichten</button></div>
-  <div class="gh"><h3>Health-Check</h3><button class="aktion" onclick="location.hash='status'">Status von Push &amp; Sicherung ansehen</button></div>
-  <div class="gh" id="gh">
-    <h3>An GitHub senden</h3>
-    <label><input type="checkbox" id="ghTest" checked> TEST (vanallen84/testkalender)</label>
-    <label><input type="checkbox" id="ghLive"> LIVE (VanAllen84/advent26)</label>
-    <div id="ghTokenBox"></div>
+    <div class="gh" id="pushNicht" style="display:none"><h3>Erinnerung zum Bewerten</h3><p style="margin:0">Die Erinnerung gibt es nur in der App, die auf dem Home-Bildschirm installiert ist (Teilen, dann „Zum Home-Bildschirm“). Bitte den Editor von dort öffnen.</p></div>
+  </section>
+  <section class="seite" id="pgGithub" style="display:none">
+    <div class="gh" id="gh">
+      <h3>An GitHub senden</h3>
+      <p id="ghZiel" style="margin:0 0 4px"></p>
     <label style="display:flex;gap:12px;align-items:center;margin:12px 0 0;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="ghKommGeben" onchange="kommSchalter(this)"><i></i></span><span>Kommentare mitsenden. Sie sieht sie ab 25.12. nur nach Tipp auf „Seine Kommentare ansehen“.</span></label>
-    <button class="aktion" id="ghSenden" onclick="anGithub()" style="margin-top:14px">er.js jetzt an GitHub senden</button>
-    <div id="ghErgebnis" class="hinweis"></div>
-  </div>
+      <div id="ghTokenBox"></div>
+      <button class="aktion" id="ghSenden" onclick="anGithub()" style="margin-top:14px">er.js jetzt an GitHub senden</button>
+      <div id="ghErgebnis" class="hinweis"></div>
+    </div>
+    <div class="gh">
+      <h3>Weitere Optionen</h3>
+      <p class="hinweis" style="text-align:left;margin:0 0 10px">Wenn du die Datei lieber von Hand ins Repository legst.</p>
+  <label style="display:flex;gap:12px;align-items:center;margin:0 0 4px;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="kommGeben" onchange="kommSchalter(this)"><i></i></span><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
+      <button class="aktion zweit" onclick="exportieren()">er.js erzeugen</button>
+      <button class="aktion zweit" id="teilenBtn" style="display:none" onclick="teilen()">er.js teilen …</button>
+      <button class="aktion zweit" onclick="ladeAusDatei(false, true)">Auswahl auf den Stand der er.js zurücksetzen</button>
+      <div id="meldung"></div>
+      <div id="exportBox" style="display:none;">
+        <textarea id="exportText" readonly></textarea>
+        <button class="aktion" onclick="kopieren()">In die Zwischenablage kopieren</button>
+        <button class="aktion zweit" onclick="herunterladen()">Als er.js herunterladen</button>
+        <p class="hinweis">Oder von Hand: auf GitHub die Datei <b>er.js</b> im gewählten Repository durch diesen Inhalt ersetzen.</p>
+      </div>
+    </div>
+  </section>
   </div>
 </div>
+<div class="sendeleiste" id="sendeleiste"><button type="button" id="sendeKnopf" onclick="anGithub()">An GitHub senden</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const TAGE = [{"d": 1, "k": 8, "c": 0, "w": "Sie"}, {"d": 2, "k": 23, "c": 0, "w": "Er"}, {"d": 3, "k": 10, "c": 0, "w": "Sie"}, {"d": 4, "k": 24, "c": 0, "w": "Er"}, {"d": 5, "k": 7, "c": 0, "w": "Sie"}, {"d": 6, "k": 20, "c": 0, "w": "Er"}, {"d": 7, "k": 3, "c": 1, "w": "Sie"}, {"d": 8, "k": 17, "c": 1, "w": "Er"}, {"d": 9, "k": 9, "c": 1, "w": "Sie"}, {"d": 10, "k": 18, "c": 1, "w": "Er"}, {"d": 11, "k": 12, "c": 1, "w": "Sie"}, {"d": 12, "k": 21, "c": 1, "w": "Er"}, {"d": 13, "k": 6, "c": 2, "w": "Sie"}, {"d": 14, "k": 14, "c": 2, "w": "Er"}, {"d": 15, "k": 4, "c": 2, "w": "Sie"}, {"d": 16, "k": 19, "c": 2, "w": "Er"}, {"d": 17, "k": 11, "c": 2, "w": "Sie"}, {"d": 18, "k": 22, "c": 2, "w": "Er"}, {"d": 19, "k": 1, "c": 3, "w": "Sie"}, {"d": 20, "k": 13, "c": 3, "w": "Er"}, {"d": 21, "k": 2, "c": 3, "w": "Sie"}, {"d": 22, "k": 16, "c": 3, "w": "Er"}, {"d": 23, "k": 5, "c": 3, "w": "Sie"}, {"d": 24, "k": 15, "c": 3, "w": "Er"}];
@@ -259,7 +340,7 @@ function laden() {
 }
 const VER = [["a", "A", "Aufgabe"], ["b", "B", "Alternative"]];
 function wert(o, d, v) { return (o[d] && o[d][v]) || ""; }
-function meldung(t) { document.getElementById("meldung").innerText = t; }
+function meldung(t) { toast(t); const e = document.getElementById("meldung"); if (e) e.innerText = t; }
 function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
 const GESTERN = (function () {
@@ -273,7 +354,69 @@ const GESTERN = (function () {
   }
   return 0;
 })();
-let nurOffen = false;
+let ZIEL = "live";            // Umgebung für Abrufen und Senden (beim Start immer LIVE)
+let GF = "alle";              // Filter auf der Türchen-Übersicht
+let BZC = null;               // Zwischenspeicher: Vergleichsstand der gewählten Umgebung
+const SIEK = "adventErGesehenSie26", GESK = "adventErGhGesendet26";
+const GFO = [["alle", "Alle"], ["offen", "Noch nicht bewertet"], ["bewertet", "Bewertet"], ["geaendert", "Nicht gesendet"], ["her", "For Her"], ["his", "For Him"], ["gesehen", "Von ihr geöffnet"], ["ungesehen", "Von ihr noch nicht geöffnet"]];
+function sieDaten() { const d = lsGet(SIEK, {}); return d[ZIEL] || null; }
+function basisZiel() { if (BZC) return BZC; const g = lsGet(GESK, {})[ZIEL]; BZC = (g && g.w) ? g.w : base; return BZC; }
+function diffAnzahl() { return TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0])).length, 0); }
+function ungesendet() { const g = lsGet(GESK, {})[ZIEL]; if (g && typeof g.s === "string") return g.s !== dateiInhalt(); return diffAnzahl() > 0; }
+let toastT = null;
+function toast(t, fehler) { const e = document.getElementById("toast"); if (!e || !t) return; e.innerText = t; e.className = "toast an" + (fehler ? " fehler" : ""); clearTimeout(toastT); toastT = setTimeout(function () { e.className = "toast"; }, fehler ? 6500 : 3200); }
+function heuteNr() { const d = new Date(); if (d.getFullYear() > 2026) return 24; if (d.getFullYear() < 2026 || d.getMonth() < 11) return 0; return Math.min(d.getDate(), 24); }
+function ofChip(t) { const sd = sieDaten(); if (!sd) return ""; if (sd.o.indexOf(t.d) >= 0) return '<i class="of" title="Sie hat geöffnet">✓</i>'; return t.d <= heuteNr() ? '<i class="nof" title="Noch nicht geöffnet">✕</i>' : ""; }
+function gfPasst(t) {
+  const k = karten ? karten[t.k] : null, her = (k ? k.w : t.w) !== "Er";
+  const hat = VER.some(v => wert(wahl, t.d, v[0]));
+  const sd = sieDaten(), geo = sd ? sd.o.indexOf(t.d) >= 0 : null;
+  switch (GF) {
+    case "offen": return !hat;
+    case "bewertet": return hat;
+    case "geaendert": return VER.some(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0]));
+    case "her": return her;
+    case "his": return !her;
+    case "gesehen": return geo === true;
+    case "ungesehen": return geo === false;
+    default: return true;
+  }
+}
+function gfName(k) { const x = GFO.find(o => o[0] === k); return x ? x[1] : ""; }
+function gfOeffnen() {
+  const opt = GFO.filter(o => !(o[0] === "gesehen" || o[0] === "ungesehen") || sieDaten());
+  const alt = GF, n = {};
+  opt.forEach(o => { GF = o[0]; n[o[0]] = TAGE.filter(gfPasst).length; }); GF = alt;
+  document.getElementById("gfInhalt").innerHTML = opt.map(o => '<button type="button" class="mini' + (o[0] === GF ? " an" : "") + '" onclick="gfSetze(\'' + o[0] + '\')">' + o[1] + ' (' + n[o[0]] + ')</button>').join("");
+  document.getElementById("gfOv").style.display = "flex";
+}
+function gfZu() { document.getElementById("gfOv").style.display = "none"; }
+function gfSetze(k) { GF = k; gfZu(); zeichne(); window.scrollTo(0, 0); }
+const MENUE = [["", "🎁", "Türchen bewerten", "Bewertungen und Kommentare"], ["antworten", "💌", "Ihre Antworten", "Was sie gewählt und bewertet hat"], ["erinnerung", "🔔", "Erinnerung", "Push zum Bewerten"], ["status", "🩺", "Health-Check", "Push und Sicherung prüfen"], ["github", "☁️", "er.js & GitHub", "Bewertungen veröffentlichen"], ["einrichtung", "⚙️", "Einrichtung", "Schlüssel und Sicherung"]];
+const SEITEN_TITEL = { antworten: "Ihre Antworten", einrichtung: "Einrichtung", status: "Health-Check", erinnerung: "Erinnerung", github: "er.js & GitHub" };
+function menueBauen() {
+  const cur = ansichtName();
+  document.getElementById("menue").innerHTML = '<h4>Menü</h4>' + MENUE.map(m => '<a href="#' + m[0] + '" class="' + (m[0] === cur ? "an" : "") + '" onclick="menue(false)"><span class="mi">' + m[1] + '</span><span>' + m[2] + '<small>' + m[3] + '</small></span></a>').join("") +
+    '<div class="fuss">Umgebung: <b>' + ZIEL.toUpperCase() + '</b> (oben umschalten)</div>';
+}
+function menue(an) { document.getElementById("menueOv").style.display = an ? "block" : "none"; }
+function setZiel(z) {
+  if (z === ZIEL) return;
+  ZIEL = z; BZC = null; GF = GF === "gesehen" || GF === "ungesehen" ? "alle" : GF;
+  document.body.classList.toggle("modus-test", z === "test");
+  document.getElementById("zielLive").classList.toggle("an", z === "live");
+  document.getElementById("zielTest").classList.toggle("an", z === "test");
+  awReset(); AW.quelle = z; AW.filter = "alle"; AW.meldung = ""; AW.fehler = false;
+  zeichne();
+  toast("Umgebung: " + z.toUpperCase());
+}
+function ghZielAnzeigen() {
+  const r = REPOS.find(x => x.name === ZIEL.toUpperCase()), e = document.getElementById("ghZiel"), k = document.getElementById("ghSenden");
+  if (e && r) e.innerHTML = 'Ziel: <b>' + r.name + '</b> · ' + esc(r.repo) + ' <span style="opacity:.7">(oben umschaltbar)</span>';
+  if (k && !ghLaeuft) k.innerText = "er.js jetzt an " + ZIEL.toUpperCase() + " senden";
+}
+document.addEventListener("focusin", function (e) { if (e.target && e.target.matches && e.target.matches("textarea,input")) document.body.classList.add("tippt"); });
+document.addEventListener("focusout", function () { document.body.classList.remove("tippt"); });
 function bildUrl(t) { return "bilder/karte-" + String(t.k).padStart(2, "0") + ".jpg"; }
 window.__sprungTag = (function () { const m = /[?&]tag=(\d{1,2})(?:&|$)/.exec(location.search); const d = m ? Number(m[1]) : 0; return d >= 1 && d <= 24 ? d : 0; })();
 function aktuellerTag() { const m = /^#t=(\d+)$/.exec(location.hash); const d = m ? Number(m[1]) : 0; return TAGE.some(t => t.d === d) ? d : 0; }
@@ -287,23 +430,23 @@ function kurzText(k) {
 function baueZeile(t) {
     const k = karten ? karten[t.k] : null;
     const her = (k ? k.w : t.w) !== "Er";
-    const geaendert = VER.some(v => wert(wahl, t.d, v[0]) !== wert(base, t.d, v[0]));
+    const geaendert = VER.some(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0]));
     const z = document.createElement("div");
     z.className = "zeile " + (her ? "her" : "his") + (geaendert ? " geaendert" : "");
     let optionen = '<div class="optionen">';
     VER.forEach(v => {
-      const w = wert(wahl, t.d, v[0]), bis = wert(base, t.d, v[0]);
+      const w = wert(wahl, t.d, v[0]), bis = wert(basisZiel(), t.d, v[0]);
       const diff = w !== bis;
       const text = k ? esc(v[0] === "a" ? k.a : k.b) : "";
       const aktuell = w ? SYM[w] + " " + TXT[w] : "nicht gemacht / nicht bewertet";
-      const alt = diff ? '<span class="alt">geändert · bisher in er.js: ' + (bis ? SYM[bis] + " " + TXT[bis] : "nicht bewertet") + '</span>' : "";
+      const alt = diff ? '<span class="alt">geändert · bisher gesendet: ' + (bis ? SYM[bis] + " " + TXT[bis] : "nicht bewertet") + '</span>' : "";
       optionen += '<div class="opt' + (w ? " bew-" + w : "") + (diff ? " diff" : "") + '"><b><span>' + v[1] + '</span>' + (v[0] === "a" ? "Die Aufgabe" : "Die Alternative") + '</b>' +
         (v[0] === "b" ? '<em>wenn die Aufgabe nicht möglich ist</em>' : '') +
         '<div class="text">' + text + '</div>' +
         '<div class="status">Aktuell: <b>' + aktuell + '</b>' + alt + '</div><div class="btns">' +
         ["A","B","C"].map(c => '<button class="' + c + (w === c ? " sel" : "") + '" onclick="setze(' + t.d + ',\'' + v[0] + '\',\'' + c + '\')" title="' + TXT[c] + '"><span class="e">' + SYM[c] + '</span><span>' + TXT[c] + '</span></button>').join("") +
         '</div>' +
-        '<textarea rows="2" maxlength="600" data-v="' + (v[0] === "a" ? String(t.d) : t.d + "b") + '" oninput="verbTippen(this)" placeholder="Mein Kommentar …" style="height:auto;width:100%;box-sizing:border-box;margin-top:10px;font-size:.88rem;font-family:inherit">' + esc(lsGet(VNK, {})[v[0] === "a" ? String(t.d) : t.d + "b"] || "") + '</textarea></div>';
+        '<details class="komm-d"' + (lsGet(VNK, {})[v[0] === "a" ? String(t.d) : t.d + "b"] ? " open" : "") + '><summary>💬 Kommentar</summary><textarea rows="2" maxlength="600" data-v="' + (v[0] === "a" ? String(t.d) : t.d + "b") + '" oninput="verbTippen(this)" placeholder="Mein Kommentar …" style="height:auto;width:100%;box-sizing:border-box;margin-top:10px;font-size:.88rem;font-family:inherit">' + esc(lsGet(VNK, {})[v[0] === "a" ? String(t.d) : t.d + "b"] || "") + '</textarea></details></div>';
     });
     optionen += '</div>';
     z.innerHTML =
@@ -316,19 +459,20 @@ function baueZeile(t) {
 function baueKachel(t) {
   const k = karten ? karten[t.k] : null;
   const her = (k ? k.w : t.w) !== "Er";
-  const geaendert = VER.some(v => wert(wahl, t.d, v[0]) !== wert(base, t.d, v[0]));
+  const geaendert = VER.some(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0]));
   const b = document.createElement("button");
   b.type = "button";
   b.className = "kachel " + (her ? "her" : "his") + (t.d === GESTERN ? " gestern" : "") + (geaendert ? " geaendert" : "");
   b.onclick = () => oeffne(t.d);
-  const mk = VER.map(v => { const w = wert(wahl, t.d, v[0]); return w ? '<i>' + v[1] + ' ' + SYM[w] + '</i>' : '<i class="leer">' + v[1] + ' –</i>'; }).join("");
-  b.innerHTML = '<img loading="lazy" src="' + bildUrl(t) + '" alt="">' +
+  const mk = ofChip(t) + VER.map(v => { const w = wert(wahl, t.d, v[0]); return w ? '<i>' + v[1] + ' ' + SYM[w] + '</i>' : '<i class="leer">' + v[1] + ' –</i>'; }).join("");
+  b.innerHTML = '<img loading="lazy" src="' + bildUrl(t) + '" alt="" onload="this.classList.add(\'ok\')">' +
     (t.d === GESTERN ? '<span class="band">Gestern</span>' : '') +
     '<span class="nr2">' + t.d + '</span><span class="mk">' + mk + '</span>' +
     '<span class="kurz">' + esc(kurzText(k)) + '</span>';
   return b;
 }
 function zeichne() {
+  BZC = null;
   const box = document.getElementById("liste");
   box.innerHTML = "";
   if (!karten) {
@@ -343,8 +487,10 @@ function zeichne() {
   if (av !== "antworten" && (AW.daten || AW.priv)) awReset();
   if (av !== "status" && (HC.test || HC.token)) hcReset();
   document.body.classList.toggle("ansicht", !!av);
-  document.getElementById("unten").style.display = (tag || av) ? "none" : "";
-  document.querySelectorAll(".rand").forEach(e => e.remove());
+  document.querySelectorAll("#seiten .seite").forEach(function (sc) { sc.style.display = ((av === "erinnerung" && sc.id === "pgErinnerung") || (av === "github" && sc.id === "pgGithub")) ? "" : "none"; });
+  document.getElementById("seitenname").innerText = av ? SEITEN_TITEL[av] : (tag ? "Türchen " + tag : "Türchen");
+  menueBauen(); ghZielAnzeigen();
+  const home = !av && !tag;
   if (av) { zeichneAnsicht(box, av); } else if (tag) {
     const i = TAGE.findIndex(t => t.d === tag);
     const t = TAGE[i], kk = karten ? karten[t.k] : null, her = (kk ? kk.w : t.w) !== "Er";
@@ -353,10 +499,10 @@ function zeichne() {
     box.appendChild(rd);
     box.appendChild(baueZeile(t));
     const nav = document.createElement("div");
-    nav.className = "navzeile";
-    nav.innerHTML = '<button onclick="oeffne(' + (tag - 1) + ')"' + (i === 0 ? " disabled" : "") + '>‹ Tag zurück</button>' +
+    nav.className = "navzeile fest";
+    nav.innerHTML = '<button onclick="oeffne(' + (tag - 1) + ')"' + (i === 0 ? " disabled" : "") + '>‹ Zurück</button>' +
       '<button class="mitte" onclick="zurueck()">Übersicht</button>' +
-      '<button onclick="oeffne(' + (tag + 1) + ')"' + (i === TAGE.length - 1 ? " disabled" : "") + '>Tag weiter ›</button>';
+      '<button onclick="oeffne(' + (tag + 1) + ')"' + (i === TAGE.length - 1 ? " disabled" : "") + '>Weiter ›</button>';
     box.appendChild(nav);
   } else {
     if (GESTERN) {
@@ -366,27 +512,32 @@ function zeichne() {
       g.onclick = () => oeffne(GESTERN);
       box.appendChild(g);
     }
-    const offen = TAGE.filter(t => !VER.some(v => wert(wahl, t.d, v[0])));
+    const liste = TAGE.filter(gfPasst);
+    const trichter = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>';
     const f = document.createElement("div");
-    f.className = "filter";
-    f.innerHTML = '<button type="button" class="' + (nurOffen ? "an" : "") + '">' + (nurOffen ? "Alle anzeigen" : "Nur offene anzeigen (" + offen.length + ")") + '</button>';
-    f.firstChild.onclick = () => { nurOffen = !nurOffen; zeichne(); };
+    f.className = "fbar";
+    f.innerHTML = '<button type="button" class="fbtn' + (GF !== "alle" ? " an" : "") + '" onclick="gfOeffnen()">' + trichter + 'Filter' + (GF !== "alle" ? ": " + esc(gfName(GF)) : "") + '</button>' +
+      '<span class="fsum">' + liste.length + ' von 24 Türchen</span>' + (GF !== "alle" ? '<button type="button" class="fbtn" onclick="gfSetze(\'alle\')">Zurücksetzen</button>' : "");
     box.appendChild(f);
-    const r = document.createElement("div");
-    r.className = "raster";
-    const liste = nurOffen ? offen : TAGE;
-    liste.forEach(t => r.appendChild(baueKachel(t)));
-    if (nurOffen && !liste.length) { const h = document.createElement("div"); h.className = "leer-hinweis"; h.innerText = "Alles bewertet."; box.appendChild(h); }
-    else box.appendChild(r);
+    const sd = sieDaten();
+    if (sd) { const st = document.createElement("div"); st.className = "fstand"; st.innerText = "Status von ihr (" + ZIEL.toUpperCase() + "): Stand " + hcZeit(sd.t); box.appendChild(st); }
+    if (liste.length) {
+      const r = document.createElement("div");
+      r.className = "raster";
+      liste.forEach(t => r.appendChild(baueKachel(t)));
+      box.appendChild(r);
+    } else { const h = document.createElement("div"); h.className = "leer-hinweis"; h.innerText = "Für diesen Filter gibt es keine Türchen."; box.appendChild(h); }
   }
-  const n = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0])).length, 0);
   const tageMit = TAGE.filter(t => VER.some(v => wert(wahl, t.d, v[0]))).length;
-  const diff = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(base, t.d, v[0])).length, 0);
+  const diff = diffAnzahl(), ung = ungesendet();
   document.getElementById("zaehler").innerText = tageMit + " von 24 bewertet";
   document.getElementById("balken").style.width = (tageMit / 24 * 100) + "%";
   const d = document.getElementById("diff");
-  d.innerText = diff ? diff + " geändert (noch nicht in er.js)" : "alles wie in er.js";
-  d.className = "chip-diff" + (diff ? " an" : "");
+  d.innerText = ung ? (diff ? diff + " nicht gesendet" : "Kommentare nicht gesendet") : "alles gesendet (" + ZIEL.toUpperCase() + ")";
+  d.className = "chip-diff" + (ung ? " an" : "");
+  document.body.classList.toggle("hatsenden", home && ung);
+  const sk = document.getElementById("sendeKnopf");
+  if (sk) { sk.disabled = ghLaeuft; sk.innerText = ghLaeuft ? "Sende …" : (diff ? diff + (diff === 1 ? " Änderung" : " Änderungen") : "Kommentare geändert") + " · an " + ZIEL.toUpperCase() + " senden"; }
 }
 function setze(d, ver, c) {
   if (!wahl[d]) wahl[d] = {};
@@ -515,7 +666,7 @@ function tokenSpeichern() {
   ghMeldung("Token gespeichert.", false); tokenZeichnen();
 }
 function tokenLoeschen() { try { localStorage.removeItem(GH_KEY); } catch (e) {} ghMeldung("Token entfernt.", false); tokenZeichnen(); }
-function ghMeldung(t, fehler) { const e = document.getElementById("ghErgebnis"); e.className = "hinweis " + (fehler ? "fehler" : "ok"); e.innerText = t; }
+function ghMeldung(t, fehler) { const e = document.getElementById("ghErgebnis"); if (e) { e.className = "hinweis " + (fehler ? "fehler" : "ok"); e.innerText = t; } toast(t, fehler); }
 function b64(text) { const bytes = new TextEncoder().encode(text); let bin = ""; bytes.forEach(x => bin += String.fromCharCode(x)); return btoa(bin); }
 async function ghFehlertext(res) {
   if (res.status === 401) return "Token ungültig oder abgelaufen.";
@@ -547,29 +698,29 @@ async function anGithub() {
   if (ghLaeuft) return;
   const token = tokenLesen();
   if (!token) { ghMeldung("Bitte zuerst das Token speichern.", true); return; }
-  const ziele = REPOS.filter(r => document.getElementById(r.id).checked);
-  if (!ziele.length) { ghMeldung("Bitte mindestens TEST oder LIVE auswählen.", true); return; }
-  ghAuswahlSichern();
+  const ziele = REPOS.filter(r => r.name === ZIEL.toUpperCase());
   const n = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0])).length, 0);
-  const diff = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(base, t.d, v[0])).length, 0);
+  const diff = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0])).length, 0);
   const nKomm = lsGet("adventErKommGeben26", false) ? Object.keys(lsGet(VNK, {})).filter(k => String(lsGet(VNK, {})[k] || "").trim()).length : 0;
-  if (!confirm(n + " Bewertungen (" + diff + " geändert gegenüber er.js)" + (nKomm ? " und " + nKomm + " Kommentare (für sie ab 25.12. sichtbar)" : "") + " an " + ziele.map(z => z.name).join(" und ") + " senden?")) return;
+  if (!confirm(n + " Bewertungen (" + diff + " noch nicht gesendet)" + (nKomm ? " und " + nKomm + " Kommentare (für sie ab 25.12. sichtbar)" : "") + " an " + ziele.map(z => z.name).join(" und ") + " senden?")) return;
   ghLaeuft = true;
-  const knopf = document.getElementById("ghSenden"); knopf.disabled = true; knopf.innerText = "Sende …";
+  const knopf = document.getElementById("ghSenden"); knopf.disabled = true; knopf.innerText = "Sende …"; zeichne();
   const inhalt = dateiInhalt(), zeilen = [];
-  let testOk = false;
+  let testOk = false, fehlerText = "";
   for (const z of ziele) {
     try {
       const branch = await ghSchreiben(z.repo, token, inhalt, "er.js aktualisiert (His Rating, " + n + " Bewertungen)");
       zeilen.push('<li class="ok">' + z.name + ': gesendet (Zweig ' + esc(branch) + ')</li>');
+      { const gs = lsGet(GESK, {}); gs[z.name.toLowerCase()] = { s: inhalt, w: JSON.parse(JSON.stringify(wahl)) }; lsSet(GESK, gs); }
       if (z.name === "TEST") testOk = true;
-    } catch (e) { zeilen.push('<li class="fehler">' + z.name + ': ' + esc(e.message || String(e)) + '</li>'); }
+    } catch (e) { fehlerText = e.message || String(e); zeilen.push('<li class="fehler">' + z.name + ': ' + esc(fehlerText) + '</li>'); }
   }
   if (testOk) { base = JSON.parse(JSON.stringify(wahl)); zeichne(); }
   const e = document.getElementById("ghErgebnis");
   const gesendet = zeilen.some(z => z.indexOf('class="ok"') > -1);
   e.className = "hinweis"; e.innerHTML = '<ul style="text-align:left;display:inline-block">' + zeilen.join("") + '</ul>' + (gesendet ? '<div>GitHub Pages braucht danach etwa eine Minute, bis die Änderung online ist.</div>' : '');
-  knopf.disabled = false; knopf.innerText = "er.js jetzt an GitHub senden"; ghLaeuft = false;
+  knopf.disabled = false; ghLaeuft = false; zeichne();
+  toast(gesendet ? ZIEL.toUpperCase() + ": gesendet ✓ (online nach etwa einer Minute)" : "Senden fehlgeschlagen: " + fehlerText, !gesendet);
 }
 async function teilen() {
   try {
@@ -579,8 +730,7 @@ async function teilen() {
   } catch (e) { if (e && e.name !== "AbortError") meldung("Teilen nicht möglich: " + (e.message || e)); }
 }
 if (navigator.share) document.getElementById("teilenBtn").style.display = "";
-ghAuswahlLesen(); tokenZeichnen();
-document.getElementById("ghTest").onchange = ghAuswahlSichern; document.getElementById("ghLive").onchange = ghAuswahlSichern;
+tokenZeichnen();
 // ---------- Sicherung: Schlüssel, Einrichtung, Ihre Antworten ----------
 const KEYK = "adventErKey26", CFGK = "adventErSich26", VNK = "adventErVerb26", NSK = "adventErNotizSehen26";
 const ITER = 250000;
@@ -668,8 +818,8 @@ function ePushAnzeige() {
 function ePushStart() {
   const box = document.getElementById("pushBoxEr"); if (!box) return;
   const ok = location.protocol === "https:" && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
-  if (!ok || !eStandalone()) { box.style.display = "none"; return; }
-  if (!eInfo()) { document.getElementById("ePushAn").disabled = true; eText("Zuerst unter „Sicherung einrichten“ die Worker-Adresse eintragen."); return; }
+  if (!ok || !eStandalone()) { box.style.display = "none"; const pn = document.getElementById("pushNicht"); if (pn) pn.style.display = ""; return; }
+  if (!eInfo()) { document.getElementById("ePushAn").disabled = true; eText("Zuerst unter „Einrichtung“ die Worker-Adresse eintragen."); return; }
   navigator.serviceWorker.register("sw.js").catch(function () {});
   ePushAnzeige();
   if (lsGet("adventErPush26", false)) {
@@ -809,7 +959,7 @@ function hcKarte(titel, unter, e, jetzt, heute, er, amp) {
 function htmlHealth() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
-  let h = '<div class="gh"><h3>Health-Check</h3><p style="margin:0 0 8px;opacity:.8">Zeigt, ob alles läuft: Push-Anmeldungen, letzte Kontakte, letzte Erinnerungen. Keine Inhalte, nur Status.</p>' +
+  let h = '<div class="gh"><h3>Prüfen</h3><p style="margin:0 0 8px;opacity:.8">Zeigt, ob alles läuft: Push-Anmeldungen, letzte Kontakte, letzte Erinnerungen. Keine Inhalte, nur Status.</p>' +
     '<form onsubmit="hcAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="hcPw" name="password" placeholder="Passwort" autocomplete="current-password"' + (HC.token ? ' style="display:none"' : '') + '>' +
     '<div class="zeile2"><button type="submit" class="mini"' + (HC.laeuft ? " disabled" : "") + '>' + (HC.token ? "Aktualisieren" : "Prüfen") + '</button></div></form>' +
     '<div id="hcM" class="hinweis ' + (HC.fehler ? "fehler" : "ok") + '">' + ve(HC.meldung) + '</div></div>';
@@ -831,13 +981,13 @@ function htmlHealth() {
     h += '<div class="hc-gesamt ' + HC_STUFE[gesamt] + '"><span class="hc-punkt gross ' + HC_STUFE[gesamt] + '"></span><div><b>' + (gesamt === 0 ? "Alles in Ordnung" : gesamt === 1 ? "Bitte kurz ansehen" : "Hier ist Handeln nötig") + '</b>' +
       (probleme ? '<ul>' + probleme + '</ul>' : '<small>Push, Kontakte und Sicherung sehen gut aus.</small>') + '</div></div>';
     h += '<div class="hc-stand">Stand: ' + ve(hcZeit(jetzt)) + ' · Worker-Schlüssel für Push: <b class="' + (d.schluessel ? "ok" : "fehler") + '">' + (d.schluessel ? "vorhanden" : "fehlt") + '</b> · die TEST-App zählt für die Gesamtampel nicht mit</div>';
-    if (liveDa) h += hcKarte("Ihre App · LIVE", "Kalender, den sie benutzt", HC.live.app, HC.live.jetzt, HC.live.heute, false, aLive);
-    if (HC.test) h += hcKarte("Ihre App · TEST", "Zum Ausprobieren", HC.test.app, jetzt, heute, false, aTest);
+    if (liveDa && ZIEL === "live") h += hcKarte("Ihre App · LIVE", "Kalender, den sie benutzt", HC.live.app, HC.live.jetzt, HC.live.heute, false, aLive);
+    if (HC.test && ZIEL === "test") h += hcKarte("Ihre App · TEST", "Zum Ausprobieren", HC.test.app, jetzt, heute, false, aTest);
     if (HC.test) h += hcKarte("Dein Gerät · Editor", "Erinnerung zum Bewerten", HC.test.er, jetzt, heute, true, aEr);
     h += '<div class="hc-karte"><div class="hc-kopf"><span class="hc-punkt ' + HC_STUFE[aSich.s] + '"></span><div><b>Sicherung der Antworten</b><small>Verschlüsselt im Worker</small></div>' + hcPille(aSich) + '</div>' +
       (aSich.s ? '<div class="hc-grund ' + HC_STUFE[aSich.s] + '">' + ve(aSich.g) + '</div>' : '') +
-      (sl ? '<div class="hc-z"><span class="hc-k">LIVE zuletzt</span><span class="hc-v">' + (sl.zuletzt ? ve(hcZeit(sl.zuletzt)) + ' <small>' + ve(hcVor(sl.zuletzt, jetzt)) + '</small> · ' + sl.anzahl + ' Stände' : '<span class="hc-leer">noch keine</span>') + '</span></div>' : '') +
-      (st ? '<div class="hc-z"><span class="hc-k">TEST zuletzt</span><span class="hc-v">' + (st.zuletzt ? ve(hcZeit(st.zuletzt)) + ' <small>' + ve(hcVor(st.zuletzt, jetzt)) + '</small> · ' + st.anzahl + ' Stände' : '<span class="hc-leer">noch keine</span>') + '</span></div>' : '') +
+      (sl && ZIEL === "live" ? '<div class="hc-z"><span class="hc-k">LIVE zuletzt</span><span class="hc-v">' + (sl.zuletzt ? ve(hcZeit(sl.zuletzt)) + ' <small>' + ve(hcVor(sl.zuletzt, jetzt)) + '</small> · ' + sl.anzahl + ' Stände' : '<span class="hc-leer">noch keine</span>') + '</span></div>' : '') +
+      (st && ZIEL === "test" ? '<div class="hc-z"><span class="hc-k">TEST zuletzt</span><span class="hc-v">' + (st.zuletzt ? ve(hcZeit(st.zuletzt)) + ' <small>' + ve(hcVor(st.zuletzt, jetzt)) + '</small> · ' + st.anzahl + ' Stände' : '<span class="hc-leer">noch keine</span>') + '</span></div>' : '') +
       '</div></div>';
   }
   return h;
@@ -863,12 +1013,9 @@ async function hcAbrufen() {
   }
   HC.laeuft = false; zeichne();
 }
-function ansichtName() { const h = location.hash.replace(/^#/, ""); return (h === "antworten" || h === "einrichtung" || h === "status") ? h : ""; }
+function ansichtName() { const h = location.hash.replace(/^#/, ""); return (h === "antworten" || h === "einrichtung" || h === "status" || h === "erinnerung" || h === "github") ? h : ""; }
 function zeichneAnsicht(box, av) {
-  const kopf = document.createElement("div");
-  kopf.className = "navzeile"; kopf.style.gridTemplateColumns = "1fr";
-  kopf.innerHTML = '<button class="mitte" onclick="zurueck()">‹ Zur Übersicht</button>';
-  box.appendChild(kopf);
+  if (av === "erinnerung" || av === "github") return;
   const d = document.createElement("div");
   d.innerHTML = av === "einrichtung" ? htmlEinrichtung() : av === "status" ? htmlHealth() : htmlAntworten();
   box.appendChild(d);  notizStand();
@@ -972,8 +1119,8 @@ function htmlAntworten() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
   const c = cfg();
-  const ansicht = '<div class="gh"><h3>Ihre Antworten</h3>' +
-    '<label>Quelle <select id="awQ" style="background:#0b0b0f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px"><option value="live"' + (AW.quelle === "live" ? " selected" : "") + '>LIVE</option><option value="test"' + (AW.quelle === "test" ? " selected" : "") + '>TEST</option></select></label>' +
+  const ansicht = '<div class="gh"><h3>Abrufen</h3>' +
+    '<p style="margin:0 0 8px;opacity:.85">Quelle: <b>' + ZIEL.toUpperCase() + '</b> (oben umschaltbar)</p>' +
     '<form onsubmit="awAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="awPw" name="password" placeholder="Passwort" autocomplete="current-password" style="margin-top:8px"><div class="zeile2"><button type="submit" class="mini">Abrufen</button></div></form>' +
     '<label style="margin-top:10px"><input type="checkbox" id="awNotiz"' + (lsGet(NSK, false) ? " checked" : "") + ' onchange="awNotizSchalter()"> Ihre Notizen anzeigen</label>' +
     '<div id="awM" class="hinweis ' + (AW.fehler ? "fehler" : "ok") + '">' + ve(AW.meldung) + '</div></div>';
@@ -983,7 +1130,7 @@ function awNotizSchalter() { lsSet(NSK, document.getElementById("awNotiz").check
 async function awAbrufen(version) {
   const frisch = version === undefined;
   const pw = document.getElementById("awPw") ? document.getElementById("awPw").value : "";
-  const q = document.getElementById("awQ") ? document.getElementById("awQ").value : AW.quelle;
+  const q = ZIEL;
   if (!pw && !AW.priv) { AW.meldung = "Bitte das Passwort eingeben."; AW.fehler = true; zeichne(); return; }
   AW.meldung = "Wird abgerufen …"; AW.fehler = false; mel("awM", AW.meldung, false);
   try {
@@ -994,6 +1141,7 @@ async function awAbrufen(version) {
     const r = await workerGet("/get/" + slot + "?v=" + (version || "latest"), token);
     const daten = await entschluesseln(r.paket, priv);
     AW.priv = priv; AW.token = token; AW.quelle = q; AW.versionen = liste.versionen || []; AW.stand = r.t; AW.daten = daten; AW.link = "";
+    if (frisch) { try { const oe = awTeil("adventOeffnetAm26"); let gl = []; try { gl = JSON.parse((daten.keys || {}).adventGeoeffnet26 || "[]") || []; } catch (e2) {} const o = []; for (let d = 1; d <= 24; d++) if (oe[d] || gl.indexOf(d) >= 0) o.push(d); const alle = lsGet(SIEK, {}); alle[q] = { t: r.t, o: o }; lsSet(SIEK, alle); } catch (e3) {} }
     if (frisch) awNeuBerechnen();
     AW.meldung = "Sicherung vom " + new Date(r.t).toLocaleString("de-DE") + " geladen."; AW.fehler = false;
   } catch (e) { AW.meldung = e.message || String(e); AW.fehler = true; AW.daten = null; }
@@ -1038,12 +1186,12 @@ function htmlAwDaten() {
       if (ihr === undefined && !meins && !(verb[v[0] === "a" ? String(t.d) : t.d + "b"]) && !(zeigeNotiz && notiz[v[0] === "a" ? String(t.d) : t.d + "b"])) return;
       const ihrBuch = ihr === undefined ? "" : HERBUCH[String(ihr)];
       if (ihr !== undefined) { sie++; if (meins) { if (meins === ihrBuch) gleich++; else abw++; } }
-      const abwChip = (ihr !== undefined && meins) ? (meins === ihrBuch ? '<span class="chip">gleich</span>' : '<span class="chip" style="border-color:var(--gold);color:#f3e7c0">abweichend</span>') : "";
+      const abwChip = (ihr !== undefined && meins) ? (meins === ihrBuch ? '<span class="vgl ein">💞 Einig</span>' : '<span class="vgl versch">↔ Verschieden</span>') : "";
       const vk = v[0] === "a" ? String(t.d) : t.d + "b", ihrN = zeigeNotiz ? (notiz[vk] || "") : "";
       const sieBox = ihrN ? '<div style="font-size:.85rem;padding:6px 8px;border-left:3px solid var(--c);background:rgba(255,255,255,.04);border-radius:6px"><div style="opacity:.7;font-size:.72rem;margin-bottom:2px">Sie</div>' + ve(ihrN) + '</div>' : "";
       const duBox = verb[vk] ? '<div style="font-size:.85rem;padding:6px 8px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);border-radius:6px"><div style="opacity:.7;font-size:.72rem;margin-bottom:2px">Du</div>' + ve(verb[vk]) + '</div>' : "";
       const komm = (sieBox && duBox) ? '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px">' + sieBox + duBox + '</div>' : (sieBox || duBox ? '<div style="margin-top:6px">' + (sieBox || duBox) + '</div>' : "");
-      zeilen += '<div style="margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:10px"><div><b>' + v[1] + ' ' + (v[0] === "a" ? "Aufgabe" : "Alternative") + ':</b> Sie ' + (ihr === undefined ? "–" : HER[String(ihr)]) + ' · Du ' + (meins ? SYM[meins] : "–") + ' ' + abwChip + '</div>' + komm + '</div>';
+      zeilen += '<div style="margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:10px"><div><b>' + v[1] + ' ' + (v[0] === "a" ? "Aufgabe" : "Alternative") + ':</b> Sie ' + (ihr === undefined ? "–" : HER[String(ihr)]) + ' · Du ' + (meins ? SYM[meins] : "–") + '</div>' + (abwChip ? '<div>' + abwChip + '</div>' : "") + komm + '</div>';
     });
     const n = notiz[t.d], nb = notiz[t.d + "b"];
     const sw = stWahl[t.d], swO = sw ? (sw.o || sw.v) : "";
@@ -1089,10 +1237,10 @@ function htmlAwDaten() {
     '<div style="font-size:.7rem;opacity:.6;margin:6px 0 0">&#9829; = Herzen für diese Stimmung · &#128077; = gut bewertete von allen bewerteten Aufgaben und Alternativen an Tagen mit dieser Stimmung</div>';
   const chip = function (k, text) { const an = (AW.filter || "alle") === k; return '<button type="button" class="mini" data-f="' + k + '" onclick="awFilter(\'' + k + '\')"' + (an ? ' style="border-color:var(--gold);color:var(--gold)"' : '') + '>' + text + '</button>'; };
   const trichter = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>';
-  const navHtml = '<button type="button" id="awFab" aria-label="Filter und Sprung" onclick="awOverlay(true)" style="position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,11,15,.94);color:var(--gold);display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.5)">' + trichter + '<span id="awFabDot" style="position:absolute;top:5px;right:5px;width:9px;height:9px;border-radius:50%;background:var(--gold);display:' + ((AW.filter || "alle") === "alle" ? "none" : "block") + '"></span></button>' +
+  const navHtml = '<button type="button" id="awFab" aria-label="Filter und Sprung" onclick="awOverlay(true)" style="position:fixed;top:calc(var(--kh) + var(--kt) + 8px);right:12px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,11,15,.94);color:var(--gold);display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.5)">' + trichter + '<span id="awFabDot" style="position:absolute;top:5px;right:5px;width:9px;height:9px;border-radius:50%;background:var(--gold);display:' + ((AW.filter || "alle") === "alle" ? "none" : "block") + '"></span></button>' +
     '<div id="awOv" onclick="if(event.target===this)awOverlay(false)" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:70;background:rgba(0,0,0,.6);align-items:flex-end;justify-content:center"><div style="width:100%;max-width:520px;box-sizing:border-box;background:#121217;border:1px solid var(--line);border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-height:80vh;overflow:auto">' +
     '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h3 style="margin:0">Filter und Sprung</h3><button type="button" class="mini" onclick="awOverlay(false)">Schließen</button></div>' +
-    '<div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Abweichend (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
+    '<div id="awFilter" class="zeile2" style="flex-wrap:wrap">' + chip("alle", "Alle") + chip("h", "&#9829; Herz (" + (tokZ.h || 0) + ")") + chip("ne", "Nicht erledigt (" + (tokZ.ne || 0) + ")") + chip("a", "Verschieden (" + (tokZ.a || 0) + ")") + (aktuellNeu ? chip("n", "Neu (" + (tokZ.n || 0) + ")") : "") + '</div>' +
     '<div style="font-size:.8rem;opacity:.8;margin:14px 0 6px">Springe zu Türchen</div><div style="display:flex;flex-wrap:wrap;gap:6px">' +
     kartenTage.map(function (d) { return '<button type="button" class="mini" style="padding:6px 0;min-width:36px;text-align:center" onclick="awSpringe(' + d + ')">' + d + '</button>'; }).join("") + '</div></div></div>';
   let heuteBtn = "";
@@ -1119,7 +1267,7 @@ function htmlAwDaten() {
   const neuZeile = !aktuell ? "" : (!AW.hatBasis ? '<p style="margin:6px 0 0;opacity:.8">Erster Abruf auf diesem Gerät: ab jetzt wird „Neu“ markiert.</p>' : (nNeu ? '<p style="margin:6px 0 0"><b>' + nNeu + ' neu seit dem letzten Abruf.</b></p>' : '<p style="margin:6px 0 0;opacity:.8">Nichts Neues seit dem letzten Abruf.</p>'));
   const wunschT = WUNSCH.map(f => w2[f[0]] ? '<div style="margin:8px 0 0"><b>' + f[1] + '</b><div style="margin-top:3px;padding:8px 10px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);white-space:pre-wrap">' + ve(w2[f[0]]) + '</div></div>' : "").join("");
   const wunschKarte = wunschT ? '<div class="gh" style="margin-top:14px"><h3>Für ein nächstes Mal ' + (aktuell && AW.neu.w ? '<span class="gtag">Neu</span>' : "") + '</h3>' + wunschT + '</div>' : "";
-  return heuteBtn + '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><p style="margin:0 0 6px">Neueste Sicherung: ' + new Date(neuest).toLocaleString("de-DE") + ' (' + relZeit(alter) + ')</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben, davon gleich mit deinen: ' + gleich + ', abweichend: ' + abw + '.</p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
+  return heuteBtn + '<div class="gh" style="margin-top:14px"><h3>Überblick</h3><div class="sumzeile">' + nOff + ' von 24 geöffnet · ' + nErl + ' erledigt · ' + sie + ' bewertet</div><p class="stand">Stand: ' + new Date(AW.stand).toLocaleString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + ' Uhr · ' + relZeit(Date.now() - AW.stand) + (aktuell ? "" : " (ältere Version)") + '</p>' + (warn ? '<p class="fehler" style="margin:4px 0 8px">Seit ' + Math.floor(alter / 86400000) + ' Tagen keine Sicherung. Entweder hat sie die App länger nicht geöffnet, oder die Sicherung läuft nicht.</p>' : "") + '<p style="margin:0 0 8px">Sie hat ' + sie + ' Bewertungen abgegeben. <span class="vgl ein">💞 Einig: ' + gleich + '</span> <span class="vgl versch">↔ Verschieden: ' + abw + '</span></p>' + statHtml + '<label style="margin-top:12px">Version ' + vers + '</label>' + neuZeile + '</div>' + wunschKarte +
     (karten2 ? navHtml : "") + '<div style="margin-top:14px;display:grid;gap:12px">' + (karten2 || '<p class="hinweis">Noch keine Bewertungen oder Stimmungswahlen.</p>') + '</div>' +
     '<div class="gh"><h3>Weitergeben</h3><div class="zeile2"><button class="mini" onclick="rueckblickKopieren()">Rückblick als Text kopieren</button></div>' +
     '<h3 style="margin-top:14px">Meine Kommentare</h3><p id="awNotizStand" class="hinweis" style="text-align:left;margin:0 0 6px"></p><div class="zeile2"><button class="mini" onclick="notizenSichern()">Kommentare sichern (Datei)</button><label class="mini" style="cursor:pointer">Kommentare laden<input type="file" accept=".json" style="display:none" onchange="notizenLaden(this)"></label><button class="mini" onclick="notizenVomServer()">Kommentare vom Server laden</button></div>' +
@@ -1236,7 +1384,7 @@ function wiederherstellungsDatei() {
   mel("awM2", "Datei heruntergeladen. Nur direkt an sie senden.", false);
 }
 
-window.addEventListener("hashchange", () => { zeichne(); window.scrollTo(0, 0); });
+window.addEventListener("hashchange", () => { menue(false); gfZu(); zeichne(); window.scrollTo(0, 0); });
 const hatGespeichert = laden();
 ladeAusDatei(true, !hatGespeichert);
 try { ["kommGeben", "ghKommGeben"].forEach(function (id) { document.getElementById(id).checked = !!lsGet("adventErKommGeben26", false); }); } catch (e) {}
