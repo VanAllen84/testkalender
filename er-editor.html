@@ -227,6 +227,21 @@
   textarea, input { scroll-margin-bottom:140px; }
   html { scroll-padding-bottom:140px; }
   /* Toast */
+  #vorschau { display:none; position:fixed; inset:0; z-index:90; background:rgba(0,0,0,.6); align-items:flex-end; justify-content:center; }
+  #vorschau.an { display:flex; }
+  #vorschau .blatt { width:100%; max-width:520px; max-height:82vh; overflow:auto; background:#15151b; border:1px solid var(--line); border-radius:18px 18px 0 0; padding:18px 16px calc(16px + env(safe-area-inset-bottom,0px)); }
+  #vorschau h3 { margin:0 0 4px; font-family:Georgia,serif; font-weight:400; color:var(--gold); font-size:1.1rem; }
+  #vorschau .sub { margin:0 0 12px; font-size:.82rem; color:#9a9aa6; }
+  #vorschau ul { list-style:none; margin:0 0 12px; padding:0; }
+  #vorschau li { display:flex; gap:8px; justify-content:space-between; padding:8px 0; border-top:1px solid var(--line); font-size:.9rem; }
+  #vorschau li .w { white-space:nowrap; }
+  #vorschau li.alt { color:#f3d98a; }
+  #vorschau li.alt small { display:block; color:#d9b84f; font-size:.74rem; }
+  #vorschau .knoepfe { display:flex; gap:10px; margin-top:6px; }
+  #vorschau .knoepfe button { flex:1; padding:13px; border-radius:12px; font-weight:600; font-size:.98rem; font-family:inherit; cursor:pointer; border:1px solid var(--line); background:#1d1d25; color:#ddd; }
+  #vorschau .knoepfe button.ja { border:0; background:linear-gradient(180deg,#d4af37,#b8932a); color:#1a1405; }
+  #vorschau.test .knoepfe button.ja { background:linear-gradient(180deg,#e9873a,#c76b22); }
+  #vorschau .verw { display:block; margin:14px auto 0; background:none; border:0; color:#9a9aa6; font-size:.82rem; text-decoration:underline; cursor:pointer; font-family:inherit; }
   .toast { position:fixed; left:50%; bottom:calc(92px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%) translateY(16px); z-index:100; max-width:min(92vw,460px); padding:11px 18px; border-radius:30px; background:#1d1d25; border:1px solid var(--gold); color:#f3e7c0; font-size:.9rem; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; text-align:center; box-shadow:0 6px 24px rgba(0,0,0,.5); }
   .toast.an { opacity:1; transform:translateX(-50%) translateY(0); }
   .toast.fehler { border-color:#c23b4c; color:#ffb3bd; }
@@ -389,6 +404,7 @@
   </section>
   </div>
 </div>
+<div id="vorschau" onclick="if(event.target===this)vorschauZu()"><div class="blatt" id="vorschauBlatt"></div></div>
 <div class="sendeleiste" id="sendeleiste"><button type="button" id="sendeKnopf" onclick="anGithub()">An GitHub senden</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -632,7 +648,7 @@ async function startLaden(still) {
   else if (!fehler && NEU[ZIEL]) toast(NEU[ZIEL] + " Türchen mit Neuem in den Antworten");
 }
 
-const BUILD = "04.12. 14:34";
+const BUILD = "04.12. 15:05";
 let LADEN_T = 0;
 function naechstesOffen(tag) {
   const frei = TAGE.filter(t => t.d !== tag && !VER.some(v => wert(wahl, t.d, v[0]))).map(t => t.d);
@@ -983,15 +999,42 @@ async function ghSchreiben(repo, token, inhalt, nachricht, pfad) {
   }
 }
 let ghLaeuft = false;
-async function anGithub() {
+const EMO = { A: "👍", B: "😐", C: "👎", "": "–" };
+function vorschauZu() { const v = document.getElementById("vorschau"); v.classList.remove("an", "test"); }
+function vorschauOeffnen() {
+  const sie = sieDaten(), offen = sie && sie.o ? sie.o : [];
+  const zeilen = []; let nAlt = 0;
+  TAGE.forEach(function (t) { VER.forEach(function (v) {
+    const neu = wert(wahl, t.d, v[0]), alt = wert(basisZiel(), t.d, v[0]);
+    if (neu === alt) return;
+    const warn = offen.indexOf(t.d) >= 0; if (warn) nAlt++;
+    zeilen.push('<li' + (warn ? ' class="alt"' : '') + '><span>Türchen ' + t.d + ' · ' + v[1] + (warn ? '<small>Sie hat dieses Türchen schon geöffnet</small>' : '') + '</span><span class="w">' + EMO[alt] + ' → ' + EMO[neu] + '</span></li>');
+  }); });
+  const nKomm = lsGet("adventErKommGeben26", false) ? Object.keys(lsGet(VNK, {})).filter(function (k) { return String(lsGet(VNK, {})[k] || "").trim(); }).length : 0;
+  const ziel = ZIEL.toUpperCase();
+  const kommZ = nKomm ? '<p class="sub">Dazu ' + nKomm + (nKomm === 1 ? " Kommentar" : " Kommentare") + ' (für sie ab 25.12. sichtbar).</p>' : "";
+  const b = document.getElementById("vorschauBlatt");
+  b.innerHTML = '<h3>An ' + ziel + ' senden</h3><p class="sub">' + (zeilen.length ? zeilen.length + (zeilen.length === 1 ? " Änderung" : " Änderungen") + ' seit dem letzten Senden' : 'Keine Bewertungen geändert') + (nAlt ? ' · ' + nAlt + ' bei bereits geöffneten Türchen' : '') + '</p>' + (zeilen.length ? '<ul>' + zeilen.join("") + '</ul>' : "") + kommZ +
+    '<div class="knoepfe"><button type="button" onclick="vorschauZu()">Abbrechen</button><button type="button" class="ja" onclick="vorschauZu();anGithubLos()">Jetzt senden</button></div>' +
+    (zeilen.length ? '<button type="button" class="verw" onclick="aenderungenVerwerfen()">Alle Änderungen verwerfen</button>' : "");
+  const v = document.getElementById("vorschau"); v.classList.toggle("test", ZIEL === "test"); v.classList.add("an");
+}
+function aenderungenVerwerfen() {
+  const n = diffAnzahl();
+  if (!confirm(n + (n === 1 ? " Änderung" : " Änderungen") + " zurücknehmen und auf den zuletzt an " + ZIEL.toUpperCase() + " gesendeten Stand zurücksetzen? (Kommentare bleiben unverändert.)")) return;
+  wahl = JSON.parse(JSON.stringify(basisZiel())); sichern(); vorschauZu(); zeichne(); toast("Änderungen verworfen");
+}
+function anGithub() {
+  if (ghLaeuft) return;
+  if (!tokenLesen()) { ghMeldung("Bitte zuerst das Token speichern.", true); return; }
+  vorschauOeffnen();
+}
+async function anGithubLos() {
   if (ghLaeuft) return;
   const token = tokenLesen();
   if (!token) { ghMeldung("Bitte zuerst das Token speichern.", true); return; }
   const ziele = REPOS.filter(r => r.name === ZIEL.toUpperCase());
   const n = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0])).length, 0);
-  const diff = TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0])).length, 0);
-  const nKomm = lsGet("adventErKommGeben26", false) ? Object.keys(lsGet(VNK, {})).filter(k => String(lsGet(VNK, {})[k] || "").trim()).length : 0;
-  if (!confirm(n + " Bewertungen (" + diff + " noch nicht gesendet)" + (nKomm ? " und " + nKomm + " Kommentare (für sie ab 25.12. sichtbar)" : "") + " an " + ziele.map(z => z.name).join(" und ") + " senden?")) return;
   ghLaeuft = true;
   const knopf = document.getElementById("ghSenden"); knopf.disabled = true; knopf.innerText = "Sende …"; zeichne();
   const inhalt = dateiInhalt(), zeilen = [];
