@@ -304,6 +304,15 @@
   .gh input[type=tel] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:.9rem; font-family:Consolas,Menlo,monospace; }
   .hdot { margin-left:auto; flex:none; width:11px; height:11px; border-radius:50%; background:#4fd18b; }
   .hdot.s1 { background:#e8c14a; } .hdot.s2 { background:#ef5b5b; }
+
+  /* ===== Komfort ===== */
+  .navzeile.fest button { padding:11px 8px; font-size:.9rem; }
+  .navzeile.fest { padding-top:8px; }
+  .nextoffen { text-align:center; margin:14px 0 0; }
+  .nextoffen button { padding:8px 16px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); font-size:.8rem; cursor:pointer; font-family:inherit; }
+  #updband { display:none; position:fixed; left:0; right:0; top:calc(var(--kh) + var(--kt)); z-index:78; border:0; padding:8px 12px; background:#d4af37; color:#1a1405; font-size:.8rem; font-weight:700; font-family:inherit; cursor:pointer; text-align:center; }
+  body.upd { padding-top:calc(var(--kh) + var(--kt) + 34px); }
+  body.upd .leiste { top:calc(var(--kh) + var(--kt) + 34px); }
 </style>
 </head>
 <body>
@@ -325,6 +334,7 @@
         <form id="spPwForm" style="display:none" onsubmit="spPwEntsperren();return false" autocomplete="on"><input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none"><input type="password" id="spPw" name="password" placeholder="Passwort" autocomplete="current-password"><button type="submit" class="aktion">Entsperren</button></form>
     </div>
 </div>
+<button type="button" id="updband" onclick="location.reload()">Neue Version verfügbar · tippen zum Aktualisieren</button>
 <div class="kopfleiste"><div class="kopfleiste-in">
   <button type="button" class="burger" aria-label="Menü öffnen" onclick="menue(true)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="seitenname" id="seitenname">Türchen</div>
@@ -609,16 +619,33 @@ async function ladeHealth() {
   const L = c.slotLive && c.slotLive !== c.slotTest ? await workerGet("/pstatus/" + encodeURIComponent(c.slotLive), SES.token) : null;
   HCS = hcGesamtStufe(T, L);
 }
-async function startLaden() {
+async function startLaden(still) {
   if (!SES.priv || !SES.token || !cfg().url) return;
-  toast("Lade Neues …");
+  LADEN_T = Date.now();
+  if (!still) toast("Lade Neues …");
   let fehler = "";
   try { await ladeSicherung(ZIEL); } catch (e) { fehler = e.message || "Antworten nicht erreichbar."; }
   try { await ladeHealth(); } catch (e) {}
-  menueBauen(); zeichne();
-  toast(fehler ? "Nicht alles geladen: " + fehler : (NEU[ZIEL] ? NEU[ZIEL] + (NEU[ZIEL] === 1 ? " Türchen" : " Türchen") + " mit Neuem in den Antworten" : "Alles aktuell"), !!fehler);
+  menueBauen();
+  if (!still || (!aktuellerTag() && !ansichtName())) zeichne();
+  if (!still) toast(fehler ? "Nicht alles geladen: " + fehler : (NEU[ZIEL] ? NEU[ZIEL] + " Türchen mit Neuem in den Antworten" : "Alles aktuell"), !!fehler);
+  else if (!fehler && NEU[ZIEL]) toast(NEU[ZIEL] + " Türchen mit Neuem in den Antworten");
 }
 
+const BUILD = "04.12. 14:34";
+let LADEN_T = 0;
+function naechstesOffen(tag) {
+  const frei = TAGE.filter(t => t.d !== tag && !VER.some(v => wert(wahl, t.d, v[0]))).map(t => t.d);
+  if (!frei.length) return 0;
+  return frei.find(d => d > tag) || frei[0];
+}
+function wischHinweis() { try { if (localStorage.getItem("adventErGhWisch26")) return; localStorage.setItem("adventErGhWisch26", "1"); setTimeout(function () { toast("Tipp: Nach links oder rechts wischen blättert durch die Türchen."); }, 700); } catch (e) {} }
+function updPruefen() {
+  fetch(location.pathname + "?v=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
+    const m = /const BUILD = "([^"]+)"/.exec(t);
+    if (m && m[1] !== BUILD) { document.getElementById("updband").style.display = "block"; document.body.classList.add("upd"); }
+  }).catch(function () {});
+}
 let toastT = null;
 function toast(t, fehler) { const e = document.getElementById("toast"); if (!e || !t) return; e.innerText = t; e.className = "toast an" + (fehler ? " fehler" : ""); clearTimeout(toastT); toastT = setTimeout(function () { e.className = "toast"; }, fehler ? 6500 : 3200); }
 function heuteNr() { const d = new Date(); if (d.getFullYear() > 2026) return 24; if (d.getFullYear() < 2026 || d.getMonth() < 11) return 0; return Math.min(d.getDate(), 24); }
@@ -656,7 +683,7 @@ function menueBauen() {
   const sub = { antworten: NEU[ZIEL] ? NEU[ZIEL] + " mit Neuem seit deinem letzten Blick" : (sd ? "Abgerufen " + relZeit(Date.now() - sd.t) : ""), status: HCS === null ? "" : hw[HCS] };
   const bdg = { github: ung ? (n || "•") : "", antworten: NEU[ZIEL] ? String(NEU[ZIEL]) : "" };
   document.getElementById("menue").innerHTML = '<h4>Menü</h4>' + MENUE.map(m => '<a href="#' + m[0] + '" class="' + (m[0] === cur ? "an" : "") + '" onclick="menue(false)"><span class="mi">' + m[1] + '</span><span>' + m[2] + '<small>' + (sub[m[0]] || m[3]) + '</small></span>' + (bdg[m[0]] ? '<span class="bdg">' + bdg[m[0]] + '</span>' : (m[0] === "status" && HCS !== null ? '<span class="hdot s' + HCS + '"></span>' : "")) + '</a>').join("") +
-    '<div class="fuss">Umgebung: <b>' + ZIEL.toUpperCase() + '</b> (oben umschalten)' + (SES.priv ? '<br>Entsperrt <button type="button" class="sp-link" style="padding:2px 0" onclick="sperren(\'Gesperrt.\');menue(false)">jetzt sperren</button>' : '') + '</div>';
+    '<div class="fuss">Umgebung: <b>' + ZIEL.toUpperCase() + '</b> (oben umschalten)<br>App-Stand: ' + BUILD + (SES.priv ? '<br>Entsperrt <button type="button" class="sp-link" style="padding:2px 0" onclick="sperren(\'Gesperrt.\');menue(false)">jetzt sperren</button>' : '') + '</div>';
 }
 function menue(an) { document.getElementById("menueOv").style.display = an ? "block" : "none"; }
 function setZiel(z) {
@@ -753,6 +780,9 @@ function zeichne() {
     const i = TAGE.findIndex(t => t.d === tag);
     const t = TAGE[i], kk = karten ? karten[t.k] : null, her = (kk ? kk.w : t.w) !== "Er";
     box.appendChild(baueZeile(t));
+    const nx = naechstesOffen(tag);
+    if (nx) { const lk = document.createElement("div"); lk.className = "nextoffen"; lk.innerHTML = '<button type="button" onclick="oeffne(' + nx + ')">Nächstes unbewertetes: Türchen ' + nx + ' ›</button>'; box.appendChild(lk); }
+    wischHinweis();
     const nav = document.createElement("div");
     nav.className = "navzeile fest";
     nav.innerHTML = '<button onclick="oeffne(' + (tag - 1) + ')"' + (i === 0 ? " disabled" : "") + '>‹ Zurück</button>' +
@@ -1651,6 +1681,29 @@ function wiederherstellungsDatei() {
 }
 
 window.addEventListener("hashchange", () => { menue(false); gfZu(); zeichne(); window.scrollTo(0, 0); });
+(function () {
+  let x0 = 0, y0 = 0, t0 = 0, ok = false;
+  document.addEventListener("touchstart", function (e) {
+    const t = e.touches[0]; x0 = t.clientX; y0 = t.clientY; t0 = Date.now();
+    ok = e.touches.length === 1 && !!aktuellerTag() && !document.body.classList.contains("gesperrt") && x0 > 24 && x0 < innerWidth - 24 && !(e.target.closest && e.target.closest("textarea,input,select,summary"));
+  }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (!ok) return; ok = false;
+    const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+    if (Date.now() - t0 > 700 || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.6) return;
+    if (String(window.getSelection && window.getSelection()).length) return;
+    if (document.getElementById("menueOv").style.display === "block" || document.getElementById("gfOv").style.display === "flex") return;
+    const tag = aktuellerTag(); if (!tag) return;
+    const n = dx < 0 ? tag + 1 : tag - 1;
+    if (TAGE.some(x => x.d === n)) oeffne(n);
+  }, { passive: true });
+})();
+document.addEventListener("visibilitychange", function () {
+  if (document.hidden) return;
+  if (SES.priv && SES.token && !document.body.classList.contains("gesperrt") && LADEN_T && Date.now() - LADEN_T > 10 * 60 * 1000) startLaden(true);
+  updPruefen();
+});
+setTimeout(updPruefen, 4000); setInterval(updPruefen, 30 * 60 * 1000);
 spInit();
 if (pinGesetzt()) sperreZeigen(true, "");
 const hatGespeichert = laden();
