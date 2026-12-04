@@ -275,46 +275,56 @@
   #ghTokenBox { margin:12px 0 4px; }
   .tokenlabel { font-size:.8rem; opacity:.75; margin:0 0 6px; }
 
-  /* ===== PIN-Sperre ===== */
-  #sperre { display:none; position:fixed; top:0; left:0; right:0; bottom:0; z-index:200; background:radial-gradient(1200px 500px at 50% -120px,#1b1620 0%,#07070a 70%) no-repeat,#07070a; overflow:auto; }
+  /* ===== PIN-Sperre (Optik wie in ihrer App) ===== */
+  #sperre { line-height:normal; position:fixed; top:0; left:0; right:0; bottom:0; z-index:200; display:none; align-items:center; justify-content:center; background:#08060a; color:#f4ecd8; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; transition:opacity .5s ease; -webkit-user-select:none; user-select:none; touch-action:manipulation; }
+  #sperre.weg { opacity:0; pointer-events:none; }
   body.gesperrt { overflow:hidden; }
-  body.gesperrt #sperre { display:block; }
-  .sp-in { max-width:320px; margin:0 auto; padding:calc(60px + env(safe-area-inset-top,0px)) 20px 40px; text-align:center; }
-  .sp-titel { font-family:Georgia,'Times New Roman',serif; color:var(--gold); letter-spacing:2px; font-size:1.8rem; }
-  .sp-sub { margin:8px 0 22px; opacity:.8; font-size:.9rem; }
-  .sp-punkte { display:flex; gap:16px; justify-content:center; margin-bottom:26px; }
-  .sp-punkte i { width:16px; height:16px; border-radius:50%; border:2px solid rgba(255,255,255,.45); transition:background .12s; }
-  .sp-punkte i.an { background:var(--gold); border-color:var(--gold); }
-  .sp-punkte.falsch { animation:sp-wackeln .35s; }
-  @keyframes sp-wackeln { 20%,60% { transform:translateX(-9px); } 40%,80% { transform:translateX(9px); } }
-  .sp-tasten { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
-  .sp-tasten button { width:76px; height:76px; justify-self:center; border-radius:50%; border:1px solid var(--line); background:rgba(255,255,255,.06); color:#fff; font-size:1.5rem; font-family:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
-  .sp-tasten button:active { background:rgba(212,175,55,.3); }
-  .sp-tasten button.leer { visibility:hidden; }
-  .sp-meld { min-height:1.5em; margin:18px 0 6px; color:#ffb3bd; font-size:.9rem; }
-  .sp-link { background:none; border:0; color:var(--gold); font-size:.9rem; cursor:pointer; font-family:inherit; padding:8px; }
-  #spPwForm input[type=password] { width:100%; padding:12px; border-radius:10px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:1rem; margin-top:6px; }
-  #spPwForm button { margin-top:10px; }
+  #csCanvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .cs-schleier { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 42%, rgba(8,6,10,.42) 0%, rgba(8,6,10,.86) 100%); transition:opacity .6s ease; }
+  .cs-box { position:relative; text-align:center; width:min(320px,88vw); padding:10px 0; transition:opacity .35s ease, transform .5s ease; }
+  #sperre.offen .cs-box { opacity:0; transform:scale(1.06); pointer-events:none; }
+  #sperre.offen .cs-schleier { opacity:0; }
+  .cs-stern { color:#d4af37; font-size:1.25rem; letter-spacing:8px; margin-bottom:4px; text-shadow:0 0 14px rgba(212,175,55,.55); }
+  .cs-titel { font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:2.1rem; letter-spacing:.08em; margin:0 0 4px; color:#fff; text-shadow:0 2px 14px rgba(0,0,0,.7); }
+  .cs-sub { margin:0 0 24px; font-size:.95rem; opacity:.85; min-height:1.3em; text-shadow:0 1px 8px rgba(0,0,0,.7); }
+  .cs-punkte { display:flex; gap:18px; justify-content:center; margin-bottom:28px; }
+  .cs-punkt { box-sizing:content-box; width:14px; height:14px; border-radius:50%; border:1.5px solid rgba(244,236,216,.75); transition:background .15s, border-color .15s, transform .15s; }
+  .cs-punkt.voll { background:#d4af37; border-color:#d4af37; transform:scale(1.12); }
+  .cs-punkte.falsch { animation:csWackel .42s ease; }
+  .cs-punkte.falsch .cs-punkt { border-color:#c23b4c; background:#c23b4c; }
+  @keyframes csWackel { 0%,100% { transform:translateX(0); } 20% { transform:translateX(-9px); } 40% { transform:translateX(8px); } 60% { transform:translateX(-6px); } 80% { transform:translateX(4px); } }
+  .cs-pad { display:grid; grid-template-columns:repeat(3,72px); gap:14px; justify-content:center; }
+  .cs-taste { width:72px; height:72px; border-radius:50%; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.08); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); color:#f6eeda; font-size:1.7rem; font-family:inherit; cursor:pointer; padding:0; transition:background .12s, transform .12s; -webkit-tap-highlight-color:transparent; }
+  .cs-taste:active { background:rgba(212,175,55,.38); transform:scale(.94); }
+  .cs-taste.leer { visibility:hidden; }
+  .cs-taste.zurueck { font-size:1.3rem; }
+  .cs-link { position:absolute; left:0; right:0; top:100%; margin-top:10px; background:none; border:0; color:#f4ecd8; opacity:.75; font-size:.85rem; text-decoration:underline; cursor:pointer; font-family:inherit; text-shadow:0 1px 8px rgba(0,0,0,.7); }
+  #spPwForm input[type=password] { width:100%; padding:13px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.08); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); color:#f6eeda; font-size:1rem; font-family:inherit; text-align:center; }
+  #spPwForm .aktion { margin-top:14px; border-radius:30px; }
   .gh input[type=tel] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:.9rem; font-family:Consolas,Menlo,monospace; }
   .hdot { margin-left:auto; flex:none; width:11px; height:11px; border-radius:50%; background:#4fd18b; }
   .hdot.s1 { background:#e8c14a; } .hdot.s2 { background:#ef5b5b; }
 </style>
 </head>
 <body>
-<div id="sperre"><div class="sp-in">
-  <div class="sp-titel">His Rating</div>
-  <div class="sp-sub" id="spSub">PIN eingeben</div>
-  <div class="sp-punkte" id="spPunkte"><i></i><i></i><i></i><i></i></div>
-  <div class="sp-tasten" id="spTasten">
-    <button type="button" onclick="spTaste('1')">1</button><button type="button" onclick="spTaste('2')">2</button><button type="button" onclick="spTaste('3')">3</button>
-    <button type="button" onclick="spTaste('4')">4</button><button type="button" onclick="spTaste('5')">5</button><button type="button" onclick="spTaste('6')">6</button>
-    <button type="button" onclick="spTaste('7')">7</button><button type="button" onclick="spTaste('8')">8</button><button type="button" onclick="spTaste('9')">9</button>
-    <button type="button" class="leer" tabindex="-1">·</button><button type="button" onclick="spTaste('0')">0</button><button type="button" aria-label="Löschen" onclick="spTaste('x')">⌫</button>
-  </div>
-  <div class="sp-meld" id="spMeld"></div>
-  <button type="button" class="sp-link" id="spLink" onclick="spPasswort()">Mit Passwort entsperren</button>
-  <form id="spPwForm" style="display:none" onsubmit="spPwEntsperren();return false" autocomplete="on"><input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none"><input type="password" id="spPw" name="password" placeholder="Passwort" autocomplete="current-password"><button type="submit" class="aktion">Entsperren</button></form>
-</div></div>
+<div id="sperre" role="dialog" aria-label="PIN eingeben">
+    <canvas id="csCanvas"></canvas>
+    <div class="cs-schleier"></div>
+    <div class="cs-box">
+        <div class="cs-stern">&#10022;</div>
+        <h1 class="cs-titel">His Rating</h1>
+        <p class="cs-sub" id="csSub">Bitte gib deine PIN ein</p>
+        <div class="cs-punkte" id="csPunkte"><span class="cs-punkt"></span><span class="cs-punkt"></span><span class="cs-punkt"></span><span class="cs-punkt"></span></div>
+        <div class="cs-pad" id="csPad">
+            <button type="button" class="cs-taste" data-k="1">1</button><button type="button" class="cs-taste" data-k="2">2</button><button type="button" class="cs-taste" data-k="3">3</button>
+            <button type="button" class="cs-taste" data-k="4">4</button><button type="button" class="cs-taste" data-k="5">5</button><button type="button" class="cs-taste" data-k="6">6</button>
+            <button type="button" class="cs-taste" data-k="7">7</button><button type="button" class="cs-taste" data-k="8">8</button><button type="button" class="cs-taste" data-k="9">9</button>
+            <button type="button" class="cs-taste leer" tabindex="-1" aria-hidden="true"></button><button type="button" class="cs-taste" data-k="0">0</button><button type="button" class="cs-taste zurueck" data-k="x" aria-label="Löschen">&#9003;</button>
+        </div>
+        <button type="button" class="cs-link" id="spLink" onclick="spPasswort()">Mit Passwort entsperren</button>
+        <form id="spPwForm" style="display:none" onsubmit="spPwEntsperren();return false" autocomplete="on"><input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none"><input type="password" id="spPw" name="password" placeholder="Passwort" autocomplete="current-password"><button type="submit" class="aktion">Entsperren</button></form>
+    </div>
+</div>
 <div class="kopfleiste"><div class="kopfleiste-in">
   <button type="button" class="burger" aria-label="Menü öffnen" onclick="menue(true)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="seitenname" id="seitenname">Türchen</div>
@@ -463,43 +473,92 @@ async function pinPruefen(pin) {
     throw new Error("PIN falsch. Noch " + rest + (rest === 1 ? " Versuch." : " Versuche."));
   }
 }
-function sperreZeigen(an, text) {
-  document.body.classList.toggle("gesperrt", !!an);
-  if (!an) return;
-  spEingabe = ""; spPunkteZeichnen(); spMeld(text || "");
-  document.getElementById("spPwForm").style.display = "none"; document.getElementById("spTasten").style.display = "";
-  document.getElementById("spPunkte").style.display = ""; document.getElementById("spLink").style.display = "";
-  document.getElementById("spSub").innerText = "PIN eingeben";
+let spBild = null, spBildOk = false;
+function spCanvas(block) {
+  const cv = document.getElementById("csCanvas"); if (!cv) return;
+  const ctx = cv.getContext("2d"), w = innerWidth, h = innerHeight;
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  ctx.fillStyle = "#08060a"; ctx.fillRect(0, 0, w, h);
+  if (!spBildOk) return;
+  const ar = w / h; let sh = spBild.naturalHeight, sw = sh * ar;
+  if (sw > spBild.naturalWidth) { sw = spBild.naturalWidth; sh = sw / ar; }
+  const sx = (spBild.naturalWidth - sw) * 0.62, sy = (spBild.naturalHeight - sh) / 2;
+  if (block <= 1) { ctx.imageSmoothingEnabled = true; ctx.drawImage(spBild, sx, sy, sw, sh, 0, 0, w, h); return; }
+  const tw = Math.max(8, Math.round(w / block)), th = Math.max(8, Math.round(h / block));
+  const t = document.createElement("canvas"); t.width = tw; t.height = th;
+  t.getContext("2d").drawImage(spBild, sx, sy, sw, sh, 0, 0, tw, th);
+  ctx.imageSmoothingEnabled = false; ctx.drawImage(t, 0, 0, tw, th, 0, 0, w, h);
 }
-function spMeld(t) { const e = document.getElementById("spMeld"); if (e) e.innerText = t || ""; }
-function spPunkteZeichnen() { document.querySelectorAll("#spPunkte i").forEach(function (e, i) { e.classList.toggle("an", i < spEingabe.length); }); }
+function spInit() {
+  spBild = new Image();
+  spBild.onload = function () { spBildOk = true; if (document.body.classList.contains("gesperrt") && !spLaeuft) spCanvas(6); };
+  spBild.src = "bilder/landing.jpg";
+  window.addEventListener("resize", function () { if (document.body.classList.contains("gesperrt") && !spLaeuft) spCanvas(6); });
+  document.getElementById("csPad").addEventListener("click", function (e) { const b = e.target.closest ? e.target.closest("[data-k]") : null; if (b) spTaste(b.getAttribute("data-k")); });
+  document.addEventListener("keydown", function (e) { if (!document.body.classList.contains("gesperrt") || document.getElementById("spPwForm").style.display === "") return; if (/^[0-9]$/.test(e.key)) spTaste(e.key); else if (e.key === "Backspace") spTaste("x"); });
+}
+function haptik(art) { try { if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return; if (navigator.vibrate) navigator.vibrate(art === "fehler" ? [40, 60, 40, 60, 40] : 15); } catch (e) {} }
+function sperreZeigen(an, text) {
+  const ov = document.getElementById("sperre");
+  document.body.classList.toggle("gesperrt", !!an);
+  document.querySelectorAll(".wrap,.kopfleiste,.sendeleiste").forEach(function (e) { if (an) e.setAttribute("inert", ""); else e.removeAttribute("inert"); });
+  if (!an) { ov.style.display = "none"; ov.classList.remove("weg", "offen"); return; }
+  spEingabe = ""; spLaeuft = false; spPunkteZeichnen(); document.getElementById("csPunkte").classList.remove("falsch");
+  spMeld(text || "Bitte gib deine PIN ein");
+  document.getElementById("spPwForm").style.display = "none"; document.getElementById("csPad").style.display = "";
+  document.getElementById("csPunkte").style.display = ""; document.getElementById("spLink").style.display = "";
+  ov.classList.remove("weg", "offen"); ov.style.display = "flex"; spCanvas(6);
+}
+function spMeld(t) { const e = document.getElementById("csSub"); if (e) e.textContent = t || ""; }
+function spPunkteZeichnen() { document.querySelectorAll("#csPunkte .cs-punkt").forEach(function (e, i) { e.classList.toggle("voll", i < spEingabe.length); }); }
 function spTaste(z) {
-  if (spLaeuft || !document.body.classList.contains("gesperrt")) return;
-  if (z === "x") spEingabe = spEingabe.slice(0, -1); else if (spEingabe.length < 4) spEingabe += z;
-  spPunkteZeichnen(); spMeld("");
-  if (spEingabe.length === 4) spPruefen();
+  const pb = document.getElementById("csPunkte");
+  if (spLaeuft || !document.body.classList.contains("gesperrt") || pb.classList.contains("falsch")) return;
+  if (z === "x") { spEingabe = spEingabe.slice(0, -1); spPunkteZeichnen(); return; }
+  if (spEingabe.length >= 4) return;
+  spEingabe += z; spPunkteZeichnen();
+  if (spEingabe.length === 4) setTimeout(spPruefen, 160);
+}
+function spOeffnen() {
+  const ov = document.getElementById("sperre"); spLaeuft = true;
+  ov.classList.add("offen");
+  const stufen = [6, 4, 2, 1]; let i = 0;
+  const t = setInterval(function () {
+    spCanvas(stufen[i]); i++;
+    if (i >= stufen.length) {
+      clearInterval(t);
+      setTimeout(function () {
+        ov.classList.add("weg");
+        setTimeout(function () { sperreZeigen(false); spLaeuft = false; zeichne(); startLaden(); }, 520);
+      }, 180);
+    }
+  }, 120);
 }
 async function spPruefen() {
-  spLaeuft = true;
+  const pin = spEingabe, pb = document.getElementById("csPunkte");
   try {
-    const m = await pinPruefen(spEingabe); await sesSetzen(m);
-    spLaeuft = false; sperreZeigen(false); zeichne(); startLaden();
+    spLaeuft = true;
+    const m = await pinPruefen(pin); await sesSetzen(m);
+    spOeffnen();
   } catch (e) {
-    spLaeuft = false; spEingabe = ""; spPunkteZeichnen();
-    const p = document.getElementById("spPunkte"); p.classList.remove("falsch"); void p.offsetWidth; p.classList.add("falsch");
-    spMeld(e.message || "Das hat nicht geklappt.");
-    if (e.gesperrt) spPasswort();
+    spLaeuft = false;
+    pb.classList.add("falsch"); haptik("fehler");
+    spMeld(e.gesperrt ? "Zu viele Versuche. Die PIN wurde gelöscht." : (e.message || "Das hat nicht geklappt.").replace(/^PIN falsch\./, "Das war nicht die richtige PIN."));
+    setTimeout(function () {
+      pb.classList.remove("falsch"); spEingabe = ""; spPunkteZeichnen();
+      if (e.gesperrt) spPasswort(); else spMeld("Bitte versuche es noch einmal");
+    }, e.gesperrt ? 900 : 900);
   }
 }
 function spPasswort() {
-  document.getElementById("spTasten").style.display = "none"; document.getElementById("spPunkte").style.display = "none"; document.getElementById("spLink").style.display = "none";
-  document.getElementById("spSub").innerText = "Passwort eingeben"; document.getElementById("spPwForm").style.display = "";
+  document.getElementById("csPad").style.display = "none"; document.getElementById("csPunkte").style.display = "none"; document.getElementById("spLink").style.display = "none";
+  spMeld("Bitte gib dein Passwort ein"); document.getElementById("spPwForm").style.display = "";
   setTimeout(function () { const f = document.getElementById("spPw"); if (f) f.focus(); }, 50);
 }
 async function spPwEntsperren() {
-  const pw = document.getElementById("spPw").value; if (!pw) { spMeld("Bitte das Passwort eingeben."); return; }
+  const pw = document.getElementById("spPw").value; if (!pw) { spMeld("Bitte gib dein Passwort ein"); return; }
   spMeld("Prüfe …");
-  try { await sesSetzen(await materialAus(pw)); document.getElementById("spPw").value = ""; sperreZeigen(false); zeichne(); startLaden(); }
+  try { await sesSetzen(await materialAus(pw)); document.getElementById("spPw").value = ""; document.getElementById("spPwForm").style.display = "none"; spOeffnen(); }
   catch (e) { spMeld(e.message || "Das hat nicht geklappt."); }
 }
 function sperren(text) {
@@ -1592,6 +1651,7 @@ function wiederherstellungsDatei() {
 }
 
 window.addEventListener("hashchange", () => { menue(false); gfZu(); zeichne(); window.scrollTo(0, 0); });
+spInit();
 if (pinGesetzt()) sperreZeigen(true, "");
 const hatGespeichert = laden();
 ladeAusDatei(true, !hatGespeichert);
