@@ -256,9 +256,65 @@
   .vgl.versch { background:rgba(233,135,58,.14); color:#f0a468; border:1px solid rgba(233,135,58,.45); }
   .sumzeile { font-size:1.05rem; color:#fff; margin:2px 0 6px; }
   .stand { margin:0 0 8px; font-size:.8rem; opacity:.75; }
+
+  /* ===== Feinschliff ===== */
+  .gh label.mini { display:inline-block; margin:0; padding:8px 14px; border-radius:30px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--text); cursor:pointer; font-size:.8rem; font-family:inherit; }
+  .etikett { display:inline-block; padding:4px 12px; border-radius:20px; background:var(--c); color:#fff; font-size:.72rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; }
+  .burger { position:relative; }
+  .burger.punkt::after { content:""; position:absolute; top:5px; right:5px; width:10px; height:10px; border-radius:50%; background:#d4af37; border:2px solid #07070a; }
+  .filterknopf { position:relative; width:38px; height:38px; flex:none; border-radius:50%; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--text); display:grid; place-items:center; padding:0; cursor:pointer; }
+  .filterknopf.an { border-color:var(--gold); color:var(--gold); }
+  .filterknopf.an::after { content:""; position:absolute; top:3px; right:3px; width:9px; height:9px; border-radius:50%; background:var(--gold); }
+  .fakt { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 14px; }
+  .bdg { margin-left:auto; flex:none; min-width:24px; padding:1px 8px; border-radius:20px; background:#d4af37; color:#1a1405; font-size:.8rem; font-weight:700; text-align:center; }
+  details.schritt { padding:0 16px; }
+  details.schritt summary { cursor:pointer; list-style:none; padding:14px 0; font-size:.8rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); font-weight:600; }
+  details.schritt summary::-webkit-details-marker { display:none; }
+  details.schritt[open] summary { padding-bottom:8px; }
+  details.schritt > :last-child { margin-bottom:14px; }
+  #ghTokenBox { margin:12px 0 4px; }
+  .tokenlabel { font-size:.8rem; opacity:.75; margin:0 0 6px; }
+
+  /* ===== PIN-Sperre ===== */
+  #sperre { display:none; position:fixed; top:0; left:0; right:0; bottom:0; z-index:200; background:radial-gradient(1200px 500px at 50% -120px,#1b1620 0%,#07070a 70%) no-repeat,#07070a; overflow:auto; }
+  body.gesperrt { overflow:hidden; }
+  body.gesperrt #sperre { display:block; }
+  .sp-in { max-width:320px; margin:0 auto; padding:calc(60px + env(safe-area-inset-top,0px)) 20px 40px; text-align:center; }
+  .sp-titel { font-family:Georgia,'Times New Roman',serif; color:var(--gold); letter-spacing:2px; font-size:1.8rem; }
+  .sp-sub { margin:8px 0 22px; opacity:.8; font-size:.9rem; }
+  .sp-punkte { display:flex; gap:16px; justify-content:center; margin-bottom:26px; }
+  .sp-punkte i { width:16px; height:16px; border-radius:50%; border:2px solid rgba(255,255,255,.45); transition:background .12s; }
+  .sp-punkte i.an { background:var(--gold); border-color:var(--gold); }
+  .sp-punkte.falsch { animation:sp-wackeln .35s; }
+  @keyframes sp-wackeln { 20%,60% { transform:translateX(-9px); } 40%,80% { transform:translateX(9px); } }
+  .sp-tasten { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .sp-tasten button { width:76px; height:76px; justify-self:center; border-radius:50%; border:1px solid var(--line); background:rgba(255,255,255,.06); color:#fff; font-size:1.5rem; font-family:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+  .sp-tasten button:active { background:rgba(212,175,55,.3); }
+  .sp-tasten button.leer { visibility:hidden; }
+  .sp-meld { min-height:1.5em; margin:18px 0 6px; color:#ffb3bd; font-size:.9rem; }
+  .sp-link { background:none; border:0; color:var(--gold); font-size:.9rem; cursor:pointer; font-family:inherit; padding:8px; }
+  #spPwForm input[type=password] { width:100%; padding:12px; border-radius:10px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:1rem; margin-top:6px; }
+  #spPwForm button { margin-top:10px; }
+  .gh input[type=tel] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:#0b0b0f; color:var(--text); font-size:.9rem; font-family:Consolas,Menlo,monospace; }
+  .hdot { margin-left:auto; flex:none; width:11px; height:11px; border-radius:50%; background:#4fd18b; }
+  .hdot.s1 { background:#e8c14a; } .hdot.s2 { background:#ef5b5b; }
 </style>
 </head>
 <body>
+<div id="sperre"><div class="sp-in">
+  <div class="sp-titel">His Rating</div>
+  <div class="sp-sub" id="spSub">PIN eingeben</div>
+  <div class="sp-punkte" id="spPunkte"><i></i><i></i><i></i><i></i></div>
+  <div class="sp-tasten" id="spTasten">
+    <button type="button" onclick="spTaste('1')">1</button><button type="button" onclick="spTaste('2')">2</button><button type="button" onclick="spTaste('3')">3</button>
+    <button type="button" onclick="spTaste('4')">4</button><button type="button" onclick="spTaste('5')">5</button><button type="button" onclick="spTaste('6')">6</button>
+    <button type="button" onclick="spTaste('7')">7</button><button type="button" onclick="spTaste('8')">8</button><button type="button" onclick="spTaste('9')">9</button>
+    <button type="button" class="leer" tabindex="-1">·</button><button type="button" onclick="spTaste('0')">0</button><button type="button" aria-label="Löschen" onclick="spTaste('x')">⌫</button>
+  </div>
+  <div class="sp-meld" id="spMeld"></div>
+  <button type="button" class="sp-link" id="spLink" onclick="spPasswort()">Mit Passwort entsperren</button>
+  <form id="spPwForm" style="display:none" onsubmit="spPwEntsperren();return false" autocomplete="on"><input type="text" name="username" autocomplete="username" value="Editor" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;height:1px;width:1px;pointer-events:none"><input type="password" id="spPw" name="password" placeholder="Passwort" autocomplete="current-password"><button type="submit" class="aktion">Entsperren</button></form>
+</div></div>
 <div class="kopfleiste"><div class="kopfleiste-in">
   <button type="button" class="burger" aria-label="Menü öffnen" onclick="menue(true)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="seitenname" id="seitenname">Türchen</div>
@@ -271,6 +327,7 @@
   <div class="leiste"><div class="leiste-in">
     <span id="zaehler">0 von 24 bewertet</span>
     <span class="chip-diff" id="diff">0 geändert</span>
+    <button type="button" class="filterknopf" id="filterBtn" aria-label="Filter" onclick="gfOeffnen()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg></button>
     <div class="bar"><i id="balken"></i></div>
   </div></div>
 
@@ -290,7 +347,7 @@
     <div class="gh" id="gh">
       <h3>An GitHub senden</h3>
       <p id="ghZiel" style="margin:0 0 4px"></p>
-    <label style="display:flex;gap:12px;align-items:center;margin:12px 0 0;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="ghKommGeben" onchange="kommSchalter(this)"><i></i></span><span>Kommentare mitsenden. Sie sieht sie ab 25.12. nur nach Tipp auf „Seine Kommentare ansehen“.</span></label>
+    <label style="display:flex;gap:12px;align-items:center;margin:12px 0 0;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="ghKommGeben" onchange="kommSchalter(this)"><i></i></span><span>Kommentare mitsenden (für sie ab 25.12. nur auf Wunsch sichtbar)</span></label>
       <div id="ghTokenBox"></div>
       <button class="aktion" id="ghSenden" onclick="anGithub()" style="margin-top:14px">er.js jetzt an GitHub senden</button>
       <div id="ghErgebnis" class="hinweis"></div>
@@ -298,7 +355,6 @@
     <div class="gh">
       <h3>Weitere Optionen</h3>
       <p class="hinweis" style="text-align:left;margin:0 0 10px">Wenn du die Datei lieber von Hand ins Repository legst.</p>
-  <label style="display:flex;gap:12px;align-items:center;margin:0 0 4px;font-size:.88rem;line-height:1.4"><span class="sw"><input type="checkbox" role="switch" id="kommGeben" onchange="kommSchalter(this)"><i></i></span><span>Meine Kommentare in die er.js mitgeben. Sie sieht sie ab 25.12. nur, wenn sie in ihrer App auf „Seine Kommentare ansehen“ tippt.</span></label>
       <button class="aktion zweit" onclick="exportieren()">er.js erzeugen</button>
       <button class="aktion zweit" id="teilenBtn" style="display:none" onclick="teilen()">er.js teilen …</button>
       <button class="aktion zweit" onclick="ladeAusDatei(false, true)">Auswahl auf den Stand der er.js zurücksetzen</button>
@@ -363,6 +419,147 @@ function sieDaten() { const d = lsGet(SIEK, {}); return d[ZIEL] || null; }
 function basisZiel() { if (BZC) return BZC; const g = lsGet(GESK, {})[ZIEL]; BZC = (g && g.w) ? g.w : base; return BZC; }
 function diffAnzahl() { return TAGE.reduce((x, t) => x + VER.filter(v => wert(wahl, t.d, v[0]) !== wert(basisZiel(), t.d, v[0])).length, 0); }
 function ungesendet() { const g = lsGet(GESK, {})[ZIEL]; if (g && typeof g.s === "string") return g.s !== dateiInhalt(); return diffAnzahl() > 0; }
+
+// ---------- Sitzung und PIN-Sperre ----------
+const PINK = "adventErKeyPin26", SPERR_MS = 15 * 60 * 1000, PIN_VERSUCHE = 5;
+const SES = { priv: null, token: null };      // entsperrt: nur im Arbeitsspeicher
+const NEU = { live: 0, test: 0 };             // "Neu" laut Vorabprüfung beim Entsperren
+let HCS = null;                               // Gesamtstufe des Health-Checks (0 grün, 1 gelb, 2 rot)
+let spEingabe = "", spLaeuft = false;
+function pinGesetzt() { return !!lsGet(PINK, null); }
+async function privatJwk(pw) {
+  const b = schluesselBlob(); if (!b) throw new Error("Es gibt noch keinen Schlüssel (zuerst die Einrichtung durchführen).");
+  try {
+    const kek = await crypto.subtle.importKey("raw", await ableiten(pw, b64d(b.salt), "kek"), "AES-GCM", false, ["decrypt"]);
+    return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(b.iv) }, kek, b64d(b.ct))));
+  } catch (e) { throw new Error("Passwort falsch."); }
+}
+async function materialAus(pw) { const jwk = await privatJwk(pw); return { jwk: jwk, token: await adminToken(pw) }; }
+async function sesSetzen(m) {
+  SES.priv = await crypto.subtle.importKey("jwk", m.jwk, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]);
+  SES.token = m.token;
+}
+async function pinKey(pin, salt, nutzung) {
+  const km = await crypto.subtle.importKey("raw", new TextEncoder().encode(pin), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({ name: "PBKDF2", salt: salt, iterations: 300000, hash: "SHA-256" }, km, { name: "AES-GCM", length: 256 }, false, [nutzung]);
+}
+async function pinSetzen(pin, pw) {
+  const m = await materialAus(pw);
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, await pinKey(pin, salt, "encrypt"), new TextEncoder().encode(JSON.stringify(m)));
+  lsSet(PINK, { v: 1, salt: b64e(salt), iv: b64e(iv), ct: b64e(ct), f: 0 });
+  await sesSetzen(m);
+}
+function pinEntfernen() { try { localStorage.removeItem(PINK); } catch (e) {} }
+async function pinPruefen(pin) {
+  const o = lsGet(PINK, null); if (!o) throw new Error("Keine PIN eingerichtet.");
+  o.f = (o.f || 0) + 1; lsSet(PINK, o);
+  try {
+    const klar = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(o.iv) }, await pinKey(pin, b64d(o.salt), "decrypt"), b64d(o.ct));
+    const m = JSON.parse(new TextDecoder().decode(klar)); o.f = 0; lsSet(PINK, o); return m;
+  } catch (e) {
+    const rest = PIN_VERSUCHE - o.f;
+    if (rest <= 0) { pinEntfernen(); const err = new Error("Zu viele Versuche. Die PIN wurde gelöscht. Bitte mit Passwort entsperren und eine neue PIN festlegen."); err.gesperrt = true; throw err; }
+    throw new Error("PIN falsch. Noch " + rest + (rest === 1 ? " Versuch." : " Versuche."));
+  }
+}
+function sperreZeigen(an, text) {
+  document.body.classList.toggle("gesperrt", !!an);
+  if (!an) return;
+  spEingabe = ""; spPunkteZeichnen(); spMeld(text || "");
+  document.getElementById("spPwForm").style.display = "none"; document.getElementById("spTasten").style.display = "";
+  document.getElementById("spPunkte").style.display = ""; document.getElementById("spLink").style.display = "";
+  document.getElementById("spSub").innerText = "PIN eingeben";
+}
+function spMeld(t) { const e = document.getElementById("spMeld"); if (e) e.innerText = t || ""; }
+function spPunkteZeichnen() { document.querySelectorAll("#spPunkte i").forEach(function (e, i) { e.classList.toggle("an", i < spEingabe.length); }); }
+function spTaste(z) {
+  if (spLaeuft || !document.body.classList.contains("gesperrt")) return;
+  if (z === "x") spEingabe = spEingabe.slice(0, -1); else if (spEingabe.length < 4) spEingabe += z;
+  spPunkteZeichnen(); spMeld("");
+  if (spEingabe.length === 4) spPruefen();
+}
+async function spPruefen() {
+  spLaeuft = true;
+  try {
+    const m = await pinPruefen(spEingabe); await sesSetzen(m);
+    spLaeuft = false; sperreZeigen(false); zeichne(); startLaden();
+  } catch (e) {
+    spLaeuft = false; spEingabe = ""; spPunkteZeichnen();
+    const p = document.getElementById("spPunkte"); p.classList.remove("falsch"); void p.offsetWidth; p.classList.add("falsch");
+    spMeld(e.message || "Das hat nicht geklappt.");
+    if (e.gesperrt) spPasswort();
+  }
+}
+function spPasswort() {
+  document.getElementById("spTasten").style.display = "none"; document.getElementById("spPunkte").style.display = "none"; document.getElementById("spLink").style.display = "none";
+  document.getElementById("spSub").innerText = "Passwort eingeben"; document.getElementById("spPwForm").style.display = "";
+  setTimeout(function () { const f = document.getElementById("spPw"); if (f) f.focus(); }, 50);
+}
+async function spPwEntsperren() {
+  const pw = document.getElementById("spPw").value; if (!pw) { spMeld("Bitte das Passwort eingeben."); return; }
+  spMeld("Prüfe …");
+  try { await sesSetzen(await materialAus(pw)); document.getElementById("spPw").value = ""; sperreZeigen(false); zeichne(); startLaden(); }
+  catch (e) { spMeld(e.message || "Das hat nicht geklappt."); }
+}
+function sperren(text) {
+  SES.priv = null; SES.token = null; awReset(); hcReset(); AW.meldung = text || ""; AW.fehler = false;
+  if (pinGesetzt()) sperreZeigen(true, text);
+  zeichne();
+}
+async function pinEinrichten() {
+  const pw = document.getElementById("pnPw").value, a = document.getElementById("pnPin").value, b = document.getElementById("pnPin2").value;
+  if (!pw) { mel("m5", "Bitte das Passwort eingeben.", true); return; }
+  if (!/^\d{4}$/.test(a)) { mel("m5", "Die PIN braucht genau 4 Ziffern.", true); return; }
+  if (a !== b) { mel("m5", "Die beiden PINs sind verschieden.", true); return; }
+  mel("m5", "Wird eingerichtet …", false);
+  try { await pinSetzen(a, pw); zeichne(); toast("PIN-Sperre ist an."); } catch (e) { mel("m5", e.message || "Das hat nicht geklappt.", true); }
+}
+function pinAus() { if (!confirm("PIN-Sperre ausschalten? Danach wird beim Start nichts mehr abgefragt, und das Passwort wird wieder bei Bedarf verlangt.")) return; pinEntfernen(); zeichne(); toast("PIN-Sperre ist aus."); }
+function neuVorschau(daten) {
+  const altD = AW.daten, altN = AW.neu, altB = AW.hatBasis, gespeichert = localStorage.getItem(GESEHEN);
+  let n = 0;
+  try { AW.daten = daten; awNeuBerechnen(); n = Object.keys(AW.neu).length; } catch (e) {}
+  try { if (gespeichert === null) localStorage.removeItem(GESEHEN); else localStorage.setItem(GESEHEN, gespeichert); } catch (e) {}
+  AW.daten = altD; AW.neu = altN; AW.hatBasis = altB;
+  return n;
+}
+async function ladeSicherung(z) {
+  const c = cfg(), slot = z === "live" ? c.slotLive : c.slotTest;
+  const r = await workerGet("/get/" + slot + "?v=latest", SES.token);
+  const daten = await entschluesseln(r.paket, SES.priv);
+  let oe = {}, gl = []; const k = daten.keys || {};
+  try { oe = JSON.parse(k.adventOeffnetAm26 || "{}") || {}; } catch (e) {}
+  try { gl = JSON.parse(k.adventGeoeffnet26 || "[]") || []; } catch (e) {}
+  const o = []; for (let d = 1; d <= 24; d++) if (oe[d] || gl.indexOf(d) >= 0) o.push(d);
+  const alle = lsGet(SIEK, {}); alle[z] = { t: r.t, o: o }; lsSet(SIEK, alle);
+  NEU[z] = neuVorschau(daten);
+}
+function hcGesamtStufe(T, L) {
+  const d = T || L; if (!d) return null;
+  const jetzt = d.jetzt, heute = d.heute, c = cfg();
+  const aLive = (c.aktivLive !== false && L) ? hcAmpel(L.app, L.jetzt, L.heute, false) : null;
+  const aEr = T ? hcAmpel(T.er, jetzt, heute, true) : null;
+  const aSich = hcAmpelSich((L && L.sicherung) || (T && T.sicherung), jetzt, heute);
+  const aKey = d.schluessel ? { s: 0 } : { s: 2 };
+  return Math.max.apply(null, [aKey, aLive, aEr, aSich].filter(function (x) { return x; }).map(function (x) { return x.s; }));
+}
+async function ladeHealth() {
+  const c = cfg();
+  const T = await workerGet("/pstatus/" + encodeURIComponent(c.slotTest), SES.token);
+  const L = c.slotLive && c.slotLive !== c.slotTest ? await workerGet("/pstatus/" + encodeURIComponent(c.slotLive), SES.token) : null;
+  HCS = hcGesamtStufe(T, L);
+}
+async function startLaden() {
+  if (!SES.priv || !SES.token || !cfg().url) return;
+  toast("Lade Neues …");
+  let fehler = "";
+  try { await ladeSicherung(ZIEL); } catch (e) { fehler = e.message || "Antworten nicht erreichbar."; }
+  try { await ladeHealth(); } catch (e) {}
+  menueBauen(); zeichne();
+  toast(fehler ? "Nicht alles geladen: " + fehler : (NEU[ZIEL] ? NEU[ZIEL] + (NEU[ZIEL] === 1 ? " Türchen" : " Türchen") + " mit Neuem in den Antworten" : "Alles aktuell"), !!fehler);
+}
+
 let toastT = null;
 function toast(t, fehler) { const e = document.getElementById("toast"); if (!e || !t) return; e.innerText = t; e.className = "toast an" + (fehler ? " fehler" : ""); clearTimeout(toastT); toastT = setTimeout(function () { e.className = "toast"; }, fehler ? 6500 : 3200); }
 function heuteNr() { const d = new Date(); if (d.getFullYear() > 2026) return 24; if (d.getFullYear() < 2026 || d.getMonth() < 11) return 0; return Math.min(d.getDate(), 24); }
@@ -395,9 +592,12 @@ function gfSetze(k) { GF = k; gfZu(); zeichne(); window.scrollTo(0, 0); }
 const MENUE = [["", "🎁", "Türchen bewerten", "Bewertungen und Kommentare"], ["antworten", "💌", "Ihre Antworten", "Was sie gewählt und bewertet hat"], ["erinnerung", "🔔", "Erinnerung", "Push zum Bewerten"], ["status", "🩺", "Health-Check", "Push und Sicherung prüfen"], ["github", "☁️", "er.js & GitHub", "Bewertungen veröffentlichen"], ["einrichtung", "⚙️", "Einrichtung", "Schlüssel und Sicherung"]];
 const SEITEN_TITEL = { antworten: "Ihre Antworten", einrichtung: "Einrichtung", status: "Health-Check", erinnerung: "Erinnerung", github: "er.js & GitHub" };
 function menueBauen() {
-  const cur = ansichtName();
-  document.getElementById("menue").innerHTML = '<h4>Menü</h4>' + MENUE.map(m => '<a href="#' + m[0] + '" class="' + (m[0] === cur ? "an" : "") + '" onclick="menue(false)"><span class="mi">' + m[1] + '</span><span>' + m[2] + '<small>' + m[3] + '</small></span></a>').join("") +
-    '<div class="fuss">Umgebung: <b>' + ZIEL.toUpperCase() + '</b> (oben umschalten)</div>';
+  const cur = ansichtName(), sd = sieDaten(), ung = ungesendet(), n = diffAnzahl();
+  const hw = ["Alles in Ordnung", "Bitte kurz ansehen", "Handeln nötig"];
+  const sub = { antworten: NEU[ZIEL] ? NEU[ZIEL] + " mit Neuem seit deinem letzten Blick" : (sd ? "Abgerufen " + relZeit(Date.now() - sd.t) : ""), status: HCS === null ? "" : hw[HCS] };
+  const bdg = { github: ung ? (n || "•") : "", antworten: NEU[ZIEL] ? String(NEU[ZIEL]) : "" };
+  document.getElementById("menue").innerHTML = '<h4>Menü</h4>' + MENUE.map(m => '<a href="#' + m[0] + '" class="' + (m[0] === cur ? "an" : "") + '" onclick="menue(false)"><span class="mi">' + m[1] + '</span><span>' + m[2] + '<small>' + (sub[m[0]] || m[3]) + '</small></span>' + (bdg[m[0]] ? '<span class="bdg">' + bdg[m[0]] + '</span>' : (m[0] === "status" && HCS !== null ? '<span class="hdot s' + HCS + '"></span>' : "")) + '</a>').join("") +
+    '<div class="fuss">Umgebung: <b>' + ZIEL.toUpperCase() + '</b> (oben umschalten)' + (SES.priv ? '<br>Entsperrt <button type="button" class="sp-link" style="padding:2px 0" onclick="sperren(\'Gesperrt.\');menue(false)">jetzt sperren</button>' : '') + '</div>';
 }
 function menue(an) { document.getElementById("menueOv").style.display = an ? "block" : "none"; }
 function setZiel(z) {
@@ -409,6 +609,7 @@ function setZiel(z) {
   awReset(); AW.quelle = z; AW.filter = "alle"; AW.meldung = ""; AW.fehler = false;
   zeichne();
   toast("Umgebung: " + z.toUpperCase());
+  if (SES.priv && SES.token) ladeSicherung(z).then(function () { menueBauen(); zeichne(); }).catch(function () {});
 }
 function ghZielAnzeigen() {
   const r = REPOS.find(x => x.name === ZIEL.toUpperCase()), e = document.getElementById("ghZiel"), k = document.getElementById("ghSenden");
@@ -450,9 +651,7 @@ function baueZeile(t) {
     });
     optionen += '</div>';
     z.innerHTML =
-      '<div class="kopf"><div class="nr"><small>Türchen</small>' + t.d + (t.d === GESTERN ? '<span class="gtag">Gestern</span>' : '') + '</div>' +
-      
-      '<div class="karte">Karte ' + t.k + '</div></div>' + optionen;
+      '<div class="kopf"><span class="etikett">' + (her ? "For Her" : "For Him") + '</span>' + (t.d === GESTERN ? '<span class="gtag" style="margin-left:0">Gestern</span>' : '') + '<div class="karte">Karte ' + t.k + '</div></div>' + optionen;
     return z;
 }
 
@@ -494,9 +693,6 @@ function zeichne() {
   if (av) { zeichneAnsicht(box, av); } else if (tag) {
     const i = TAGE.findIndex(t => t.d === tag);
     const t = TAGE[i], kk = karten ? karten[t.k] : null, her = (kk ? kk.w : t.w) !== "Er";
-    const rd = document.createElement("div");
-    rd.className = "rand " + (her ? "her" : "his"); rd.innerText = her ? "For Her" : "For Him";
-    box.appendChild(rd);
     box.appendChild(baueZeile(t));
     const nav = document.createElement("div");
     nav.className = "navzeile fest";
@@ -513,12 +709,12 @@ function zeichne() {
       box.appendChild(g);
     }
     const liste = TAGE.filter(gfPasst);
-    const trichter = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>';
-    const f = document.createElement("div");
-    f.className = "fbar";
-    f.innerHTML = '<button type="button" class="fbtn' + (GF !== "alle" ? " an" : "") + '" onclick="gfOeffnen()">' + trichter + 'Filter' + (GF !== "alle" ? ": " + esc(gfName(GF)) : "") + '</button>' +
-      '<span class="fsum">' + liste.length + ' von 24 Türchen</span>' + (GF !== "alle" ? '<button type="button" class="fbtn" onclick="gfSetze(\'alle\')">Zurücksetzen</button>' : "");
-    box.appendChild(f);
+    if (GF !== "alle") {
+      const f = document.createElement("div");
+      f.className = "fakt";
+      f.innerHTML = '<span class="fsum">Filter: <b>' + esc(gfName(GF)) + '</b> · ' + liste.length + ' von 24 Türchen</span><button type="button" class="fbtn" onclick="gfSetze(\'alle\')">Zurücksetzen</button>';
+      box.appendChild(f);
+    }
     const sd = sieDaten();
     if (sd) { const st = document.createElement("div"); st.className = "fstand"; st.innerText = "Status von ihr (" + ZIEL.toUpperCase() + "): Stand " + hcZeit(sd.t); box.appendChild(st); }
     if (liste.length) {
@@ -528,6 +724,8 @@ function zeichne() {
       box.appendChild(r);
     } else { const h = document.createElement("div"); h.className = "leer-hinweis"; h.innerText = "Für diesen Filter gibt es keine Türchen."; box.appendChild(h); }
   }
+  if (av === "antworten" && SES.priv && !AW.daten && !AW.autoVersuch) { AW.autoVersuch = true; setTimeout(function () { awAbrufen(); }, 0); } else if (av !== "antworten") AW.autoVersuch = false;
+  if (av === "status" && SES.token && !HC.test && !HC.live && !HC.laeuft && !HC.autoVersuch) { HC.autoVersuch = true; setTimeout(function () { hcAbrufen(); }, 0); } else if (av !== "status") HC.autoVersuch = false;
   const tageMit = TAGE.filter(t => VER.some(v => wert(wahl, t.d, v[0]))).length;
   const diff = diffAnzahl(), ung = ungesendet();
   document.getElementById("zaehler").innerText = tageMit + " von 24 bewertet";
@@ -536,6 +734,8 @@ function zeichne() {
   d.innerText = ung ? (diff ? diff + " nicht gesendet" : "Kommentare nicht gesendet") : "alles gesendet (" + ZIEL.toUpperCase() + ")";
   d.className = "chip-diff" + (ung ? " an" : "");
   document.body.classList.toggle("hatsenden", home && ung);
+  const fb = document.getElementById("filterBtn"); if (fb) fb.classList.toggle("an", GF !== "alle");
+  const bg = document.querySelector(".burger"); if (bg) bg.classList.toggle("punkt", ung);
   const sk = document.getElementById("sendeKnopf");
   if (sk) { sk.disabled = ghLaeuft; sk.innerText = ghLaeuft ? "Sende …" : (diff ? diff + (diff === 1 ? " Änderung" : " Änderungen") : "Kommentare geändert") + " · an " + ZIEL.toUpperCase() + " senden"; }
 }
@@ -654,9 +854,9 @@ function ghAuswahlSichern() { try { localStorage.setItem(GH_SEL, JSON.stringify(
 function tokenZeichnen() {
   const t = tokenLesen(), b = document.getElementById("ghTokenBox");
   if (t) {
-    b.innerHTML = '<div class="ok">Token gespeichert (endet auf …' + esc(t.slice(-4)) + ')</div><div class="zeile2"><button class="mini" onclick="tokenLoeschen()">Token entfernen</button></div>';
+    b.innerHTML = '<div class="tokenlabel">GitHub-Token</div><div class="ok">Token gespeichert (endet auf …' + esc(t.slice(-4)) + ')</div><div class="zeile2"><button class="mini" onclick="tokenLoeschen()">Token entfernen</button></div>';
   } else {
-    b.innerHTML = '<input type="password" id="ghTokenFeld" placeholder="Token hier einfügen (github_pat_…)" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="zeile2"><button class="mini" onclick="tokenSpeichern()">Token speichern</button></div>';
+    b.innerHTML = '<div class="tokenlabel">GitHub-Token</div><input type="password" id="ghTokenFeld" placeholder="Token hier einfügen (github_pat_…)" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="zeile2"><button class="mini" onclick="tokenSpeichern()">Token speichern</button></div>';
   }
 }
 function tokenSpeichern() {
@@ -746,10 +946,10 @@ let awVersteckt = 0, awTimer = null;
 document.addEventListener("visibilitychange", function () {
   if (document.hidden) {
     awVersteckt = Date.now(); clearTimeout(awTimer);
-    awTimer = setTimeout(function () { if (AW.daten || AW.priv) { awReset(); AW.meldung = "Aus Sicherheitsgründen abgemeldet. Bitte Passwort erneut eingeben."; AW.fehler = false; zeichne(); } }, ABMELDEN_MS);
+    awTimer = setTimeout(function () { if (SES.priv || AW.daten || AW.priv) sperren("Aus Sicherheitsgründen gesperrt."); }, SPERR_MS);
   } else {
     clearTimeout(awTimer);
-    if (awVersteckt && Date.now() - awVersteckt > ABMELDEN_MS && (AW.daten || AW.priv)) { awReset(); AW.meldung = "Aus Sicherheitsgründen abgemeldet. Bitte Passwort erneut eingeben."; AW.fehler = false; zeichne(); }
+    if (awVersteckt && Date.now() - awVersteckt > SPERR_MS && (SES.priv || AW.daten || AW.priv)) sperren("Aus Sicherheitsgründen gesperrt.");
     awVersteckt = 0;
   }
 });
@@ -855,7 +1055,7 @@ async function schluesselErzeugen(pw) {
   const kek = await crypto.subtle.importKey("raw", await ableiten(pw, salt, "kek"), "AES-GCM", false, ["encrypt"]);
   const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, kek, new TextEncoder().encode(JSON.stringify(priv)));
   const blob = { v: 1, salt: b64e(salt), iv: b64e(iv), ct: b64e(ct), pub: { kty: pub.kty, n: pub.n, e: pub.e, alg: "RSA-OAEP-256", ext: true } };
-  lsSet(KEYK, blob); return blob;
+  lsSet(KEYK, blob); pinEntfernen(); return blob;
 }
 async function privatOeffnen(pw) {
   const b = schluesselBlob(); if (!b) throw new Error("Es gibt noch keinen Schlüssel (zuerst die Einrichtung durchführen).");
@@ -960,8 +1160,8 @@ function htmlHealth() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
   let h = '<div class="gh"><h3>Prüfen</h3><p style="margin:0 0 8px;opacity:.8">Zeigt, ob alles läuft: Push-Anmeldungen, letzte Kontakte, letzte Erinnerungen. Keine Inhalte, nur Status.</p>' +
-    '<form onsubmit="hcAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="hcPw" name="password" placeholder="Passwort" autocomplete="current-password"' + (HC.token ? ' style="display:none"' : '') + '>' +
-    '<div class="zeile2"><button type="submit" class="mini"' + (HC.laeuft ? " disabled" : "") + '>' + (HC.token ? "Aktualisieren" : "Prüfen") + '</button></div></form>' +
+    '<form onsubmit="hcAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="hcPw" name="password" placeholder="Passwort" autocomplete="current-password"' + ((HC.token || SES.token) ? ' style="display:none"' : '') + '>' +
+    '<div class="zeile2"><button type="submit" class="mini"' + (HC.laeuft ? " disabled" : "") + '>' + ((HC.token || SES.token) ? "Aktualisieren" : "Prüfen") + '</button></div></form>' +
     '<div id="hcM" class="hinweis ' + (HC.fehler ? "fehler" : "ok") + '">' + ve(HC.meldung) + '</div></div>';
   if (HC.test || HC.live) {
     const d = HC.test || HC.live, jetzt = d.jetzt, heute = d.heute;
@@ -997,16 +1197,18 @@ async function hcAbrufen() {
   const pwEl = document.getElementById("hcPw"), pw = pwEl ? pwEl.value : "";
   HC.laeuft = true; HC.meldung = "Prüfe …"; HC.fehler = false; mel("hcM", HC.meldung, false);
   try {
+    if (!HC.token && SES.token) HC.token = SES.token;
     if (!HC.token) {
       if (!pw) throw new Error("Bitte das Passwort eingeben.");
-      await privatOeffnen(pw);
+      const pr = await privatOeffnen(pw);
       HC.token = await adminToken(pw);
+      SES.priv = pr; SES.token = HC.token;
     }
     const c = cfg();
     const holen = async slot => workerGet("/pstatus/" + encodeURIComponent(slot), HC.token);
     HC.test = await holen(c.slotTest);
     HC.live = c.slotLive && c.slotLive !== c.slotTest ? await holen(c.slotLive) : null;
-    HC.meldung = ""; HC.fehler = false;
+    HC.meldung = ""; HC.fehler = false; try { HCS = hcGesamtStufe(HC.test, HC.live); } catch (e2) {}
   } catch (e) {
     HC.meldung = e.message || "Das hat nicht geklappt."; HC.fehler = true;
     if (/Passwort falsch|lehnt den Zugang/.test(HC.meldung)) HC.token = null;
@@ -1027,10 +1229,13 @@ function htmlEinrichtung() {
   const stufe1 = b
     ? '<p class="ok">Schlüssel vorhanden.</p><div class="zeile2"><button class="mini" onclick="schluesselDatei()">Schlüsselsicherung herunterladen</button><label class="mini" style="cursor:pointer">Schlüsselsicherung laden<input type="file" accept=".json" style="display:none" onchange="schluesselLaden(this)"></label></div><p class="hinweis" style="text-align:left">Die Sicherungsdatei enthält den geschützten Schlüssel und die Einstellungen. Ohne dein Passwort ist sie nutzlos. Bitte im Passwortmanager ablegen.</p>'
     : '<input type="password" id="pw1" placeholder="Passwort wählen" autocomplete="new-password"><input type="password" id="pw2" placeholder="Passwort wiederholen" autocomplete="new-password" style="margin-top:8px"><div class="zeile2"><button class="mini" onclick="schluesselNeu()">Schlüssel erzeugen</button><label class="mini" style="cursor:pointer">oder vorhandene Sicherung laden<input type="file" accept=".json" style="display:none" onchange="schluesselLaden(this)"></label></div><p class="hinweis" style="text-align:left">Das Passwort wird nirgends gespeichert. Wer es vergisst, kann die Sicherungen nicht mehr lesen.</p>';
-  return '<div class="gh"><h3>1 · Passwort und Schlüssel</h3>' + stufe1 + '<div id="m1" class="hinweis"></div></div>' +
-    '<div class="gh"><h3>2 · Zugangs-Hash für Cloudflare</h3><p style="margin:0 0 8px">Diesen Wert trägst du in Cloudflare als Geheimnis <b>ADMIN_HASH</b> ein.</p><form onsubmit="hashZeigen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="pw3" name="password" placeholder="Passwort" autocomplete="current-password"><div class="zeile2"><button type="submit" class="mini">Zugangs-Hash anzeigen</button></div></form><input type="text" id="hashFeld" readonly style="margin-top:8px;display:none"><div class="zeile2"><button class="mini" id="hashKop" style="display:none" onclick="hashKopieren()">Kopieren</button></div><div id="m2" class="hinweis"></div></div>' +
-    '<div class="gh"><h3>3 · Worker-Adresse</h3><input type="text" id="urlFeld" placeholder="https://…workers.dev" value="' + ve(c.url) + '" autocapitalize="off" spellcheck="false"><div class="zeile2"><button class="mini" onclick="urlSpeichern()">Speichern</button></div><div id="m3" class="hinweis"></div></div>' +
-    '<div class="gh"><h3>4 · Konfiguration an die Apps senden</h3><label><input type="checkbox" id="aktTest"' + (c.aktivTest ? " checked" : "") + ' onchange="aktSpeichern()"> TEST sichert (eigener Speicherplatz)</label><label><input type="checkbox" id="aktLive"' + (c.aktivLive ? " checked" : "") + ' onchange="aktSpeichern()"> LIVE sichert (ihr Speicherplatz)</label><p class="hinweis" style="text-align:left">Die Konfiguration enthält die Worker-Adresse, den öffentlichen Schlüssel und einen zufälligen Speicherplatz-Namen. Sie wird als Datei <b>sicherung-config.js</b> in das Repository geschrieben, mit dem Token aus „An GitHub senden“.</p><div class="zeile2"><button class="mini" onclick="configSenden([\'test\'])">Nur an TEST senden</button><button class="mini" onclick="configSenden([\'test\',\'live\'])">An TEST und LIVE senden</button></div><div class="zeile2"><button class="mini" onclick="configDatei(\'test\')">Datei TEST</button><button class="mini" onclick="configDatei(\'live\')">Datei LIVE</button></div><div id="m4" class="hinweis"></div></div>';
+  return '<details class="gh schritt"' + (b ? '' : ' open') + '><summary>' + (b ? '✓ ' : '') + '1 · Passwort und Schlüssel</summary>' + stufe1 + '<div id="m1" class="hinweis"></div></details>' +
+    '<details class="gh schritt"><summary>2 · Zugangs-Hash für Cloudflare</summary><p style="margin:0 0 8px">Diesen Wert trägst du in Cloudflare als Geheimnis <b>ADMIN_HASH</b> ein.</p><form onsubmit="hashZeigen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="pw3" name="password" placeholder="Passwort" autocomplete="current-password"><div class="zeile2"><button type="submit" class="mini">Zugangs-Hash anzeigen</button></div></form><input type="text" id="hashFeld" readonly style="margin-top:8px;display:none"><div class="zeile2"><button class="mini" id="hashKop" style="display:none" onclick="hashKopieren()">Kopieren</button></div><div id="m2" class="hinweis"></div></details>' +
+    '<details class="gh schritt"' + (c.url ? '' : ' open') + '><summary>' + (c.url ? '✓ ' : '') + '3 · Worker-Adresse</summary><input type="text" id="urlFeld" placeholder="https://…workers.dev" value="' + ve(c.url) + '" autocapitalize="off" spellcheck="false"><div class="zeile2"><button class="mini" onclick="urlSpeichern()">Speichern</button></div><div id="m3" class="hinweis"></div></details>' +
+    '<details class="gh schritt"><summary>4 · Konfiguration an die Apps senden</summary><label><span class="sw"><input type="checkbox" role="switch" id="aktTest"' + (c.aktivTest ? " checked" : "") + ' onchange="aktSpeichern()"><i></i></span> TEST sichert (eigener Speicherplatz)</label><label><span class="sw"><input type="checkbox" role="switch" id="aktLive"' + (c.aktivLive ? " checked" : "") + ' onchange="aktSpeichern()"><i></i></span> LIVE sichert (ihr Speicherplatz)</label><p class="hinweis" style="text-align:left">Die Konfiguration enthält die Worker-Adresse, den öffentlichen Schlüssel und einen zufälligen Speicherplatz-Namen. Sie wird als Datei <b>sicherung-config.js</b> in das Repository geschrieben, mit dem Token aus „An GitHub senden“.</p><div class="zeile2"><button class="mini" onclick="configSenden([\'test\'])">Nur an TEST senden</button><button class="mini" onclick="configSenden([\'test\',\'live\'])">An TEST und LIVE senden</button></div><div class="zeile2"><button class="mini" onclick="configDatei(\'test\')">Datei TEST</button><button class="mini" onclick="configDatei(\'live\')">Datei LIVE</button></div><div id="m4" class="hinweis"></div></details>' +
+    '<details class="gh schritt"><summary>' + (pinGesetzt() ? '✓ ' : '') + '5 · PIN-Sperre</summary>' + (pinGesetzt()
+      ? '<p class="ok" style="margin:0 0 8px">PIN-Sperre ist an. Beim Start und nach 15 Minuten im Hintergrund wird die PIN verlangt, das Passwort nicht.</p><div class="zeile2"><button class="mini" onclick="pinAus()">PIN-Sperre ausschalten</button></div><p class="hinweis" style="text-align:left">Zum Ändern: erst ausschalten, dann neu festlegen.</p>'
+      : '<p style="margin:0 0 8px">Mit einer 4-stelligen PIN entsperrst du den Editor beim Start, ohne jedes Mal das Passwort einzutippen. Bis zur Entsperrung ist der Inhalt verborgen.</p><form onsubmit="pinEinrichten();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="pnPw" name="password" placeholder="Passwort (zur Bestätigung)" autocomplete="current-password"><input type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="4" id="pnPin" placeholder="Neue PIN (4 Ziffern)" autocomplete="off" style="margin-top:8px;-webkit-text-security:disc"><input type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="4" id="pnPin2" placeholder="PIN wiederholen" autocomplete="off" style="margin-top:8px;-webkit-text-security:disc"><div class="zeile2"><button type="submit" class="mini">PIN festlegen</button></div></form><p class="hinweis" style="text-align:left">Die PIN bleibt nur auf diesem Gerät. Nach 5 falschen Eingaben wird sie gelöscht, dann gilt wieder das Passwort.</p>') + '<div id="m5" class="hinweis"></div></details>';
 }
 async function schluesselNeu() {
   const a = document.getElementById("pw1").value, b = document.getElementById("pw2").value;
@@ -1052,7 +1257,7 @@ function schluesselLaden(inp) {
       const d = JSON.parse(r.result);
       if (!d || !d.schluessel || !d.schluessel.salt || !d.schluessel.pub) throw new Error("falsche Datei");
       if (schluesselBlob() && !confirm("Es gibt schon einen Schlüssel auf diesem Gerät. Durch die Datei ersetzen?")) return;
-      lsSet(KEYK, d.schluessel); if (d.einstellungen) cfgSpeichern(d.einstellungen);
+      lsSet(KEYK, d.schluessel); pinEntfernen(); if (d.einstellungen) cfgSpeichern(d.einstellungen);
       zeichne(); mel("m1", "Schlüssel und Einstellungen geladen.", false);
     } catch (e) { mel("m1", "Die Datei passt nicht.", true); }
   };
@@ -1119,11 +1324,12 @@ function htmlAntworten() {
   const b = schluesselBlob();
   if (!b) return '<div class="gh"><p>Es gibt noch keinen Schlüssel. Bitte zuerst die <a href="#einrichtung" style="color:var(--gold)">Einrichtung</a> durchführen.</p></div>';
   const c = cfg();
-  const ansicht = '<div class="gh"><h3>Abrufen</h3>' +
-    '<p style="margin:0 0 8px;opacity:.85">Quelle: <b>' + ZIEL.toUpperCase() + '</b> (oben umschaltbar)</p>' +
-    '<form onsubmit="awAbrufen();return false" autocomplete="on" style="margin:0">' + PWUSER + '<input type="password" id="awPw" name="password" placeholder="Passwort" autocomplete="current-password" style="margin-top:8px"><div class="zeile2"><button type="submit" class="mini">Abrufen</button></div></form>' +
-    '<label style="margin-top:10px"><input type="checkbox" id="awNotiz"' + (lsGet(NSK, false) ? " checked" : "") + ' onchange="awNotizSchalter()"> Ihre Notizen anzeigen</label>' +
-    '<div id="awM" class="hinweis ' + (AW.fehler ? "fehler" : "ok") + '">' + ve(AW.meldung) + '</div></div>';
+  const notizSw = '<label style="margin-top:10px"><span class="sw"><input type="checkbox" role="switch" id="awNotiz"' + (lsGet(NSK, false) ? " checked" : "") + ' onchange="awNotizSchalter()"><i></i></span> Ihre Notizen anzeigen</label>';
+  const meld = '<div id="awM" class="hinweis ' + (AW.fehler ? "fehler" : "ok") + '">' + ve(AW.meldung) + '</div>';
+  const ansicht = AW.daten
+    ? '<div class="gh"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><span>Quelle: <b>' + ZIEL.toUpperCase() + '</b></span><button type="button" class="mini" onclick="awAbrufen()">Aktualisieren</button></div>' + notizSw + meld + '</div>'
+    : '<div class="gh"><h3>Abrufen</h3><p style="margin:0 0 8px;opacity:.85">Quelle: <b>' + ZIEL.toUpperCase() + '</b> (oben umschaltbar)</p>' +
+      '<form onsubmit="awAbrufen();return false" autocomplete="on" style="margin:0">' + (SES.priv ? '' : PWUSER + '<input type="password" id="awPw" name="password" placeholder="Passwort" autocomplete="current-password" style="margin-top:8px">') + '<div class="zeile2"><button type="submit" class="mini">Abrufen</button></div></form>' + notizSw + meld + '</div>';
   return ansicht + (AW.daten ? htmlAwDaten() : "");
 }
 function awNotizSchalter() { lsSet(NSK, document.getElementById("awNotiz").checked); zeichne(); }
@@ -1131,18 +1337,18 @@ async function awAbrufen(version) {
   const frisch = version === undefined;
   const pw = document.getElementById("awPw") ? document.getElementById("awPw").value : "";
   const q = ZIEL;
-  if (!pw && !AW.priv) { AW.meldung = "Bitte das Passwort eingeben."; AW.fehler = true; zeichne(); return; }
+  if (!pw && !SES.priv && !AW.priv) { AW.meldung = "Bitte das Passwort eingeben."; AW.fehler = true; zeichne(); return; }
   AW.meldung = "Wird abgerufen …"; AW.fehler = false; mel("awM", AW.meldung, false);
   try {
     const c = cfg(), slot = q === "live" ? c.slotLive : c.slotTest;
-    let priv = AW.priv, token = AW.token;
-    if (pw) { priv = await privatOeffnen(pw); token = await adminToken(pw); }
+    let priv = SES.priv || AW.priv, token = SES.token || AW.token;
+    if (pw) { priv = await privatOeffnen(pw); token = await adminToken(pw); SES.priv = priv; SES.token = token; }
     const liste = await workerGet("/list/" + slot, token);
     const r = await workerGet("/get/" + slot + "?v=" + (version || "latest"), token);
     const daten = await entschluesseln(r.paket, priv);
     AW.priv = priv; AW.token = token; AW.quelle = q; AW.versionen = liste.versionen || []; AW.stand = r.t; AW.daten = daten; AW.link = "";
     if (frisch) { try { const oe = awTeil("adventOeffnetAm26"); let gl = []; try { gl = JSON.parse((daten.keys || {}).adventGeoeffnet26 || "[]") || []; } catch (e2) {} const o = []; for (let d = 1; d <= 24; d++) if (oe[d] || gl.indexOf(d) >= 0) o.push(d); const alle = lsGet(SIEK, {}); alle[q] = { t: r.t, o: o }; lsSet(SIEK, alle); } catch (e3) {} }
-    if (frisch) awNeuBerechnen();
+    if (frisch) { awNeuBerechnen(); NEU[q] = 0; }
     AW.meldung = "Sicherung vom " + new Date(r.t).toLocaleString("de-DE") + " geladen."; AW.fehler = false;
   } catch (e) { AW.meldung = e.message || String(e); AW.fehler = true; AW.daten = null; }
   zeichne();
@@ -1231,7 +1437,7 @@ function htmlAwDaten() {
   const kachel = function (zahl, text, extra) { return '<div style="background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center"><div style="font-size:1.25rem;line-height:1.2">' + zahl + '</div><div style="font-size:.72rem;opacity:.75">' + text + '</div>' + (extra ? '<div style="font-size:.7rem;opacity:.85;margin-top:3px">' + extra + '</div>' : "") + '</div>'; };
   const stimExtra = function (k) { return '&#9829; ' + svH[k] + (svR[k] ? ' · &#128077; ' + svU[k] + '/' + svR[k] : ''); };
   const raster = function (inh) { return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:10px 0 0">' + inh + '</div>'; };
-  const statHtml = raster(kachel(nOff, "geöffnet") + kachel(nErl, "erledigt") + kachel(sie, "Bewertungen") + kachel("&#9829; " + nHerz, "Herzen") + kachel(nNach, "nachgeholt")) +
+  const statHtml = raster(kachel("&#9829; " + nHerz, "Herzen") + kachel(nNach, "nachgeholt")) +
     '<div style="font-size:.8rem;opacity:.8;margin:12px 0 0">Gewählte Stimmungen</div>' +
     raster(kachel(sv.hingabe, "Geborgen", stimExtra("hingabe")) + kachel(sv.naehe, "Verspielt", stimExtra("naehe")) + kachel(sv.feuer, "Intensiv", stimExtra("feuer"))) +
     '<div style="font-size:.7rem;opacity:.6;margin:6px 0 0">&#9829; = Herzen für diese Stimmung · &#128077; = gut bewertete von allen bewerteten Aufgaben und Alternativen an Tagen mit dieser Stimmung</div>';
@@ -1319,10 +1525,11 @@ function notizenZusammenfuehren(notizen, quelle) {
 }
 async function notizenVomServer() {
   try {
-    if (!AW.priv || !AW.token) { mel("awM2", "Bitte zuerst oben mit dem Passwort abrufen.", true); return; }
+    const pk = SES.priv || AW.priv, tk = SES.token || AW.token;
+    if (!pk || !tk) { mel("awM2", "Bitte zuerst oben mit dem Passwort abrufen.", true); return; }
     const c = cfg();
-    const r = await workerGet("/get/" + c.slotTest + "-n?v=latest", AW.token);
-    const d = await entschluesseln(r.paket, AW.priv);
+    const r = await workerGet("/get/" + c.slotTest + "-n?v=latest", tk);
+    const d = await entschluesseln(r.paket, pk);
     const n = d && d.keys && d.keys.notizen;
     if (!n || typeof n !== "object") throw new Error("Auf dem Server liegen keine Kommentare.");
     if (!notizenZusammenfuehren(n, "vom Server")) return;
@@ -1385,9 +1592,10 @@ function wiederherstellungsDatei() {
 }
 
 window.addEventListener("hashchange", () => { menue(false); gfZu(); zeichne(); window.scrollTo(0, 0); });
+if (pinGesetzt()) sperreZeigen(true, "");
 const hatGespeichert = laden();
 ladeAusDatei(true, !hatGespeichert);
-try { ["kommGeben", "ghKommGeben"].forEach(function (id) { document.getElementById(id).checked = !!lsGet("adventErKommGeben26", false); }); } catch (e) {}
+try { ["kommGeben", "ghKommGeben"].forEach(function (id) { const c = document.getElementById(id); if (c) c.checked = !!lsGet("adventErKommGeben26", false); }); } catch (e) {}
 zeichne();
 try { ePushStart(); } catch (e) {}
 setTimeout(() => { const g = document.querySelector('.kachel.gestern'); if (g && !aktuellerTag()) g.scrollIntoView({ block: 'center' }); }, 200);
