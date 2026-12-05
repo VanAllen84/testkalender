@@ -50,7 +50,7 @@ Sie überlegt lange. „Er soll sich am Ohr kratzen. Das macht er sowieso immer,
 
 „Das habe ich noch nie gemerkt.“
 
-„Ich schon“, sagt die Große mit der Gelassenheit einer Gutachterin, und die Anspannung in ihrem Gesicht löst sich ein Stück. „Mama, ich habe noch ein Geheimnis. Beim Krippenspiel am zweiundzwanzigsten bin ich ein Engel. Mit einem eigenen Satz. Aber ich darf ihn noch nicht verraten. Dir am allerwenigsten. Du lachst immer an der falschen Stelle.“
+„Ich schon“, sagt die Große mit der Autorität einer Direktorin, und die Anspannung in ihrem Gesicht löst sich ein Stück. „Mama, ich habe noch ein Geheimnis. Beim Krippenspiel am zweiundzwanzigsten bin ich ein Engel. Mit einem eigenen Satz. Aber ich darf ihn noch nicht verraten. Dir am allerwenigsten. Du lachst immer an der falschen Stelle.“
 
 Der Nachmittag zerrinnt in Kleinigkeiten. Die Große übt im Flur, die Kleine übt daneben, aber in einer anderen Tonart, und du wirfst Käsebrote auf Teller. Gegen halb fünf kommt er die Treppe herunter, in einem Hemd, das er sich eigens für diesen Anlass gebügelt hat. Du merkst es an der Falte im Kragen, die nicht dorthin gehört, und daran, dass er sich zweimal die Haare zurechtstreicht.
 
@@ -250,7 +250,7 @@ Du trittst ihm unter dem Tisch kurz gegen den Knöchel, dort, wo es keiner sieht
 
 Die Große darf bis zwanzig Uhr bleiben. Sie sitzt neben dir auf dem Sofa, in die graue Wolldecke gewickelt, und liest dir aus einem Buch über Pferde vor. „Mama, ich habe noch ein Geheimnis“, murmelt sie. „Beim Krippenspiel am zweiundzwanzigsten bin ich ein Engel. Mit einem eigenen Satz. Aber ich darf ihn noch nicht verraten. Dir am allerwenigsten. Du lachst immer an der falschen Stelle.“
 
-Er kommt die Treppe herunter und lehnt sich an die Zimmerecke, die Arme verschränkt. Er sieht dich an, ruhig, ohne zu lächeln, und du hast das Gefühl, dass ein ganzes Gespräch in diesem Blick steckt, das du noch nicht lesen darfst.
+Er kommt die Treppe herunter und lehnt sich an die Zimmerecke, die Arme verschränkt. Er sieht dich an, ruhig und mit warmen Augen, und du hast das Gefühl, dass ein ganzes Gespräch in diesem Blick steckt, das du noch nicht lesen darfst.
 
 Um zwanzig Uhr deckst du die Große zu, er streicht ihr einmal über die Haare, und sie murmelt etwas von Lichtern und Schiedsrichtern. Im Flur legt sich seine Hand flach an deinen Rücken. „Ich habe gewonnen“, flüstert er. „Dann eröffne ich. Gib mir zehn Minuten. Dann kommst du ins Schlafzimmer. Nicht früher.“
 
@@ -318,7 +318,7 @@ Um zwölf kommt eine Nachricht, mitten in eine Besprechung hinein. „Hast du de
 
 Du legst das Handy mit dem Display nach unten auf den Tisch und merkst, dass du die Beine fest übereinandergeschlagen hast, als müsstest du etwas festhalten.
 
-Um vierzehn Uhr stehst du im Flur. Das Haus riecht nach Orangenschale und nach Papier. Von oben hörst du seine Stimme, sachlich, der Tonfall für Kollegen, und gleich darauf ein leises Lachen, das nicht für dich bestimmt ist. Du gehst zum Nachbarhaus. Oma reicht dir die Kleine im Schneeanzug, ein Bein in der Hose, das andere noch nicht, und mustert dich einen Moment länger, als es nötig wäre.
+Um vierzehn Uhr stehst du im Flur. Das Haus riecht nach Orangenschale und nach Papier. Von oben hörst du seine Stimme, sachlich, der Tonfall für Kollegen, und gleich darauf ein leises Lachen, und du hoffst, dass er dabei an dich denkt. Du gehst zum Nachbarhaus. Oma reicht dir die Kleine im Schneeanzug, ein Bein in der Hose, das andere noch nicht, und mustert dich einen Moment länger, als es nötig wäre.
 
 {{p:d10_p_f_garten}}
 
@@ -362,9 +362,9 @@ Das Abendessen ist ein Ofengericht aus Kartoffeln. Die Kleine isst die Kartoffel
 
 „Auf den Nachtisch“, sagt er. „Es gibt keinen. Deshalb warten wir.“
 
-Du verschluckst dich fast. Er greift nach der Schüssel mit den Mandarinen und schält eine, ohne dich anzusehen.
+Du verschluckst dich fast. Er greift nach der Schüssel mit den Mandarinen und schält eine und sieht mit Absicht nicht auf, ein Lächeln im Mundwinkel.
 
-Um neunzehn Uhr bringt ihr die Kleine ins Bett. Die Große darf noch eine Stunde aufbleiben. Sie legt den Kopf in deinen Schoß, die Beine über der Sofalehne, und liest dir drei Seiten vor, aus einem Buch über ein Pferd, das nicht gern allein ist. Du hörst zu, wirklich. Und gleichzeitig hörst du die Treppe, jeden Schritt, bis er unten ist und an der Zimmerecke stehen bleibt, die Arme locker vor der Brust. Er sieht dich nur an, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf.
+Um neunzehn Uhr bringt ihr die Kleine ins Bett. Die Große darf noch eine Stunde aufbleiben. Sie legt den Kopf in deinen Schoß, die Beine über der Sofalehne, und liest dir drei Seiten vor, aus einem Buch über ein Pferd, das nicht gern allein ist. Du hörst zu, wirklich. Und gleichzeitig hörst du die Treppe, jeden Schritt, bis er unten ist und an der Zimmerecke stehen bleibt, die Arme locker vor der Brust. Er sieht dich nur an, mit dem Blick eines Mannes, der Zeit hat und sich unendlich auf dich freut.
 
 Um zwanzig Uhr deckst du die Große zu, sie murmelt etwas von Eis und Zitronengesicht, er streicht ihr einmal über die Haare. Im Flur legt sich seine Hand flach an deinen Rücken. Er beugt sich zu deinem Ohr.
 

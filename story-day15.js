@@ -26,11 +26,11 @@ Er sitzt am Kopfende des Tisches, das Headset um den Hals, die Ärmel hochgekrem
 
 „Das ist früh, wenn man einen Tisch liebt.“ Er klappt den Laptop zu. „Weißt du, dass ich die Maserung hier vorne zum ersten Mal bemerkt habe? Sie sieht aus wie eine Landkarte. Da ist ein Fluss, und da, siehst du, eine Bucht.“
 
-Du trittst neben ihn. Er hat recht. Wo die Sonne früher nie hinkam, zieht sich ein dunkler Streifen durch das Holz, kreuzt einen helleren, und es sieht tatsächlich aus wie eine Küste. Du hast diesen Tisch vor sechs Jahren gekauft, weil er breit genug war für vier Stühle und für den Traum, irgendwann mehr Menschen darum zu versammeln. Du hast ihn tausendmal abgewischt, ohne ihn einmal anzusehen.
+Du trittst neben ihn. Er hat recht. Wo die Sonne früher nie hinkam, zieht sich ein dunkler Streifen durch das Holz, kreuzt einen helleren, und es sieht tatsächlich aus wie eine Küste. Du hast diesen Tisch vor sechs Jahren gekauft, weil er breit genug war für vier Stühle und für den Traum, irgendwann mehr Menschen darum zu versammeln. Du hast ihn tausendmal abgewischt, und heute siehst du ihn zum ersten Mal richtig.
 
 „Er hat eine Delle“, sagst du.
 
-„Von der Großen. Mit zwei Jahren. Ein Löffel. Und der Fleck da ist von mir. Du hast mir tagelang nicht verziehen.“
+„Von der Großen. Mit zwei Jahren. Ein Löffel. Und der Fleck da ist von mir. Du hast mir erstaunlich schnell verziehen.“
 
 „Es ist ein sehr schöner Tisch“, sagt er leise, und sein Blick bleibt eine Sekunde länger an dir hängen, als es um Möbel gehen müsste. Du lässt die Hand auf der Platte liegen, auf der Landkarte, und spürst das glatte, kühle Holz unter den Fingern. Es ist, als würdest du etwas wiedererkennen, das du immer schon kanntest.
 
@@ -38,7 +38,7 @@ Um Viertel nach zwei holst du die Kleine bei Oma ab, dreißig Schritte durch den
 
 „Sie hat nur eine Stunde geschlafen. Dann haben wir die Nachbarskatze gesucht.“ Sie sieht dich einen Moment lang an, dann sagt sie, mehr zur Wand als zu dir: „Er hat vorhin angerufen und gefragt, ob wir morgen Abend noch Streuselkuchen haben. Er meinte, du magst den.“ Sie setzt der Kleinen die Mütze richtig herum auf.
 
-Du bist überrascht, wie sehr dich dieser Satz trifft, den sie nicht betont und der trotzdem durch den Flur geht. „Das stimmt. Ich mag den.“
+Du bist überrascht, wie sehr dich dieser Satz berührt, den sie nicht betont und der trotzdem durch den Flur geht. „Das stimmt. Ich mag den.“
 
 „Das weiß ich“, sagt Oma. „Seit Jahren.“
 
@@ -52,7 +52,7 @@ Um zehn vor drei wartest du vor der Schule, ein Ballett aus Daunenjacken und Elt
 
 „Für den Tisch?“
 
-„Weil Papa gesagt hat, er mag ihn gerade so gern.“ Sie sieht dich im Rückspiegel an, mit der Lücke im Lächeln und dem Ernst einer Gutachterin. „Ich dachte, wenn Papa ihn mag, sollte er auch eine Karte kriegen.“
+„Weil Papa gesagt hat, er mag ihn gerade so gern.“ Sie sieht dich im Rückspiegel an, mit der Lücke im Lächeln und dem Ernst einer Richterin. „Ich dachte, wenn Papa ihn mag, sollte er auch eine Karte kriegen.“
 
 Zu Hause holt sie die Karten einzeln hervor, mit der Feierlichkeit einer Notarin. Seine ist rot mit einem Glitzerstern, der überall hängen bleibt, deine hat ein Pferd, das aussieht, als hätte es gerade etwas Wichtiges gedacht. Die für den Tisch ist ein weißes Blatt: „LIEBER TISCH. DU BIST SCHÖN. DEINE GROSSE.“
 
@@ -96,7 +96,7 @@ Etwas in dir geht ganz leise auf, ein warmes, geduldiges Zutrauen, das in diesem
 
 Dann steht er auf und streicht einmal langsam über die Tischkante. „Ich habe dir etwas hingelegt.“
 
-Du siehst es erst jetzt. Mitten auf dem Tisch, unter dem Adventskranz, zwischen den Tannenzweigen und der Karte der Großen, liegt ein dunkelroter Stoffbeutel mit Kordel. Du hast ihn den ganzen Abend nicht bemerkt, er liegt dort so selbstverständlich, als gehöre er zum Kranz.
+Du siehst es erst jetzt. Mitten auf dem Tisch, unter dem Adventskranz, zwischen den Tannenzweigen und der Karte der Großen, liegt ein dunkelroter Stoffbeutel mit Kordel. Er liegt dort so selbstverständlich, als gehöre er zum Kranz.
 
 „Ich dachte, er soll mal an einem anderen Ort warten“, sagt er, setzt sich wieder neben dich und legt den Arm um dich. Du lässt den Kopf an seine Schulter sinken, wie du es seit achtzehn Jahren tust, ohne nachzudenken. „Heute Abend gehört alles dir. Das Tempo, die Pausen. Und ich bin da.“
 
@@ -164,7 +164,7 @@ Um vierzehn Uhr stehst du in deinem Flur. Aus dem Esszimmer kommt das leise Tipp
 
 „Du hast sie schon sortiert.“
 
-„Dann wollte ich sie noch einmal sortieren.“ Er lehnt sich zurück, die Arme hinter dem Kopf, mit einem Blick, der etwas Herausforderndes hat. „Ich habe dir etwas hingestellt. Zur Stärkung.“
+„Dann wollte ich sie noch einmal sortieren.“ Er lehnt sich zurück, die Arme hinter dem Kopf, mit einem Blick, der etwas Spielerisches hat. „Ich habe dir etwas hingestellt. Zur Stärkung.“
 
 Auf dem Tisch steht ein Teller mit Streuselkuchen und ein Becher Tee, der Henkel zu dir gedreht. „Der ist von Oma“, sagst du.
 
@@ -212,7 +212,7 @@ Beim Abendessen liegt unter dem Adventskranz die Karte der Großen, „LIEBER TI
 
 Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große sitzt mit dir am Tisch, den Kopf über dem Leuchtturm, und kommandiert: „Mama, du musst auf die Farben achten, nicht auf die Form.“ Als er die Treppe herunterkommt und sich neben dich setzt, legt auch er drei Teile, und die Große zählt murmelnd mit. „Mama sechs, Papa sieben.“ Sie sieht von einem zum anderen. „Ihr seid beide sehr schlecht im Verlieren.“
 
-Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Stürmen und Wellen und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Dann sieht er dich an, und es ist kein Lächeln in seinem Gesicht, sondern etwas Konzentrierteres.
+Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Stürmen und Wellen und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Dann sieht er dich an, und in seinen Augen liegt ein ernstes, warmes Leuchten, ganz auf dich gerichtet.
 
 „Schiedsrichterin im Bett“, flüstert er. „Jetzt gilt es.“
 
@@ -256,7 +256,7 @@ Du hältst den Blick. Die Lüftung rauscht in den Wänden, irgendwo knackt das H
 
 „Dann entscheidet die Karte.“
 
-Er sieht auf die Tischmitte, wo unter dem Adventskranz, zwischen den Tannenzweigen und der Karte der Großen, ein dunkelroter Stoffbeutel mit Kordel liegt. Du hast ihn den ganzen Abend nicht bemerkt.
+Er sieht auf die Tischmitte, wo unter dem Adventskranz, zwischen den Tannenzweigen und der Karte der Großen, ein dunkelroter Stoffbeutel mit Kordel liegt. Er hat sich den ganzen Abend so gut versteckt, mitten im Kranz.
 
 „Seit wann liegt der da?“
 
@@ -326,15 +326,15 @@ Um zehn vor drei wartest du vor der Schule, ein Ballett aus Daunenjacken und Elt
 
 „Ein bisschen.“
 
-„Das ist gut“, sagt die Große mit der Würde einer Gutachterin. „Verrückt ist besser als langweilig.“
+„Das ist gut“, sagt die Große mit der Sachlichkeit einer Wissenschaftlerin. „Verrückt ist besser als langweilig.“
 
 Der Nachmittag ist ein Dienstag, wie er sein soll. Die Große malt ein Plakat, die Kleine baut einen Turm, der mit einem ruhigen „Oh nee“ einstürzt, und er räumt seine Ordner weg, ohne ein Wort. Der Handwerker geht um halb fünf, mit der Bemerkung, dass das Dachfenster jetzt dicht sei. „Dicht ist gut“, sagt er zu dir, und du musst über dieses Wort fast lachen.
 
-Beim Abendessen, Kartoffelpüree mit Würstchen, fischt die Kleine die „Wüss“ mit den Fingern heraus und nennt das Püree „Heiß“. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
+Beim Abendessen, Kartoffelpüree mit Würstchen, fischt die Kleine die „Wüss“ mit den Fingern heraus und nennt das Püree „Heiß“. Er sieht dich mit voller Absicht nicht an und lächelt dabei in sein Glas. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
 
 Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große liegt neben dir auf dem Sofa und liest dir aus einem Buch über Pferde vor, über ein Pferd, das nicht gern allein ist. Du hörst zu, und gleichzeitig hörst du jeden Schritt auf der Treppe, bis er unten ist und im Türrahmen stehen bleibt, die Arme locker vor der Brust.
 
-Er sagt nichts. Er sieht dich nur an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
+Er sagt nichts. Er sieht dich nur an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und jede Minute davon mit dir verbringen will. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
 
 Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Pferden und Wellness und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Seine Hand legt sich flach an deinen Rücken, und er beugt sich zu deinem Ohr.
 
@@ -346,7 +346,7 @@ Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Pferden und Welln
 
 Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst mit einem Herzschlag zurück, der so laut ist, dass er die Kinder wecken müsste.
 
-Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was dich erwartet. Das ist die einzige Regel, und sie fällt dir heute leichter als sonst. Der Tag war ein einziges langes Warten, aber ein weiches, eines, das dich getragen hat. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was dich erwartet. Das ist die einzige Regel, und sie fällt dir heute leichter als sonst. Der Tag war ein einziges langes Warten, aber ein weiches, eines, das dich getragen hat. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Leuchten im Blick, das dir an dir selbst gefällt.
 
 Um kurz vor zehn gehst du die hölzerne Treppe hinunter, barfuß, die Hand am Geländer. Das Wohnzimmer liegt im Dunkel, bis auf das Glimmen der Lichterkette am Baum. Aus dem Esszimmer fällt ein schmaler Streifen warmes Licht auf den Flurboden. Der Boden ist kühl unter deinen Sohlen, und die Lüftung atmet leise in den Wänden. Du bleibst in der Tür stehen, wie verlangt.
 

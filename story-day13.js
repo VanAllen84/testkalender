@@ -20,7 +20,7 @@ Du reichst ihr die Schüssel, sie reicht dir den Teller, und zwischen zwei Gäng
 
 Du weißt nicht, was du sagen sollst. Also sagst du: „Danke.“ Und das reicht.
 
-Er sitzt dir gegenüber, {{p:d13_p_h_pulli}}, und schneidet der Kleinen das Essen klein. Als seine Mutter ihm eine zweite Portion aufschiebt, sagt er nur: „Das schmeckt sehr lecker.“ Du siehst, wie sie das Gesicht abwendet, damit niemand den Zug um ihren Mund sieht. Dein Mann hat das nie begriffen, denkst du, wie sehr sie auf diesen Satz wartet, und wie selten er ihn sagt.
+Er sitzt dir gegenüber, {{p:d13_p_h_pulli}}, und schneidet der Kleinen das Essen klein. Als seine Mutter ihm eine zweite Portion aufschiebt, sagt er nur: „Das schmeckt sehr lecker.“ Du siehst, wie sie das Gesicht abwendet, damit niemand den Zug um ihren Mund sieht. Du denkst, wie sehr sie auf diesen Satz gewartet hat, und wie schön es ist, dass er ihn ihr heute schenkt.
 
 Nach dem Essen, als die Große mit Opa ein Brettspiel aufbaut und die Kleine auf dem Sofa unter einer Decke einschläft, steht ihr beide in der Küche. Er trocknet ab, du spülst. Seine Mutter räumt im Hintergrund Schränke ein, die schon eingeräumt sind.
 
@@ -213,7 +213,7 @@ Er sitzt da, die Schnur in den Händen, und grinst, ganz still, mit diesem schie
 
 „Das war ein Riss in der Schnur.“
 
-„Das war Können mit Riss.“ Er lehnt sich zurück und sieht dich an, ruhig, mit etwas Unausgesprochenem in den Augen. „Ich habe gewonnen. Das hast du gehört.“
+„Das war Können mit Riss.“ Er lehnt sich zurück und sieht dich an, ruhig, mit einem verheißungsvollen Funkeln in den Augen. „Ich habe gewonnen. Das hast du gehört.“
 
 „Die Schiedsrichterin hat es gehört“, sagst du.
 
@@ -362,7 +362,7 @@ Die Große sitzt am Esstisch, die Hände im Karton, mit geschlossenen Augen und 
 
 Du sitzt auf der anderen Seite des Tisches und siehst zu. Wie sicher sie dort sitzt, mit geschlossenen Augen, die Hände in einem Karton voller Unbekanntem, und wie sie nichts fürchtet, weil jemand neben ihr sitzt, der es gut mit ihr meint. Du denkst an das, was er gestern Abend gesagt hat, an die Selbstverständlichkeit, mit der ein Mensch sich fallen lassen kann, wenn er weiß, dass er aufgefangen wird.
 
-Er sieht dich an, über den Kopf der Großen hinweg. Es ist ein ruhiger Blick, ohne Spiel, und er hält ihn eine Sekunde lang, bis du den Blick senkst.
+Er sieht dich an, über den Kopf der Großen hinweg. Es ist ein ruhiger, warmer Blick, ohne Spiel, und er hält ihn eine Sekunde lang, bis du lächelnd den Blick senkst.
 
 „Mama, jetzt du“, sagt die Große. „Du musst auch.“
 

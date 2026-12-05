@@ -118,7 +118,7 @@ Du lachst leise, und es kommt tief aus dem Bauch. Er sieht dich an, und für ein
 
 „Doch. Seit November.“
 
-Er sagt das nicht als Vorwurf. Er sagt es wie eine Beobachtung, die er lange mit sich getragen hat, und du spürst, wie dir die Kehle eng wird.
+Er sagt es wie eine Beobachtung, die er lange liebevoll mit sich getragen hat, und du spürst, wie dir die Kehle eng wird.
 
 Der Nachmittag zieht sich dunkel und warm. Die Plätzchen sind tatsächlich ein bisschen dunkel, aber die Kinder essen sie trotzdem, mit Kinderpunsch, der nach Zimt und Apfel riecht. Gegen drei hörst du von oben ein verschlafenes Rufen: „Mama! Papa! Keks da?“
 
@@ -180,7 +180,7 @@ Er sagt nichts. Er legt dir den Arm um die Schultern und zieht dich an sich, und
 
 „Was?“
 
-„Du hast heute den ganzen Tag gegeben. Du gibst immer. Du gibst so selbstverständlich, dass es dir selbst nicht mehr auffällt, und mir leider manchmal auch nicht.“ Seine Stimme ist ruhig, ohne Pathos, nur ehrlich. „Heute Abend bin ich dran, dir etwas zu geben. Nur das. Du musst nichts tun, nichts planen, nichts leisten. Du musst nur da sein.“
+„Du hast heute den ganzen Tag gegeben. Du gibst immer. Du gibst so selbstverständlich, dass man vergisst, wie viel das ist. Ich möchte es heute nicht vergessen.“ Seine Stimme ist ruhig, ohne Pathos, nur ehrlich. „Heute Abend bin ich dran, dir etwas zu geben. Nur das. Du musst nichts tun, nichts planen, nichts leisten. Du musst nur da sein.“
 
 „Ich bin da.“
 
@@ -243,7 +243,7 @@ Unten in der Küche ist das Licht an, obwohl es draußen schon hell wird, {{w:d5
 
 „Papa bät“, sagt die Kleine versöhnlich.
 
-Er dreht sich um, den Pfannenwender in der Hand, und sieht dich an. Es ist ein kurzer Blick, aber er hat etwas darin, das nach einer Herausforderung aussieht. Er gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund, und flüstert dicht an deinem Ohr: „Hast du den Zettel gelesen?“
+Er dreht sich um, den Pfannenwender in der Hand, und sieht dich an. Es ist ein kurzer Blick, aber er hat etwas darin, das nach einer liebevollen Herausforderung aussieht. Er gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund, und flüstert dicht an deinem Ohr: „Hast du den Zettel gelesen?“
 
 „Habe ich.“
 
@@ -293,7 +293,7 @@ Nachmittags fahrt ihr zum Weihnachtsmarkt, zu viert, weil es Samstag ist und wei
 
 Es ist früh dunkel, {{w:d5_himmel}}, und die Luft riecht nach gebrannten Mandeln, Tannenholz und Bratwurst. {{w:d5_atem}} Du trägst die Kleine auf dem Arm, sie hat dir die kalte Hand an den Hals gelegt und sagt: „Mama warm.“
 
-Die Große rennt voraus, bleibt vor jeder Bude stehen und bewertet sie wie eine Kunstkritikerin. Er geht neben dir, die Hände in den Jackentaschen, und du spürst seinen Blick von der Seite, aber jedes Mal, wenn du den Kopf drehst, sieht er gerade woanders hin.
+Die Große rennt voraus, bleibt vor jeder Bude stehen und bewertet sie wie eine Kunstkritikerin. Er geht neben dir, die Hände in den Jackentaschen, und du spürst seinen Blick von der Seite, aber jedes Mal, wenn du den Kopf drehst, lächelt er und tut so, als hätte er gerade woanders hingesehen.
 
 Am Karussell bleibt die Große stehen. „Papa, fährst du mit?“
 
@@ -464,7 +464,7 @@ Du öffnest ihn. Darin steckt ein Gutschein für die Therme im Nachbarort, drei 
 
 „Das ist eine gute Regel. Du hast seit November die Schultern an den Ohren, und ich habe beschlossen, dass das heute aufhört.“
 
-Er sagt es ruhig, ohne Vorwurf, mit der Selbstverständlichkeit eines Mannes, der etwas entschieden hat und nicht vorhat, darüber zu verhandeln. Du merkst, dass du nicht widersprichst. Du merkst auch, dass dir das gefällt.
+Er sagt es ruhig und warm, mit der Selbstverständlichkeit eines Mannes, der etwas entschieden hat und nicht vorhat, darüber zu verhandeln. Du merkst, dass du nicht widersprichst. Du merkst auch, dass dir das gefällt.
 
 Dann geht oben die Tür auf, und eine Stimme ruft durch den Flur: „Maaama! Papa! Hunga!“
 

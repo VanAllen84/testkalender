@@ -26,7 +26,7 @@ Draußen ist es stockdunkel. Ihr geht gemeinsam die Treppe hinunter, er voran, d
 
 „Eben. Deshalb ist es ja schön.“
 
-Du siehst ihm zu, wie er sich für die Woche zusammensetzt, Stück für Stück: Schal, Mantel, Schlüssel, der Snack in der Tasche. Du hast das zu selten gesehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
+Du siehst ihm zu, wie er sich für die Woche zusammensetzt, Stück für Stück: Schal, Mantel, Schlüssel, der Snack in der Tasche. Wie schön, das zu sehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
 
 Im Flur gibt er dir den Abschiedskuss, aber danach bleibt seine Hand noch einen Moment an deiner Wange liegen. „Heute Abend bist du dran“, sagt er. „Das habe ich schon am Freitag beschlossen.“
 
@@ -68,7 +68,7 @@ Mittags schläft sie, mit Pupi im Arm. Du schließt die Tür bis auf einen Spalt
 
 Heute Abend, hat er gesagt, bist du dran. Du weißt nicht, was das bedeutet, aber du fühlst dich seit dem Aufwachen anders, leichter und zugleich aufmerksamer, so wie man nach einem langen Schlaf sieht, was im Zimmer eigentlich alles steht.
 
-Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, ohne richtig hinzusehen: das Sofa mit der grauen Wolldecke, der Esstisch, der Baum in der Ecke, der noch dunkel ist und nach Harz riecht, die Garderobe, die Treppe, deren schmale Stufen jeden Abend unter seinen Schritten knarren. Du stellst dir vor, wie es aussähe, wenn man es mit anderen Augen betrachtete. Nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände. Als etwas, das man erkunden könnte.
+Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, und das du heute mit ganz neuen Augen siehst: das Sofa mit der grauen Wolldecke, der Esstisch, der Baum in der Ecke, der noch dunkel ist und nach Harz riecht, die Garderobe, die Treppe, deren schmale Stufen jeden Abend unter seinen Schritten knarren. Du stellst dir vor, wie es aussähe, wenn man es mit anderen Augen betrachtete. Nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände. Als etwas, das man erkunden könnte.
 
 Und dann musst du lachen, ganz leise, allein in der Küche, weil dir klar wird, dass du gerade eine Art Inventur machst. Das Bett, ja. Das Sofa, natürlich, wenn auch selten. Die Dusche, auch schon mal. Bei manchen Räumen kannst du sofort Nein sagen, aus ganz praktischen Gründen, und bei anderen spürst du einen kleinen, unerwarteten Stich im Bauch, so wie bei einer Idee, die man sich gerade erst erlaubt. Du beschließt, dich nicht zu entscheiden. Noch nicht.
 
@@ -190,7 +190,7 @@ Draußen ist es stockdunkel. Unten macht er nur das Licht in der Küche an, die 
 
 „Eben. Deshalb ist es ja schön.“
 
-Du siehst ihm zu, wie er sich für die Woche zusammensetzt: Schal, Mantel, Schlüssel, der Snack in der Tasche. Du hast das zu selten gesehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
+Du siehst ihm zu, wie er sich für die Woche zusammensetzt: Schal, Mantel, Schlüssel, der Snack in der Tasche. Wie schön, das zu sehen, denkst du. Du liegst sonst im Bett und hörst nur die Haustür.
 
 Im Flur schultert er den Rucksack, und du lehnst dich mit verschränkten Armen an die Wand.
 
@@ -240,7 +240,7 @@ Zu Hause gibt es ein Mürbchen und warme Milch. „Mama Kuss“, stellt sie fest
 
 Mittags schläft sie, mit Pupi im Arm. Das Haus ist still. {{w:d7_trommelt}}, und die Lüftung atmet leise in den Wänden. Du hast zwei Stunden und eine Liste von Dingen, die du tun könntest. Stattdessen setzt du dich mit einer Tasse Tee an die Küchentheke.
 
-Du hast ihm eine Antwort versprochen. Das war ein Impuls, im Halbschlaf entstanden, aber seitdem lässt er dich nicht mehr los. Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, ohne richtig hinzusehen: das Sofa mit der grauen Wolldecke, der Esstisch, die Tür zum Hauswirtschaftsraum, hinter der es nach Waschmittel riecht, die Treppe, deren Stufen jeden Abend unter seinen Schritten knarren. Du siehst das Haus zum ersten Mal nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände.
+Du hast ihm eine Antwort versprochen. Das war ein Impuls, im Halbschlaf entstanden, aber seitdem lässt er dich nicht mehr los. Also siehst du dich um. Dein eigenes Haus, das du seit Jahren jeden Tag durchquerst, und das du heute mit ganz neuen Augen siehst: das Sofa mit der grauen Wolldecke, der Esstisch, die Tür zum Hauswirtschaftsraum, hinter der es nach Waschmittel riecht, die Treppe, deren Stufen jeden Abend unter seinen Schritten knarren. Du siehst das Haus zum ersten Mal nicht als Ort für Brotdosen und Wäscheberge, sondern als Gelände.
 
 Du musst lachen, ganz leise, weil du gerade eine Art Inventur machst. Bei manchen Räumen kannst du sofort Nein sagen, aus ganz praktischen Gründen. Bei anderen spürst du einen kleinen, unerwarteten Stich im Bauch, so wie bei einer Idee, die man sich gerade erst erlaubt. Du beschließt, ihn warten zu lassen.
 
@@ -318,7 +318,7 @@ Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Sch
 
 „Genau.“
 
-Er sieht dich über ihren Kopf hinweg an, mit etwas Herausforderndem im Blick, das nur du verstehst. Du nimmst ihm den Rucksack ab und flüsterst so leise, dass es die Kinder nicht hören: „Noch ein Versuch.“
+Er sieht dich über ihren Kopf hinweg an, mit einem spielerischen Funkeln im Blick, das nur du verstehst. Du nimmst ihm den Rucksack ab und flüsterst so leise, dass es die Kinder nicht hören: „Noch ein Versuch.“
 
 „Ich spare ihn mir auf.“
 
@@ -490,7 +490,7 @@ Er kommt herein, mit kalter Luft und {{w:d7_geruch}}, den Rucksack über der Sch
 
 „Genau.“
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Dann kommt er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein so zärtlicher, dass er dich ganz weich macht. Dann kommt er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
 
 „Und?“, sagt er, so leise, dass es keiner hört.
 
@@ -498,11 +498,11 @@ Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein l
 
 „Gut.“ Mehr nicht. Er nimmt die Hand weg und geht mit der Kleinen ins Esszimmer.
 
-Beim Abendessen erzählt die Große vom Foyerbaum, die Kleine isst mit den Fingern, und er schaut nicht ein einziges Mal in deine Richtung. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sagt nichts, er sieht nicht her. Aber der Fuß bleibt, schwer und warm, bis das Brot aufgegessen ist, und dein Löffel ist nicht mehr ganz gerade.
+Beim Abendessen erzählt die Große vom Foyerbaum, die Kleine isst mit den Fingern, und er schaut mit Absicht nicht ein einziges Mal in deine Richtung, ein Lächeln im Mundwinkel. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sagt nichts, er sieht nicht her. Aber der Fuß bleibt, schwer und warm, bis das Brot aufgegessen ist, und dein Löffel ist nicht mehr ganz gerade.
 
 Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große darf noch „Baum gucken“. Er schaltet die Lichterkette an, und das Wohnzimmer wird zu einem warmen, gelben Raum. Sie liegt in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß. „Der riecht nach Weihnachten. Noch siebzehn Tage“, murmelt sie, gähnt und schläft fast ein.
 
-Er sitzt auf der Couchecke gegenüber, ein Bein über dem anderen, und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Du spürst ihn zwischen den Schulterblättern, und in dir zieht sich alles zusammen und weitet sich gleichzeitig.
+Er sitzt auf der Couchecke gegenüber, ein Bein über dem anderen, und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und jede Minute davon mit dir verbringen will. Du spürst ihn zwischen den Schulterblättern, und in dir zieht sich alles zusammen und weitet sich gleichzeitig.
 
 Um zwanzig Uhr bringt ihr die Große nach oben, die Decke wie einen Umhang um die Schultern. Im Flur legt sich seine Hand flach an deinen Rücken. Er beugt sich zu deinem Ohr.
 
@@ -520,7 +520,7 @@ Um zwanzig Uhr bringt ihr die Große nach oben, die Decke wie einen Umhang um di
 
 Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst im Flur zurück, mit einem Herzschlag, der so laut ist, dass er die Kinder wecken müsste.
 
-Du duschst langsam, mit dem Gesicht im Wasserstrahl. Du suchst dir etwas aus, das du darunter trägst, und merkst, dass du es für ihn tust und nicht für dich. Im Bademantel stehst du vor dem Spiegel in der Ankleide, auf dem immer noch die blauen Streifen von heute früh zu sehen sind, und siehst eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Du duschst langsam, mit dem Gesicht im Wasserstrahl. Du suchst dir etwas aus, das du darunter trägst, und merkst, dass es dir Freude macht, es für ihn auszusuchen. Im Bademantel stehst du vor dem Spiegel in der Ankleide, auf dem immer noch die blauen Streifen von heute früh zu sehen sind, und siehst eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick, der dir selbst gefällt.
 
 Um halb neun sitzt du auf der Bettkante. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Füßen, und von unten zieht ganz schwach der Duft nach Tanne herauf. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst ihn an. Du berührst ihn nicht.
 

@@ -40,11 +40,11 @@ Um Punkt fünfzehn Uhr steht ihr vor der Schule, ein Ballett aus Daunenjacken un
 
 „Bist du schüchtern?“
 
-„Nur am Anfang“, sagt die Große mit der Würde einer Gutachterin. „Dann nicht mehr.“
+„Nur am Anfang“, sagt die Große mit der Miene einer Richterin. „Dann nicht mehr.“
 
 Der Nachmittag ist ein Mittwoch, wie er sein soll. Die Große übt ihren Satz im Flur, die Kleine daneben in eigener Tonlage: „Siehe! Siehe!“ Gegen halb fünf klappt er den Laptop zu und bleibt in der Küchentür stehen, mit einem Blick, der nichts will und trotzdem alles sagt.
 
-„Ich habe den ganzen Tag an dich gedacht“, sagt er leise und stellt sich neben dich an den Herd, die Hand flach an deinem Rücken. „Wie du lachst, wenn du dich nicht beherrschst. Mit dem ganzen Körper. Ich habe das lange nicht gesehen. Das, bei dem du Tränen in den Augen hast und kaum Luft bekommst.“
+„Ich habe den ganzen Tag an dich gedacht“, sagt er leise und stellt sich neben dich an den Herd, die Hand flach an deinem Rücken. „Wie du lachst, wenn du dich nicht beherrschst. Mit dem ganzen Körper. Ich liebe das. Das, bei dem du Tränen in den Augen hast und kaum Luft bekommst.“
 
 „Dafür braucht man einen schlechten Film.“
 
@@ -280,7 +280,7 @@ Um Punkt fünfzehn Uhr strömen die Kinder wie ein Fluss aus Mützen aus der Sch
 
 „Nur am Anfang.“ Sie holt tief Luft und ruft: „SIEHE, ICH VERKÜNDE EUCH GROSSE FREUDE!“ Die Kleine hinten kreischt vor Begeisterung. „Das war noch nicht laut genug, sagt die Lehrerin.“
 
-„Ein Engel darf sich nicht schämen“, stellt die Große mit der Würde einer Gutachterin fest. „Sonst hört ihn keiner.“
+„Ein Engel darf sich nicht schämen“, stellt die Große mit dem Ernst einer Professorin fest. „Sonst hört ihn keiner.“
 
 Du siehst sie im Rückspiegel an und denkst, dass dieses Kind gerade mehr Wahrheit ausgesprochen hat, als es ahnt.
 
@@ -296,9 +296,9 @@ Der Nachmittag ist ein Mittwoch, wie er sein soll. Die Große übt ihren Satz im
 
 „Heute Abend wird es lauter.“ Mehr sagt er nicht und geht zu den Kindern.
 
-Beim Abendessen nennt die Kleine die Nudeln „Nudl“, er sagt „Nudeln“, und sie nickt und sagt „Nudl“. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
+Beim Abendessen nennt die Kleine die Nudeln „Nudl“, er sagt „Nudeln“, und sie nickt und sagt „Nudl“. Er schaut mit Absicht an dir vorbei, und das kleine Lächeln, das er sich verkneift, verrät ihn. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
 
-Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große führt dir ihren Engelssatz vor, die letzte Variante so dramatisch, dass sie fast vom Sofa fällt. Er kommt die Treppe herunter und bleibt im Türrahmen stehen, die Arme verschränkt, und sieht dich an, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Du klatschst für die Große und spürst seinen Blick zwischen den Schulterblättern.
+Um neunzehn Uhr bringt er die Kleine ins Bett. Die Große führt dir ihren Engelssatz vor, die letzte Variante so dramatisch, dass sie fast vom Sofa fällt. Er kommt die Treppe herunter und bleibt im Türrahmen stehen, die Arme verschränkt, und sieht dich an, mit dem Blick eines Mannes, der sich alle Zeit der Welt für dich nimmt und es genießt. Du klatschst für die Große und spürst seinen Blick zwischen den Schulterblättern.
 
 Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Flügeln und letzten Reihen und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Seine Hand legt sich flach an deinen Rücken, und er beugt sich zu deinem Ohr.
 
@@ -310,7 +310,7 @@ Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Flügeln und letz
 
 Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst an nichts anderes als an einen Satz auf einem Zettel: nicht leise sein. Du übst es leise, im Wasserstrahl, wo niemand zuhört, einen Laut, einen zweiten, und merkst, wie dir das Blut in die Wangen schießt. Es klingt fremd. Es klingt nach jemandem, den du seit Jahren nicht mehr gehört hast.
 
-Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, der dir selbst gefällt.
 
 Um halb zehn sitzt du auf der Bettkante. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, das Laminat ist kühl unter deinen nackten Füßen, der Raum riecht nach frischer Bettwäsche. Auf der Kommode steht der HomePod, still und dunkel, daneben ein gelber Zettel: „Heute ist er dein Verbündeter.“ Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst alles an. Du berührst nichts.
 

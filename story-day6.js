@@ -26,7 +26,7 @@ Im Flur sitzt die Große mitten auf dem Boden, um sich herum Mandarinenschalen, 
 
 „Das hab ich ja gesagt.“
 
-Die Kleine hat auf seinem Arm ihren Schuh entdeckt und strampelt, bis er sie absetzt. Sie fischt mit beiden Händen darin herum, zieht die Mandarine heraus, die sie „Mandaine“ nennt, und dann das kleine Holztier. Sie dreht es in den Händen, sehr ernst, wie eine Gutachterin. Neben dir hält jemand die Luft an.
+Die Kleine hat auf seinem Arm ihren Schuh entdeckt und strampelt, bis er sie absetzt. Sie fischt mit beiden Händen darin herum, zieht die Mandarine heraus, die sie „Mandaine“ nennt, und dann das kleine Holztier. Sie dreht es in den Händen, sehr ernst, wie eine kleine Archäologin. Neben dir hält jemand die Luft an.
 
 „Wau“, sagt die Kleine.
 
@@ -74,7 +74,7 @@ Es ist ein ruhiger Nachmittag. Oma hat Streuselkuchen gebacken, und Opa hat ein 
 
 Gegen drei stehen er und Opa plötzlich auf, mit der Miene von Männern, die etwas vorhaben, und gehen hinaus. Eine halbe Stunde später kommen sie mit Tannennadeln in den Haaren zurück. „Er liegt im Auto“, sagt Opa, als hätte er es nicht schon den ganzen Tag gewusst. „Nordmanntanne, vom Verkauf hinter dem Sportplatz. Der ist für euch.“ Die Große schreit auf, die Kleine ruft „Baum! Goß!“, und er zuckt mit den Schultern, mit dem Hauch eines Lächelns, als hätte er nichts damit zu tun.
 
-Es ist achtzehn Jahre her. Eine Weihnachtsfeier in einem Lokal, das längst nicht mehr existiert, mit zu viel Lametta und zu lauter Musik. Du hattest ein dunkelgrünes Kleid an, das du dir von deiner Schwester geliehen hattest, und darunter halterlose Strümpfe, die du zum ersten Mal in deinem Leben trugst und die dir den ganzen Abend vorkamen wie ein Geheimnis. Er saß dir gegenüber, noch nicht lange dein Freund, noch nicht ganz sicher, ob er sich trauen durfte, und er hat den ganzen Abend nicht gewusst, wohin mit den Händen. Erst gegen Ende, als die Musik langsamer wurde, hat er unter dem Tisch dein Knie berührt, ganz vorsichtig, mit dem Handrücken, und dann an der Stelle, wo der Strumpf endete, die Fingerspitzen liegen lassen. Er hat dich dabei nicht angesehen. Er hat sehr konzentriert die Tischdekoration betrachtet. Aber seine Hand hat gezittert, und du hast es gespürt.
+Es ist achtzehn Jahre her. Eine Weihnachtsfeier in einem Lokal, das längst nicht mehr existiert, mit zu viel Lametta und zu lauter Musik. Du hattest ein dunkelgrünes Kleid an, das du dir von deiner Schwester geliehen hattest, und darunter halterlose Strümpfe, die du zum ersten Mal in deinem Leben trugst und die dir den ganzen Abend vorkamen wie ein Geheimnis. Er saß dir gegenüber, noch nicht lange dein Freund, noch nicht ganz sicher, ob er sich trauen durfte, und er hat den ganzen Abend nicht gewusst, wohin mit den Händen. Erst gegen Ende, als die Musik langsamer wurde, hat er unter dem Tisch dein Knie berührt, ganz vorsichtig, mit dem Handrücken, und dann an der Stelle, wo der Strumpf endete, die Fingerspitzen liegen lassen. Er hat dich dabei nicht angesehen, aus lauter Schüchternheit. Er hat sehr konzentriert die Tischdekoration betrachtet. Aber seine Hand hat gezittert, und du hast es gespürt.
 
 Du hast das nie vergessen. Und du hast es ihm nie erzählt.
 
@@ -361,7 +361,7 @@ Dein Herz schlägt eine Spur schneller. „Was?“
 
 „Das ist nicht fair.“
 
-„Das ist der Plan.“ Er greift nach dem nächsten Teller und trocknet ihn ab, ohne dich anzusehen. „Aber ich verrate dir etwas anderes. Ich habe heute Nacht davon geträumt. Und ich habe in meinem Traum dreimal gesagt, ich sei kein Mann, der Bitten stellt.“
+„Das ist der Plan.“ Er greift nach dem nächsten Teller und trocknet ihn ab, mit einem Lächeln im Mundwinkel, das er dir absichtlich nicht zeigt. „Aber ich verrate dir etwas anderes. Ich habe heute Nacht davon geträumt. Und ich habe in meinem Traum dreimal gesagt, ich sei kein Mann, der Bitten stellt.“
 
 „Und?“
 
@@ -381,7 +381,7 @@ Er hebt eine Augenbraue. „Das klingt nach Ärger.“
 
 „Dann sind wir quitt.“ Er nimmt das Geschirrtuch, wirft es dir über die Schulter, und beim Zurückziehen streifen seine Finger deinen Nacken, ein Hauch, kaum mehr als ein Luftzug. „Bis heute Abend.“
 
-Gegen vier klingelt es. Draußen steht Opa im Mantel, und hinter ihm, an den Gartenzaun gelehnt, ein Baum im Netz, eine Nordmanntanne. „Hab ich gestern auf dem Verkauf hinter dem Sportplatz ausgesucht“, sagt er. „Für euch.“ Er und Opa tragen ihn gemeinsam hinein, die Große dirigiert vom Sofa aus („Links! Nein, deine andere Links!“), die Kleine wacht davon auf und ruft „Baum! Goß!“, und eine Stunde später steht er im Wohnzimmer, in der Ecke neben dem Kamin, und der ganze Raum riecht nach Harz. Er hängt die Lichterkette auf, ohne dich anzusehen. Du siehst ihn trotzdem an.
+Gegen vier klingelt es. Draußen steht Opa im Mantel, und hinter ihm, an den Gartenzaun gelehnt, ein Baum im Netz, eine Nordmanntanne. „Hab ich gestern auf dem Verkauf hinter dem Sportplatz ausgesucht“, sagt er. „Für euch.“ Er und Opa tragen ihn gemeinsam hinein, die Große dirigiert vom Sofa aus („Links! Nein, deine andere Links!“), die Kleine wacht davon auf und ruft „Baum! Goß!“, und eine Stunde später steht er im Wohnzimmer, in der Ecke neben dem Kamin, und der ganze Raum riecht nach Harz. Er hängt die Lichterkette auf und sieht mit Absicht nicht zu dir, ein Lächeln im Mundwinkel. Du siehst ihn trotzdem an.
 
 Das Abendessen ist ein Eintopf mit Brot, weil Sonntag ist und niemand mehr kochen will. Die Kleine isst die Karotten mit den Fingern und nennt sie „Kaotte“, und er sagt „Karotte“, und sie nickt und sagt „Kaotte“, mit absoluter Überzeugung. Die Große erzählt, dass das Lebkuchenhaus bis Weihnachten stehen bleibt und dass jeder, der ein Gummibärchen herunternimmt, bestraft wird. Dabei sieht sie dich an. Und dann ihn. Und dann wieder dich.
 
@@ -554,7 +554,7 @@ Du liest es zweimal. Als du aufsiehst, steht er in der Tür, die Kleine schon au
 
 „Genau. Mandarine.“
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln, und dann trägt er sie hinaus auf den Flur. Du bleibst mit dem Zettel in der Hand auf der Bettkante sitzen und merkst, dass dein Herz schon jetzt schneller schlägt als sonst um diese Zeit.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen, und dann trägt er sie hinaus auf den Flur. Du bleibst mit dem Zettel in der Hand auf der Bettkante sitzen und merkst, dass dein Herz schon jetzt schneller schlägt als sonst um diese Zeit.
 
 Draußen im Flur sitzt die Große mitten auf dem Boden, um sich herum Mandarinenschalen, Nussschalen und Zeitungspapier, und hält ein Buch über Pferde in die Höhe wie einen Pokal.
 
@@ -564,7 +564,7 @@ Draußen im Flur sitzt die Große mitten auf dem Boden, um sich herum Mandarinen
 
 „Das hab ich ja gesagt.“
 
-Die Kleine hat ihren Schuh gefunden und fischt mit beiden Händen darin herum. Sie zieht eine Mandarine heraus und dann ein kleines Holztier, das sie sehr ernst in den Fingern dreht, wie eine Gutachterin. Neben dir hält jemand die Luft an.
+Die Kleine hat ihren Schuh gefunden und fischt mit beiden Händen darin herum. Sie zieht eine Mandarine heraus und dann ein kleines Holztier, das sie sehr ernst in den Fingern dreht, wie eine kleine Archäologin. Neben dir hält jemand die Luft an.
 
 „Wau“, sagt die Kleine.
 
@@ -576,7 +576,7 @@ Er atmet aus. Es ist ein Hund.
 
 „Zu sechzig Prozent.“
 
-Den Vormittag verbringt ihr mit Schokoladennikoläusen, die offiziell nicht zum Frühstück gehören, und mit einem Lebkuchen, den die Große in vier Teile teilt, nach einem System, das nur sie versteht. Die Kleine füttert ihren Wau mit Brötchenkrümeln. Du sitzt am Tisch, die Hände um den Becher, und er sitzt dir gegenüber und hört der Großen zu. Er sieht dich nicht an. Er ist so konsequent damit, dass du es merkst.
+Den Vormittag verbringt ihr mit Schokoladennikoläusen, die offiziell nicht zum Frühstück gehören, und mit einem Lebkuchen, den die Große in vier Teile teilt, nach einem System, das nur sie versteht. Die Kleine füttert ihren Wau mit Brötchenkrümeln. Du sitzt am Tisch, die Hände um den Becher, und er sitzt dir gegenüber und hört der Großen zu. Er sieht dich mit Absicht nicht an und lächelt dabei in seinen Becher. Er ist so konsequent damit, dass du es merkst.
 
 Gegen elf wollt ihr den Baum holen. Das ist ein alter Plan, und er hat ihn sich für den Nikolaustag aufgehoben, weil der Verkauf am Ortsrand sonntags geöffnet hat und weil die Große seit Tagen einen Zettel mit ihren Anforderungen an der Kühlschranktür hängen hat. Er steht in Großbuchstaben darauf: „NICHT ZU KLEIN. NICHT ZU SCHIEF. GUT RIECHEN.“
 
@@ -656,7 +656,7 @@ Unter dem Tisch legt sich sein Fuß fest gegen deinen. Er sagt nichts, er sieht 
 
 Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Du hörst von unten die allabendliche Frage nach Pupi und dann das tiefe, gleichmäßige Murmeln. Einmal ruft sie „Papa, noch!“, und er antwortet: „Eine noch.“ Dann wird es still.
 
-Die Große sitzt neben dir auf dem Sofa, den Kopf schräg gegen das Pferdebuch gelehnt, und liest dir zwei Seiten vor, über ein Pferd, das nicht gern allein ist. Du hörst zu, wirklich, aber ein Teil von dir ist die ganze Zeit oben, im Flur, wo gerade eine Tür leise angelehnt wird. Als er die Treppe herunterkommt, bleibt er im Türrahmen stehen. Es ist kein langer Blick, aber er sitzt. Du spürst ihn zwischen den Schulterblättern, bis er in die Küche gegangen ist.
+Die Große sitzt neben dir auf dem Sofa, den Kopf schräg gegen das Pferdebuch gelehnt, und liest dir zwei Seiten vor, über ein Pferd, das nicht gern allein ist. Du hörst zu, wirklich, aber ein Teil von dir ist die ganze Zeit oben, im Flur, wo gerade eine Tür leise angelehnt wird. Als er die Treppe herunterkommt, bleibt er im Türrahmen stehen. Es ist kein langer Blick, aber ein warmer, und er geht dir durch und durch. Du spürst ihn zwischen den Schulterblättern, bis er in die Küche gegangen ist.
 
 Um zwanzig Uhr bringt ihr die Große nach oben, weil morgen Schule ist. Sie hat Mühe, die Augen offen zu halten, und murmelt etwas von Tannennadeln und Gummibärchen. Du deckst sie zu, er streicht ihr einmal über die Haare, und sie dreht sich zur Wand, das Pferdebuch unter dem Kissen. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Zwei Atemzüge, die sich langsam angleichen, einer schneller, einer tiefer.
 
@@ -678,7 +678,7 @@ Dann geht er die Treppe hinunter, ohne sich umzudrehen, und du bleibst im Flur z
 
 Du nutzt die dreißig Minuten, ohne zu wissen, wie. Du duschst, langsam, mit dem Gesicht im Wasserstrahl und den Gedanken an einen Mann, der seit achtzehn Jahren ein Geheimnis kennt, von dem du glaubtest, es sei deins. Du stehst in der Ankleide, die Tür einen Spalt offen, und in der obersten Schublade, ganz hinten, unter den Pullovern, findest du das, was du suchst. Du hast es lange nicht in der Hand gehabt. Der Stoff ist weich und kühl und fühlt sich fremd und vertraut zugleich an.
 
-Du siehst in den Spiegel. Du siehst eine Frau, neununddreißig, mit nassen Haaren und zwei Kindern und einem Kredit. Und du siehst, wie sie lächelt, langsam, mit einem Blick, den du lange nicht an dir gesehen hast.
+Du siehst in den Spiegel. Du siehst eine Frau, neununddreißig, mit nassen Haaren und zwei Kindern und einem Kredit. Und du siehst, wie sie lächelt, langsam, mit einem Leuchten im Blick, das dir an dir selbst gefällt.
 
 Um halb neun sitzt du auf der Bettkante, in den Bademantel gewickelt, und wartest. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, das Laminat ist kühl unter deinen Füßen. Der Raum riecht nach frischer Bettwäsche und, ganz schwach, nach Tanne, die von unten hochzieht. Auf der Kommode steht der HomePod, still und dunkel. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst ihn an. Du berührst ihn nicht.
 

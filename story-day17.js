@@ -32,7 +32,7 @@ Um Punkt fünfzehn Uhr stehst du vor der Schule, ein Ballett aus Daunenjacken un
 
 „Woher weißt du von dem Paket?“
 
-„Papa hat gesagt, es ist was für deinen Rücken, und ich soll nicht fragen, wie es aussieht. Ich habe nicht gefragt. Ich habe mir was ausgedacht.“ Sie überlegt mit der Würde einer Gutachterin. „Ich glaube, es ist ein Kissen in der Form von einem Käse. Ein dreieckiger. Weil das ein ergonomischer Käse ist.“
+„Papa hat gesagt, es ist was für deinen Rücken, und ich soll nicht fragen, wie es aussieht. Ich habe nicht gefragt. Ich habe mir was ausgedacht.“ Sie überlegt mit der Miene einer Detektivin. „Ich glaube, es ist ein Kissen in der Form von einem Käse. Ein dreieckiger. Weil das ein ergonomischer Käse ist.“
 
 Du musst an einer roten Ampel anhalten, weil dir die Tränen kommen. Die Kleine hinten sagt feierlich: „Käse! Kisse!“, und von diesem Moment an, ihr wisst es beide, wird das Ding im Karton für den Rest des Abends der Käse heißen.
 
@@ -42,11 +42,11 @@ Er kommt gegen halb fünf die Treppe herunter, den Laptop zugeklappt, mit einer 
 
 „Besser, wenn du das tust.“
 
-„Das ist ein Anfang.“ Er lässt die Hand dort, einen Atemzug lang, zwei, und du merkst, wie etwas in dir nachgibt. „Ich frage dich seit Wochen, wie es dir geht, und du antwortest immer: gut. Und ich glaube dir, weil ich es gern glauben will.“
+„Das ist ein Anfang.“ Er lässt die Hand dort, einen Atemzug lang, zwei, und du merkst, wie etwas in dir nachgibt. „Ich frage dich gern, wie es dir geht, und heute möchte ich es nicht nur hören, sondern spüren.“
 
 „Es geht mir gut.“
 
-„Es geht dir gut, und dein Nacken ist hart wie eine Kachel. Beides kann stimmen.“ Er sagt es sanft, ohne Vorwurf, und schiebt die Hand höher, bis in den Nacken, und drückt mit dem Daumen zu, genau an der Stelle, die dich zum Seufzen bringt. Du kannst das Geräusch nicht verhindern.
+„Es geht dir gut, und dein Nacken ist hart wie eine Kachel. Beides kann stimmen.“ Er sagt es sanft und schiebt die Hand höher, bis in den Nacken, und drückt mit dem Daumen zu, genau an der Stelle, die dich zum Seufzen bringt. Du kannst das Geräusch nicht verhindern.
 
 „Papa, was machst du?“, fragt die Große vom Küchentisch.
 
@@ -136,7 +136,7 @@ Es ist zehn nach sechs, der Boden im Bad war kühl wie immer, und du stehst in S
 
 Der Rest des Morgens läuft ab wie jeden Donnerstag: das Kitzelmonster, der Pulli, der kratzt, der Pulli, der getauscht wird, die Kleine, die nebenan weiterschläft, ausgestreckt wie ein Seestern. Kurz vor sieben rast die Große die Treppe herunter und verlangt ihren Abschiedskuss.
 
-„Mama, mein Tipp ist: ein Käse. Ein ergonomischer. Dreieckig.“ Sie sagt es mit der Würde einer Gutachterin und rennt zur Tür, und hinter dir räuspert sich jemand sehr bemüht ernst.
+„Mama, mein Tipp ist: ein Käse. Ein ergonomischer. Dreieckig.“ Sie sagt es mit der Autorität einer Direktorin und rennt zur Tür, und hinter dir räuspert sich jemand sehr bemüht ernst.
 
 An der Haustür flüstert er dicht an deinem Ohr: „Sie ist erschreckend nah dran.“
 
@@ -184,9 +184,9 @@ Um Punkt fünfzehn Uhr strömen die Kinder wie ein Fluss aus Mützen aus der Sch
 
 „Das ist noch unfairer.“
 
-„Ich bin Schiedsrichterin“, sagt die Große mit der Würde einer Gutachterin. „Ich darf alles.“
+„Ich bin Schiedsrichterin“, sagt die Große mit der Gründlichkeit einer Reporterin. „Ich darf alles.“
 
-Der Nachmittag ist ein Donnerstag, wie er sein soll. Du kochst, die Große übt ihren Engelssatz im Flur. Er kommt gegen halb fünf die Treppe herunter, stellt sich neben dich an den Herd und sagt, ohne dich anzusehen: „Zweiter Zwischenstand. Ich habe vorhin den Karton geöffnet, nur einen Spalt, um zu prüfen, ob alles heil ist.“
+Der Nachmittag ist ein Donnerstag, wie er sein soll. Du kochst, die Große übt ihren Engelssatz im Flur. Er kommt gegen halb fünf die Treppe herunter, stellt sich neben dich an den Herd und sagt mit einem Lächeln im Mundwinkel, den Blick auf den Herd gerichtet: „Zweiter Zwischenstand. Ich habe vorhin den Karton geöffnet, nur einen Spalt, um zu prüfen, ob alles heil ist.“
 
 „Und?“
 
@@ -250,7 +250,7 @@ Er sitzt auf der Bettkante, die Hände locker auf den Knien, im alten grauen Shi
 
 „Das ist ein sehr gutes Gutachten“, sagst du.
 
-„Ich hatte einen unabhängigen Sachverständigen.“ Er sieht dich an, ruhig, mit etwas Unausgesprochenem in den Augen. „Mich.“
+„Ich hatte einen unabhängigen Sachverständigen.“ Er sieht dich an, ruhig, mit einem verheißungsvollen Funkeln in den Augen. „Mich.“
 
 Du setzt dich neben ihn, so nah, dass eure Schultern sich berühren. Der Keil liegt vor euch, still und ernst, wie ein Gast, der nicht weiß, ob er bleiben darf. Du legst eine Hand auf seine Schräge und spürst die feste, warme Fläche unter dem Leinen.
 
@@ -306,7 +306,7 @@ Du siehst an dir hinunter. Du sitzt schief, das rechte Bein untergeschlagen, die
 
 „Gut, dass du es merkst. Rück dich gerade. Beide Füße auf den Boden. Schultern zurück.“ Dahinter das Kuss-Emoji, das ihr euch fast immer schickt. „Das ist keine Strafe. Das ist Vorbereitung.“
 
-Du richtest dich auf. Es tut sofort weh, ein kleines, scharfes Ziehen zwischen den Schulterblättern, und du merkst, wie lange du so nicht mehr gesessen hast. Eine Kollegin fragt, ob du dich nicht wohlfühlst. „Ich übe Haltung“, sagst du.
+Du richtest dich auf. Es tut sofort weh, ein kleines, scharfes Ziehen zwischen den Schulterblättern, und du merkst, wie lange du so nicht mehr gesessen hast. Eine Kollegin fragt, ob du etwas hast, so gerade, wie du plötzlich sitzt. „Ich übe Haltung“, sagst du.
 
 Um zwölf kommt die nächste Nachricht, mitten in eine Besprechung über Urlaubsvertretungen hinein.
 
@@ -332,17 +332,17 @@ Um Punkt fünfzehn Uhr strömen die Kinder wie ein Fluss aus Mützen aus der Sch
 
 „Ich übe Haltung.“
 
-„Das macht Papa auch. Er hat heute früh beim Zähneputzen sein Rückgrat gemessen.“ Sie sagt es mit der Würde einer Gutachterin. „Ich glaube, ihr habt eine Verschwörung.“
+„Das macht Papa auch. Er hat heute früh beim Zähneputzen sein Rückgrat gemessen.“ Sie sagt es mit der Sicherheit einer Expertin. „Ich glaube, ihr habt eine Verschwörung.“
 
 Der Nachmittag zieht sich dunkel und warm. Du kochst, die Große übt ihren Engelssatz im Flur. Der Karton steht noch an der Wand, und jedes Mal, wenn du vorbeigehst, wird dein Rücken eine Spur gerader.
 
-Um halb fünf kommt er die Treppe herunter. Er sagt nichts. Er geht an dir vorbei zum Kühlschrank, und im Vorbeigehen streift seine Hand deine Hüfte, ein Hauch, kaum mehr als ein Luftzug. Dann nimmt er die Kleine auf den Arm und hört der Großen zu. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht.
+Um halb fünf kommt er die Treppe herunter. Er sagt nichts. Er geht an dir vorbei zum Kühlschrank, und im Vorbeigehen streift seine Hand deine Hüfte, ein Hauch, kaum mehr als ein Luftzug. Dann nimmt er die Kleine auf den Arm und hört der Großen zu. Er sieht dich absichtlich nicht an, mit einem winzigen Lächeln im Mundwinkel, und er ist so konsequent damit, dass es dich fast wahnsinnig macht.
 
 Beim Abendessen stellt er unter dem Tisch seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sieht nicht her. Der Fuß bleibt, bis die Teller leer sind, und du merkst, dass du dein Wasserglas mit beiden Händen hältst.
 
 Um neunzehn Uhr bringt er die Kleine ins Bett. Du hörst ihr empörtes Stimmchen: „Käse? Papa Käse?“ Und seine Antwort, ruhig und tief: „Morgen, Maus. Der Käse schläft.“ Du stehst in der Küche, die Hände im Spülwasser, und beißt dir auf die Lippe.
 
-Die Große liegt neben dir auf dem Sofa unter der grauen Wolldecke, den Kopf auf deinem Schoß, und liest dir drei Seiten über ein Pferd vor, das nicht gern allein ist. Du hörst zu, und gleichzeitig hörst du die Treppe, jeden Schritt, bis er unten ist und im Türrahmen stehen bleibt, die Arme locker vor der Brust. Er sieht dich an, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
+Die Große liegt neben dir auf dem Sofa unter der grauen Wolldecke, den Kopf auf deinem Schoß, und liest dir drei Seiten über ein Pferd vor, das nicht gern allein ist. Du hörst zu, und gleichzeitig hörst du die Treppe, jeden Schritt, bis er unten ist und im Türrahmen stehen bleibt, die Arme locker vor der Brust. Er sieht dich an, mit dem Blick eines Mannes, der Zeit hat und sich unendlich auf dich freut. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
 
 Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Engeln und Käse und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Seine Hand legt sich flach an deinen Rücken, und er beugt sich zu deinem Ohr.
 
@@ -354,7 +354,7 @@ Um zwanzig Uhr bringt ihr sie nach oben. Sie murmelt etwas von Engeln und Käse 
 
 Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst mit einem Herzschlag zurück, der so laut ist, dass er die Kinder wecken müsste.
 
-Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorhat. Das ist die einzige Regel, und sie fällt dir heute leichter als sonst. Der Tag hat dich gehalten, Stück für Stück, mit einem Zettel im Handschuh und einer Frage, die niemand beantwortet hat. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorhat. Das ist die einzige Regel, und sie fällt dir heute leichter als sonst. Der Tag hat dich gehalten, Stück für Stück, mit einem Zettel im Handschuh und einer Frage, die niemand beantwortet hat. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick voller Wärme, den du an dir magst.
 
 Das Wohnzimmer liegt im Dämmerlicht, die Lichterkette am Baum glimmt. Der Boden unter deinen Füßen ist kühl wie immer, aber vor dem Baum liegt die graue Wolldecke, doppelt gefaltet, und darauf, am Kopfende, ein kleines Kissen. Du legst dich auf den Bauch, die Wange auf dem Stoff, die Arme neben dir. Der Duft von Harz hängt im Raum, die Lüftung rauscht in den Wänden.
 

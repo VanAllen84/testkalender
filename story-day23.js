@@ -96,7 +96,7 @@ Unten ist das Haus still. Die Lüftung atmet leise in den Wänden, und im Wohnzi
 
 Er legt den Arm um dich. Du lässt den Kopf an seine Schulter sinken, wie du es seit achtzehn Jahren tust, ohne nachzudenken. Er riecht nach Seife, Butter und Zimt.
 
-„Weißt du, was ich heute Morgen gedacht habe, als du auf der Bettkante gesessen hast?“, sagt er. „Dass ich gar nicht wusste, wie sehr ich das vermisst habe. Dass du mich ansiehst, als wäre ich etwas, das man nicht aufhören möchte zu betrachten.“
+„Weißt du, was ich heute Morgen gedacht habe, als du auf der Bettkante gesessen hast?“, sagt er. „Dass ich gar nicht wusste, wie sehr ich das brauche. Dass du mich ansiehst, als wäre ich etwas, das man nicht aufhören möchte zu betrachten. Ich bin dir so dankbar dafür.“
 
 „Du bist etwas.“
 
@@ -228,7 +228,7 @@ Das Abendessen ist früh und einfach. Unter dem Tisch tastet sich sein Fuß in W
 
 „Wir haben eine ganz kleine“, sagst du.
 
-„Das ist nie klein“, sagt sie mit der Würde einer Gutachterin.
+„Das ist nie klein“, sagt sie mit der Sachlichkeit einer Wissenschaftlerin.
 
 Um neunzehn Uhr tapst die Kleine die Treppe hinauf, und er folgt ihr, um sie bettfertig zu machen. Die Große darf heute länger aufbleiben und sitzt neben dir auf dem Sofa, den Kopf schon schwer. „Heute ist der Tag vor dem Tag“, sagt sie, als ihr sie nach oben bringt, mit halb geschlossenen Augen.
 
@@ -252,7 +252,7 @@ Du deckst sie zu, er streicht ihr einmal über die Haare. Im Flur bleibt ihr ste
 
 Unten ist das Haus still. Die Lüftung atmet leise in den Wänden, der Boden unter euren Socken ist kühl, und im Wohnzimmer glimmt der Baum. Er schaltet den Elektrokamin ein, ein Klick, und aus dem Holzfach beginnt das Knistern. Die Jalousien sind längst unten, aus dem Esszimmer schimmert die Beleuchtung der Vorhangleiste herüber, und er tippt auf sein Handy, bis die Lampen in ein weiches Bernstein sinken.
 
-Ihr setzt euch auf die Decke vor dem Baum, nebeneinander, mit einem Glas Wasser und den letzten verbrannten Sternen. Er sieht dich an, ruhig, mit etwas Unausgesprochenem in den Augen.
+Ihr setzt euch auf die Decke vor dem Baum, nebeneinander, mit einem Glas Wasser und den letzten verbrannten Sternen. Er sieht dich an, ruhig, mit einem verheißungsvollen Funkeln in den Augen.
 
 „Wir haben noch fünfzehn Minuten bis zur nächsten Runde“, sagt er.
 
@@ -322,7 +322,7 @@ Der Vormittag gehört den Pfannkuchen, dem Honig im Haar der Kleinen und der Gro
 
 „Danke.“
 
-Mittags packt ihr die Geschenke der Kinder für Oma, Opa und den Onkel ein, auf dem Teppich im Wohnzimmer, zwischen Papierrollen und Schleifen. Die Große schreibt die Namen auf die Etiketten, mit der Würde einer Notarin, die Kleine wickelt Pupi ein und wieder aus. Er arbeitet neben dir, sehr genau, die Stirn in Falten. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Einmal reicht er dir das Klebeband, und seine Finger bleiben eine Sekunde länger an deinen, ohne dass sein Gesicht sich bewegt.
+Mittags packt ihr die Geschenke der Kinder für Oma, Opa und den Onkel ein, auf dem Teppich im Wohnzimmer, zwischen Papierrollen und Schleifen. Die Große schreibt die Namen auf die Etiketten, mit der Würde einer Notarin, die Kleine wickelt Pupi ein und wieder aus. Er arbeitet neben dir, sehr genau, die Stirn in Falten. Er sieht dich absichtlich nicht an, mit einem winzigen Lächeln im Mundwinkel, und er ist so konsequent damit, dass es dich fast wahnsinnig macht. Einmal reicht er dir das Klebeband, und seine Finger bleiben eine Sekunde länger an deinen, mit unbewegtem Gesicht, nur seine Augen lächeln.
 
 Um zwölf vibriert dein Handy, obwohl er zwei Meter neben dir sitzt.
 
@@ -360,7 +360,7 @@ Du ziehst ihn dir an, langsam und sehr bewusst, neugierig, was wohl auf dich zuk
 
 Um zwanzig nach neun hörst du ihn unten die Lichter ausmachen, die Haustür kontrollieren, dann die Treppe, Stufe für Stufe. Er lässt sich Zeit. Er weiß, dass du es hörst.
 
-Er kommt herein, schließt die Tür hinter sich, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Er trägt ein altes graues Shirt und eine Jogginghose, die Haare sind noch feucht an den Schläfen. Sein Blick fällt auf den Spitzenrand, der unter dem Ausschnitt deines Bademantels hervorschaut, bleibt dort einen Atemzug lang hängen, und dann sieht er dich an, ruhig, ohne zu lächeln.
+Er kommt herein, schließt die Tür hinter sich, leise, mit einem Klicken, das in dem stillen Raum lauter klingt, als es ist. Er trägt ein altes graues Shirt und eine Jogginghose, die Haare sind noch feucht an den Schläfen. Sein Blick fällt auf den Spitzenrand, der unter dem Ausschnitt deines Bademantels hervorschaut, bleibt dort einen Atemzug lang hängen, und dann sieht er dich an, ruhig und mit warmen Augen.
 
 „Du hast gewählt.“
 

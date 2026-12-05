@@ -201,7 +201,7 @@ Unten brennt das Licht in der Küche, Kinderfrühstück: Brötchen, Honig, Obst.
 
 „Hon-ig.“
 
-„Honi!“ Sie lacht, schlägt mit der Faust auf das Tablett, und der Löffel fliegt in hohem Bogen auf den Boden. Es klirrt. Er sieht dich an, mit einem Mund, den er sehr bewusst nicht öffnet.
+„Honi!“ Sie lacht, schlägt mit der Faust auf das Tablett, und der Löffel fliegt in hohem Bogen auf den Boden. Es klirrt. Er sieht dich an, mit einem Lächeln, das er sehr bewusst nicht in Worte fasst.
 
 „Sag nichts“, flüsterst du.
 
@@ -219,7 +219,7 @@ Die Große hebt den Kopf. „Papa, du bist ganz rot.“
 
 „Die Wärmepumpe.“
 
-„Papa lügt“, stellt die Große fest, mit der Gelassenheit einer Gutachterin. „Das kostet auch.“
+„Papa lügt“, stellt die Große fest, mit der Strenge einer Lehrerin. „Das kostet auch.“
 
 Um halb neun fahrt ihr zum Schwimmbad, alle vier, im Auto, in dem kein einziges Wort fällt, das einen Euro wert wäre. Es ist heute der große Tag der Großen: Schwimmprüfung. Sie sitzt auf der Rückbank, die Tasche mit dem Badeanzug auf dem Schoß, und sagt jede Minute, dass sie überhaupt nicht nervös ist. Die Kleine singt ihre eine, lange, schiefe Silbe. Du hältst den Blick auf die Straße und merkst, dass er neben dir den Atem anhält, weil jemand an einer Kreuzung die Vorfahrt nimmt.
 
@@ -404,7 +404,7 @@ Du liest es zweimal. Im Flur hörst du ihn, wie er mit der Kleinen verhandelt, d
 
 Das klingt lächerlich, wie ein Kind, das ein Gedicht aufsagt. Du sagst es noch einmal, etwas lauter, und beim dritten Mal glaubst du es dir fast. Dann putzt du dir die Zähne, sehr gründlich, und lächelst dabei mit Schaum im Mund.
 
-Unten brennt das Licht in der Küche. Er steht an der Arbeitsplatte und schneidet Obst, im Schlafshirt, mit zerzausten Haaren, und sieht nicht auf, als du hereinkommst. Er gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund, ein Gruß in den Tag.
+Unten brennt das Licht in der Küche. Er steht an der Arbeitsplatte und schneidet Obst, im Schlafshirt, mit zerzausten Haaren, und sieht mit einem kleinen Lächeln nicht auf, als du hereinkommst, damit du es nicht siehst. Er gibt dir den Kuss, den er dir jeden Morgen gibt, kurz und warm, auf den Mund, ein Gruß in den Tag.
 
 „Und?“, fragt er leise, während die Kleine im Hochstuhl Honig auf ihrem Brötchen verteilt.
 
@@ -490,7 +490,7 @@ Das Abendessen ist früh, weil heute alles früh ist. Die Große erzählt den Ri
 
 „Das ist gut“, sagt sie, klettert in ihr Bett und dreht sich zur Wand.
 
-Auf der Treppe ist es still. Ihr geht nebeneinander nach unten, ohne Kinder auf dem Arm, und die eigenen Hände fühlen sich seltsam leer an. Er sagt nichts. Aber am Fuß der Treppe bleibt er stehen und hält dir die Küchentür auf, wie ein Kavalier, und sieht dich an, ruhig, mit einem Blick, der keine Frage ist.
+Auf der Treppe ist es still. Ihr geht nebeneinander nach unten, ohne Kinder auf dem Arm, und die eigenen Hände fühlen sich seltsam leer an. Er sagt nichts. Aber am Fuß der Treppe bleibt er stehen und hält dir die Küchentür auf, wie ein Kavalier, und sieht dich an, ruhig, mit einem warmen Blick, in dem keine einzige Frage mehr steckt, nur Vorfreude.
 
 Im Haus ist alles anders. Es ist still, ohne Lärm, bis auf das Babyphone, das er leise gestellt auf die Anrichte gelegt hat. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer, und die Lichterkette am Baum glimmt. Er geht zur Küche, du hörst Geschirr, ein Messer, den Wasserhahn. Du bleibst im Flur stehen, in Strickjacke und dicken Socken, und merkst, dass du nicht weißt, wohin mit dir.
 
@@ -542,7 +542,7 @@ Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fl
 
 Du übst es leise, im Wasserstrahl, wo niemand zuhört. Ein Satz, ein zweiter. Du verwirfst den ersten, weil er zu höflich klingt, den zweiten, weil er zu direkt ist, und merkst, dass du dabei grinst, dass dein Gesicht heiß ist und dein Herz in den Ohren schlägt. Du weißt nicht, was du sagen wirst. Aber du weißt, dass du es sagen wirst.
 
-Du ziehst den grauen Bademantel an, den dicken, der immer an der Tür hängt und aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die lächelt, langsam, mit einem Blick, den du lange nicht an dir gesehen hast.
+Du ziehst den grauen Bademantel an, den dicken, der immer an der Tür hängt und aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die lächelt, langsam, mit einem Blick, der dir selbst gefällt.
 
 Das Schlafzimmer liegt im Dämmerlicht. Die Stehlampe in der Ecke brennt in ihrem tiefen Gelb-Orange, die Jalousien sind unten, das Laminat ist kühl unter deinen nackten Füßen. Der Raum riecht nach frischer Bettwäsche und, ganz schwach, nach Plätzchen, die von unten heraufziehen. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen.
 
@@ -554,7 +554,7 @@ Du schließt sie, leise, mit einem Klicken, das in dem stillen Raum lauter kling
 
 „Komm her.“
 
-Du gehst zu ihm. Er bleibt sitzen, und du stehst vor ihm, die Hände im Bademantelgürtel. Er hebt den Blick, ruhig, mit der Selbstverständlichkeit eines Mannes, der Zeit hat und weiß, dass er sie haben darf.
+Du gehst zu ihm. Er bleibt sitzen, und du stehst vor ihm, die Hände im Bademantelgürtel. Er hebt den Blick, ruhig, mit der Selbstverständlichkeit eines Mannes, der sich alle Zeit der Welt für dich nimmt und es genießt.
 
 „Du hast heute drei Mal gehorcht“, sagt er. „Im Bad, im Auto, in der Küche. Ich habe es gesehen, und ich nehme es nicht als selbstverständlich.“
 

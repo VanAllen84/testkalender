@@ -78,7 +78,7 @@ Die Große steht schon im Flur und streift die Stiefel ab. „Mama, ich habe heu
 
 „Und?“
 
-„Dann hat Papa das Zeichen gemacht. Mit dem Ohr.“ Sie sagt es mit der Würde einer Gutachterin. „Es war ein guter Traum.“
+„Dann hat Papa das Zeichen gemacht. Mit dem Ohr.“ Sie sagt es mit der Würde einer kleinen Königin. „Es war ein guter Traum.“
 
 Er steht in der Küchentür, mit einem Geschirrtuch über der Schulter, und kratzt sich mit zwei Fingern am Ohr, ganz langsam, mit sehr unschuldiger Miene. Die Große kreischt vor Begeisterung.
 
@@ -187,7 +187,7 @@ Du angelst mit den Zehen nach den dicken Socken und gehst die Treppe hinunter, d
 
 „Das habe ich befürchtet.“
 
-Die Große sitzt auf der Arbeitsplatte, die Beine baumelnd, und mustert euch beide mit der Würde einer Gutachterin. „Ich bin Schiedsrichterin heute Abend“, verkündet sie.
+Die Große sitzt auf der Arbeitsplatte, die Beine baumelnd, und mustert euch beide mit dem Charme einer Moderatorin. „Ich bin Schiedsrichterin heute Abend“, verkündet sie.
 
 „Du hast um acht Uhr Dienstschluss.“
 
@@ -394,7 +394,7 @@ Du liest ihn zweimal, im Liegen. Von unten kommt das Gluckern der Kaffeemaschine
 
 „Gut.“ Mehr nicht.
 
-Das Frühstück ist ein langes, weiches Sonntagsfrühstück zu zweit. Er hat den Adventskranz in die Mitte des Esstischs gerückt, alle vier Kerzen brennen, und das Licht liegt weich auf der Eiche. Ihr redet über nichts. Er sieht dich kaum an, und er ist so konsequent damit, dass es dich fast wahnsinnig macht.
+Das Frühstück ist ein langes, weiches Sonntagsfrühstück zu zweit. Er hat den Adventskranz in die Mitte des Esstischs gerückt, alle vier Kerzen brennen, und das Licht liegt weich auf der Eiche. Ihr redet über nichts. Er sieht dich mit Absicht kaum an, mit einem Lächeln im Mundwinkel, und er ist so konsequent damit, dass es dich fast wahnsinnig macht.
 
 Gegen elf bringt Oma die Kinder zurück, mit Handschuhen und einer Tüte Plätzchen.
 

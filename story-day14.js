@@ -56,7 +56,7 @@ Um Punkt fünfzehn Uhr klettert die Große auf die Rückbank. „Mama, Oma hat m
 
 „Das ist dasselbe.“
 
-„Nee“, sagt die Große mit der Würde einer Gutachterin. „Lachen ist freundlicher.“
+„Nee“, sagt die Große mit der Würde einer kleinen Königin. „Lachen ist freundlicher.“
 
 Der Nachmittag zieht sich dunkel und warm. Du schälst Kartoffeln für einen Auflauf, den er mögen wird, und gegen vier zeigt das Küchenfenster nur noch dein Spiegelbild.
 
@@ -206,7 +206,7 @@ Um Punkt fünfzehn Uhr klettert die Große auf die Rückbank und mustert dich im
 
 „Ich gewinne nicht.“
 
-„Noch nicht“, sagt die Große mit der Würde einer Gutachterin. „Aber du hast es vor.“
+„Noch nicht“, sagt die Große mit dem Charme einer Moderatorin. „Aber du hast es vor.“
 
 Der Nachmittag ist ein Montag, wie er sein soll. Die Kleine baut mit dem Zollstock eine Brücke zwischen Sofa und Sessel, die nach zwei Sekunden einstürzt, du backst einen Nudelauflauf mit viel Käse, und um halb fünf zeigt das Küchenfenster nur noch dein Spiegelbild.
 
@@ -318,7 +318,7 @@ Die Große weckst du allein, ohne Kitzelmonster. Es gibt Brummen, eine Decke üb
 
 Du bleibst nicht im Bett. Aber du lässt dir Zeit.
 
-Das Eltern-Kind-Turnen findet in einer kleinen Halle hinter der Kirche statt, wo es nach Gummimatten und Orangenschalen riecht. Zwölf Kinder hüpfen über Bänke und rollen über Matten, gelenkt von einer Übungsleiterin mit Pfeife und unerschütterlicher Heiterkeit. Die Kleine steht am Rand, Pupi fest im Arm, und betrachtet das Chaos mit dem Ernst einer Gutachterin.
+Das Eltern-Kind-Turnen findet in einer kleinen Halle hinter der Kirche statt, wo es nach Gummimatten und Orangenschalen riecht. Zwölf Kinder hüpfen über Bänke und rollen über Matten, gelenkt von einer Übungsleiterin mit Pfeife und unerschütterlicher Heiterkeit. Die Kleine steht am Rand, Pupi fest im Arm, und betrachtet das Chaos mit dem Ernst einer Bauleiterin.
 
 „Pupi hüpf“, sagt sie schließlich. „Ich auch hüpf.“
 
@@ -326,7 +326,7 @@ Sie hüpft. Es ist eher ein Wippen, mit beiden Füßen gleichzeitig, aber mit so
 
 Es ist seltsam, wie entspannend es ist, nichts zu leisten, außer zuzusehen. Du sitzt auf einer Bank an der Wand, die Hände im Schoß, und denkst an Punkt eins auf der Liste.
 
-Danach gehst du ins Café an der Ecke, das du seit Jahren kennst und nie benutzt hast. Die Kleine thront auf einem Hochstuhl vor einem Stück Apfelkuchen, das sie mit beiden Händen bearbeitet. „Kuche! Lecka!“ Du sitzt am Fenster, mit Tee und Streuselkuchen, ohne Handy, ohne Liste, ohne Plan.
+Danach gehst du ins Café an der Ecke, das du seit Jahren kennst und heute zum ersten Mal betrittst. Die Kleine thront auf einem Hochstuhl vor einem Stück Apfelkuchen, das sie mit beiden Händen bearbeitet. „Kuche! Lecka!“ Du sitzt am Fenster, mit Tee und Streuselkuchen, ohne Handy, ohne Liste, ohne Plan.
 
 Der Tee ist heiß. {{w:d14_c}}{{v:d14_v_c}}. Du merkst, dass dein Rücken weich geworden ist. Dass du seit dem Frühstück kein einziges Mal an etwas gedacht hast, das mit Müssen zu tun hat.
 
@@ -362,7 +362,7 @@ Um zehn vor drei setzt du die zerknautschte Kleine ins Auto. Der Parkplatz vor d
 
 „Es war eine Anweisung. Von Papa.“
 
-„Papa weiß, was gut ist“, sagt die Große mit der Würde einer Gutachterin und lehnt sich zurück.
+„Papa weiß, was gut ist“, sagt die Große mit der Gelassenheit einer Meisterin und lehnt sich zurück.
 
 Der Nachmittag ist ein Montag, wie er sein soll. Die Große malt ein Plakat zu den fünf Sinnen, auf dem eine Nase, ein Ohr und ein sehr großes Auge um die Gunst der Betrachter ringen. Die Kleine baut einen Turm und ruft bei jedem Einsturz ein ruhiges „Oh nee“. Du schiebst einen Kartoffelauflauf in den Ofen und merkst, dass du pfeifst.
 
@@ -382,7 +382,7 @@ Er kommt herein, mit kalter Luft und dem Geruch von Winter und Bahnhof, die Wang
 
 „Tut tut!“
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Du spürst ihn bis in die Zehen. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein warmer, und er geht dir durch und durch. Du spürst ihn bis in die Zehen. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
 
 „Hast du die Liste gemacht?“, fragt er leise.
 
@@ -396,7 +396,7 @@ Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein l
 
 Beim Abendessen nennt die Kleine die Kartoffeln „Tatoffel“, er sagt „Kartoffel“, und sie nickt und sagt „Tatoffel“, mit absoluter Überzeugung. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sieht nicht her. Der Fuß bleibt, bis die Teller leer sind, und du merkst, dass du dein Wasserglas mit beiden Händen hältst.
 
-Um neunzehn Uhr bringt er die Kleine nach oben. Die Große liegt neben dir auf dem Sofa und liest dir ihre Sinneszettel noch einmal vor. Er kommt herunter und lehnt sich an die Zimmerecke, die Arme verschränkt, und sieht dich an, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
+Um neunzehn Uhr bringt er die Kleine nach oben. Die Große liegt neben dir auf dem Sofa und liest dir ihre Sinneszettel noch einmal vor. Er kommt herunter und lehnt sich an die Zimmerecke, die Arme verschränkt, und sieht dich an, mit dem Blick eines Mannes, der Zeit hat und sich unendlich auf dich freut. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie liest.
 
 Um zwanzig Uhr bringt ihr sie ins Bett. Sie murmelt etwas von Ohren und Augen und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Zwei Atemzüge, die sich langsam angleichen. Seine Hand legt sich flach an deinen Rücken, und er beugt sich zu deinem Ohr.
 
@@ -410,7 +410,7 @@ Er geht den Flur entlang, ohne sich umzudrehen. Du hörst, wie die Schlafzimmert
 
 Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was hinter der Tür auf dich wartet. Das ist die einzige Regel, und sie fällt dir heute erstaunlich leicht. Du hast den ganzen Tag nichts entschieden, was schwer war, und es hat gewirkt wie ein langes, tiefes Ausatmen.
 
-Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick voller Wärme, den du an dir magst.
 
 Um Viertel nach neun stehst du im Flur vor der Schlafzimmertür, barfuß auf dem kühlen Laminat. Unter der Tür liegt ein schmaler Streifen warmes Gelb-Orange, von der Stehlampe in der Ecke. Du hörst nichts, nur die Lüftung, die leise in den Wänden atmet, und merkst, wie dein Puls bis in die Fingerspitzen klopft.
 

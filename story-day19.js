@@ -60,7 +60,7 @@ Der Nachmittag gehört dem Sofa. Die Kleine schläft, die Große liest unter der
 
 „Schnee“, bestätigt er, und ihr bleibt so sitzen, bis die Große aufblickt und fragt, ob sie heute wirklich bei Oma schlafen darf.
 
-Um sieben holt Oma die Kinder ab, mit Rucksäcken und Hörspiel und einem Blick, der dir nichts sagt und alles. Die Große umarmt dich fest, die Kleine ruft „Mama! Papa! Tschüss! Plätzche!“, und dann fällt die Tür ins Schloss, und das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer, und die Lichterkette glimmt.
+Um sieben holt Oma die Kinder ab, mit Rucksäcken und Hörspiel und einem warmen Blick, der dir sagt: Genießt den Abend. Die Große umarmt dich fest, die Kleine ruft „Mama! Papa! Tschüss! Plätzche!“, und dann fällt die Tür ins Schloss, und das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer, und die Lichterkette glimmt.
 
 „Zwei Stunden“, sagt er. „Ich möchte nichts überstürzen.“
 
@@ -187,7 +187,7 @@ Er lacht leise, schüttelt den Kopf und sagt: „Ich werde langsam anfangen. Und
 
 „Ich habe es gehört.“ Seine Hand legt sich in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
 
-Um sieben holt Oma die Kinder ab, mit Rucksäcken, Hörspiel und einem Blick, der dir nichts sagt und alles. Die Große umarmt dich fest, die Kleine ruft „Mama! Papa! Tschüss! Plätzche!“, und dann fällt die Tür ins Schloss. Das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer, und die Lichterkette glimmt.
+Um sieben holt Oma die Kinder ab, mit Rucksäcken, Hörspiel und einem warmen Blick, der dir sagt: Genießt den Abend. Die Große umarmt dich fest, die Kleine ruft „Mama! Papa! Tschüss! Plätzche!“, und dann fällt die Tür ins Schloss. Das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer, und die Lichterkette glimmt.
 
 „Zwei Stunden“, sagt er.
 
@@ -250,7 +250,7 @@ Du liest ihn zweimal. Er steht am Fenster, im Schlafshirt, die Haare auf einer S
 
 „Bis dahin ist Samstag.“ Das schiefe Lächeln zeigt sich zuerst in seinen Augenwinkeln.
 
-Von oben kommt ein Rumpeln, dann die Stimme der Kleinen: „Mama! Papa! Hunga!“ Das Frühstück wird ein langes, weiches Samstagsfrühstück. Die Große liest den Adventskalender der Schule vor, die Kleine verteilt Honig und ruft „Honi, lecka“, und er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht.
+Von oben kommt ein Rumpeln, dann die Stimme der Kleinen: „Mama! Papa! Hunga!“ Das Frühstück wird ein langes, weiches Samstagsfrühstück. Die Große liest den Adventskalender der Schule vor, die Kleine verteilt Honig und ruft „Honi, lecka“, und er sieht dich mit Absicht nicht an, und ein kleines Lächeln verrät ihn. Er ist so konsequent damit, dass es dich fast wahnsinnig macht.
 
 Gegen elf kommt Oma, mit Zimt, ihren Förmchen von früher und einer Schürze, die du seit Jahren kennst. Die Küche wird zum Schlachtfeld aus Mehl, Teig und Kinderhänden. Oma zeigt der Großen, wie man ausrollt, ohne den Teig zu quälen.
 
@@ -268,7 +268,7 @@ Du nickst nur, und sie reicht dir den nächsten Ausstecher.
 
 Mittags sind die Bleche voll, einige Sterne zu dunkel. „Das ist Charakter“, sagt er und isst drei. Der Nachmittag gehört dem Sofa. Die Kleine schläft, die Große liest unter der grauen Wolldecke, und du sitzt neben ihm, den Kopf an seiner Schulter. Die Lichterkette am Baum glimmt, obwohl es noch hell ist. Seine Hand liegt in deinem Haar, nicht ziehend, nur ruhend, und du merkst, wie du still wirst.
 
-Um sieben holt Oma die Kinder ab, mit Rucksäcken, Hörspiel und einem Blick, der dir nichts sagt und alles. Die Große flüstert dir beim Umarmen ins Ohr: „Viel Spaß mit der Wette.“ Die Kleine ruft: „Mama! Papa! Tschüss! Plätzche!“ Dann fällt die Tür ins Schloss, und das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer.
+Um sieben holt Oma die Kinder ab, mit Rucksäcken, Hörspiel und einem warmen Blick, der dir sagt: Genießt den Abend. Die Große flüstert dir beim Umarmen ins Ohr: „Viel Spaß mit der Wette.“ Die Kleine ruft: „Mama! Papa! Tschüss! Plätzche!“ Dann fällt die Tür ins Schloss, und das Haus ist still. Die Lüftung rauscht in den Wänden, der Boden unter deinen Socken ist kühl wie immer.
 
 „Es ist zehn nach sieben“, sagt er. „Du hast zwei Stunden.“
 

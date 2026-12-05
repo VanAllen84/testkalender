@@ -30,7 +30,7 @@ Um vierzehn Uhr holst du die Kleine bei Oma ab, die schon im Schneeanzug auf dem
 
 Um Punkt fünfzehn Uhr strömen die Kinder wie ein Fluss aus Mützen aus der Schule, lauter, aufgeregter, bunter, weil die Ferien in der Luft liegen. Die Große klettert auf die Rückbank, das Gesicht rot, die Augen glänzend.
 
-„Mama, mir ist ein bisschen schlecht. Aber es ist ein gutes Schlechtsein.“ Sie legt die Hand auf den Bauch, mit der Würde einer Gutachterin. „Hast du das Zeichen noch? Das mit der Hand auf dem Herzen. Falls ich die erste Zeile vergesse.“
+„Mama, mir ist ein bisschen schlecht. Aber es ist ein gutes Schlechtsein.“ Sie legt die Hand auf den Bauch, mit dem Ernst einer Ärztin. „Hast du das Zeichen noch? Das mit der Hand auf dem Herzen. Falls ich die erste Zeile vergesse.“
 
 Du legst im Auto die Hand aufs Herz, und sie nickt zufrieden.
 
@@ -170,7 +170,7 @@ Um zehn vibriert dein Handy. Ein Foto: sein Schreibtisch, daneben ein Zettel mit
 
 „Ich habe sie gar nicht gestellt.“
 
-Der letzte Arbeitstag vor den Feiertagen besteht aus Plätzchen in der Kaffeeküche und einer Stimmung, in der niemand mehr etwas Ernsthaftes tut. Du rechnest im Kopf: Krippenspiel um Viertel nach fünf, Heimkommen gegen sieben, Kinder bis halb neun. Vier Stunden, die du ihm nicht schenken wirst.
+Der letzte Arbeitstag vor den Feiertagen besteht aus Plätzchen in der Kaffeeküche und einer Stimmung, in der niemand mehr etwas Ernsthaftes tut. Du rechnest im Kopf: Krippenspiel um Viertel nach fünf, Heimkommen gegen sieben, Kinder bis halb neun. Vier Stunden, bis der Abend euch gehört.
 
 Gegen zwölf kommt noch eine Nachricht. „Ich sitze heute Abend links von dir. Das ist die Seite, an der meine Hand liegt. Ich sage das nur, damit du es weißt.“
 
@@ -326,7 +326,7 @@ Um vierzehn Uhr holst du die Kleine bei Oma ab, die schon im Schneeanzug auf dem
 
 Um Punkt fünfzehn Uhr strömen die Kinder wie ein Fluss aus Mützen aus der Schule, aufgeregter als sonst, weil die Ferien in der Luft liegen. Die Große klettert auf die Rückbank, das Gesicht rot, die Augen glänzend.
 
-„Mama, mir ist ein bisschen schlecht. Es ist ein gutes Schlechtsein.“ Sie legt die Hand auf den Bauch, mit der Würde einer Gutachterin. „Wenn ich die erste Zeile vergesse …“
+„Mama, mir ist ein bisschen schlecht. Es ist ein gutes Schlechtsein.“ Sie legt die Hand auf den Bauch, mit der Würde einer kleinen Königin. „Wenn ich die erste Zeile vergesse …“
 
 „Hand aufs Herz.“
 
@@ -344,7 +344,7 @@ Um halb fünf kniet er im Wohnzimmer vor der Großen und befestigt die Pappflüg
 
 „Das weiß ich“, sagt sie milde und küsst ihn schnell auf die Nase.
 
-Als er aufsteht, sieht er dich an. Es ist ein ruhiger Blick, ohne zu lächeln, und er sitzt. Du spürst ihn bis in die Zehen, mitten zwischen Gummibändern und Goldpapier. Er sagt nichts. Er wendet sich ab und hilft der Kleinen in den Schneeanzug, und du merkst, dass du den Zettel in deiner Manteltasche mit zwei Fingern festhältst.
+Als er aufsteht, sieht er dich an. Es ist ein ruhiger, warmer Blick, und er trifft genau dorthin, wo du ihn spüren willst. Du spürst ihn bis in die Zehen, mitten zwischen Gummibändern und Goldpapier. Er sagt nichts. Er wendet sich ab und hilft der Kleinen in den Schneeanzug, und du merkst, dass du den Zettel in deiner Manteltasche mit zwei Fingern festhältst.
 
 Die Kirche im Nachbarort riecht nach {{w:d22_mantel}}, die Fenster sind beschlagen. Ihr sitzt in der vierten Reihe, Oma und Opa außen, du, er, die Kleine zwischen euch auf deinem Schoß. Neben dir liegt seine Hand auf seinem Knie, ruhig, groß, und du starrst sie an und denkst an nichts, was in eine Kirche gehört.
 
@@ -366,7 +366,7 @@ Nach dem Spiel rennt die Große durch die Bänke, die Flügel schief, der Stern 
 
 Zu Hause wird es still, so wie es nach etwas Großem still wird. Die Große sitzt im Engelskostüm am Esstisch und isst Nudeln mit Butter und erzählt zum dritten Mal vom Moment mit dem Ohr. Die Kleine ist so müde, dass sie mit der Gabel in der Hand fast einnickt, und er bringt sie um halb sieben nach oben. Du hörst von unten die Frage nach Pupi, nur halb, dann nichts.
 
-Die Große liegt später in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß, und fragt, ob man in den Ferien jeden Tag Plätzchen essen darf. „Verhandelbar“, sagst du, und sie grinst über beide Ohren. Er bleibt an der Zimmerecke stehen und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Dann bringt ihr sie nach oben, die Decke wie einen Umhang um die Schultern. Sie murmelt etwas von Flügeln und Sternen und dreht sich zur Wand, und er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus.
+Die Große liegt später in die graue Wolldecke gewickelt auf dem Sofa, den Kopf auf deinem Schoß, und fragt, ob man in den Ferien jeden Tag Plätzchen essen darf. „Verhandelbar“, sagst du, und sie grinst über beide Ohren. Er bleibt an der Zimmerecke stehen und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der sich alle Zeit der Welt für dich nimmt und es genießt. Dann bringt ihr sie nach oben, die Decke wie einen Umhang um die Schultern. Sie murmelt etwas von Flügeln und Sternen und dreht sich zur Wand, und er streicht ihr einmal über die Haare. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus.
 
 Er sagt nichts. Seine Hand legt sich flach an deinen Rücken, und er schiebt dich sanft, aber bestimmt die Treppe hinunter. Du lässt dich schieben.
 
@@ -394,7 +394,7 @@ Dann stehst du auf der Treppe. Du hast nicht entschieden, aufzustehen. Du bist e
 
 Die Schlafzimmertür ist angelehnt. Dahinter ist es dunkel, so dunkel, wie es in diesem Haus selten wird, weil er sogar die Stehlampe ausgeschaltet hat. Durch den Türspalt fällt ein dünner Streifen Flurlicht auf das kühle Laminat, und mitten in diesem Streifen liegt, wie hingelegt, ein dunkelroter Stoffbeutel mit Kordel. Er hat ihn doch vorbereitet. Er hat gelogen, und du lächelst im Dunkeln.
 
-Du bückst dich und nimmst ihn auf, weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten. Drinnen hörst du ihn atmen, an der Wand neben der Kommode, schwer und gleichmäßig, wie jemand, der gegen etwas anarbeitet und es nicht zeigen will.
+Du bückst dich und nimmst ihn auf, weich und ein wenig kühl, und darunter spürst du die festen Kanten der Karten. Drinnen hörst du ihn atmen, an der Wand neben der Kommode, schwer und gleichmäßig, wie jemand, der sich mühsam beherrscht, weil er sich so sehr auf dich freut.
 
 Du holst tief Luft. Du fährst mit den Fingerspitzen über den Stoff, und in dir wird es ganz still und ganz weit.
 

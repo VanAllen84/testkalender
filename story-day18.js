@@ -98,7 +98,7 @@ Es ist stockdunkel auf dem Flur, nur das Licht der Taschenlampe liegt gesenkt au
 
 „Du hast eine Burg gebaut. Im Dunkeln. Mit Wäscheklammern. Das war für uns alle.“ Du legst die Hand an seine Wange. Sie ist kalt vom langen Tag. „Heute bist du dran. Du gibst so viel, jede Woche, und ich nehme es manchmal, ohne etwas zurückzugeben, das nur dir gehört. Deshalb möchte ich dir heute die ganze Nacht schenken. Nicht für mich, für dich. Alles, was du willst, so lange du willst.“
 
-Er sieht dich an, und im Halbdunkel ist sein Gesicht schwer zu lesen. Dann legt er die Hand über deine und schließt die Augen, nur für einen Moment. „Ich weiß nicht, ob ich so lange wach bleibe.“
+Er sieht dich an, und im Halbdunkel liegt in seinem Gesicht eine so stille Zärtlichkeit, dass du kurz die Luft anhältst. Dann legt er die Hand über deine und schließt die Augen, nur für einen Moment. „Ich weiß nicht, ob ich so lange wach bleibe.“
 
 „Dann wecke ich dich.“
 
@@ -232,7 +232,7 @@ Er kommt herein, mit kalter Luft, {{p:d18_p_geruch}}, den Rucksack über der Sch
 
 „Gut!“, entscheidet sie und rutscht auf seine Schulter, mit beiden Händen in seinen Haaren.
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, mit etwas Unausgesprochenem in den Augen, und du spürst den Blick bis in die Zehen. Dann kommt er an dir vorbei, ganz dicht, und flüstert in dein Ohr: „Fünf zu eins. Ich zähle immer noch.“
+Er sieht dich über ihren Kopf hinweg an, ruhig, mit einem verheißungsvollen Funkeln in den Augen, und du spürst den Blick bis in die Zehen. Dann kommt er an dir vorbei, ganz dicht, und flüstert in dein Ohr: „Fünf zu eins. Ich zähle immer noch.“
 
 „Du hast gerade gegähnt. Hinter der Hand.“
 
@@ -358,7 +358,7 @@ Um Punkt fünfzehn Uhr stehst du mit dem Auto vor der Schule. {{p:d18_p_schule2}
 
 „Weil Papa und ich heute Abend etwas vorhaben. Erwachsenensachen.“
 
-Sie überlegt mit der Würde einer Gutachterin. „Ihr habt wieder eine Wette.“
+Sie überlegt mit der Strenge einer Lehrerin. „Ihr habt wieder eine Wette.“
 
 „Eine ganz kleine.“
 
@@ -378,7 +378,7 @@ Er kommt um Viertel nach vier. Du hörst den Schlüssel, das Rascheln des Rucksa
 
 „Genau, hu.“
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein so zärtlicher, dass er dich ganz weich macht. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm, genau auf die Stelle, die seit Tagen verspannt ist.
 
 „Hast du gegessen?“, fragt er leise.
 
@@ -386,7 +386,7 @@ Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein l
 
 „Gut.“ Mehr sagt er nicht und geht mit der Kleinen ins Esszimmer.
 
-Das Abendessen ist früh, damit die Kinder rechtzeitig ins Bett kommen. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
+Das Abendessen ist früh, damit die Kinder rechtzeitig ins Bett kommen. Er sieht dich mit voller Absicht nicht an und lächelt dabei in sein Glas. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
 
 Um Viertel nach sieben übernimmt er das Zubettgehen, ohne ein Wort zu verlieren: Zähne, Schlafanzug, ein Hörspiel mit Kopfhörern für die Große, ein schief gesungenes Lied für die Kleine. Du stehst im Türrahmen. Die Große sieht an ihm vorbei zu dir und flüstert: „Viel Spaß mit der Wette.“ Dann streckt sie die Arme nach ihm aus, er drückt sie kurz an sich und sagt etwas in ihr Ohr, das du nicht hörst. Sie nickt ernst.
 

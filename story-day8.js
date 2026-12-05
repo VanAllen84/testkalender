@@ -60,7 +60,7 @@ Sie strahlt, schnallt sich an und beugt sich vor. „Mama, du siehst anders aus.
 
 Du lachst, und das Lachen kommt tief aus dem Bauch. „Das nehme ich als Kompliment.“
 
-„Ist auch eins“, sagt die Große mit der Würde einer Gutachterin und lehnt sich zurück.
+„Ist auch eins“, sagt die Große mit dem Ernst einer Professorin und lehnt sich zurück.
 
 Der Nachmittag zieht sich dunkel und warm. Die Große malt einen Stern für das Adventsfenster, der größer ist als das Fenster, die Kleine wirft, wenn ein Turm einstürzt, ein ruhiges „Oh nee“ in den Raum, und du kochst. Der Duft von Muskat und Ingwer hängt im ganzen Erdgeschoss.
 
@@ -68,7 +68,7 @@ Gegen halb fünf kommt er die Treppe herunter, den Laptop zugeklappt, das Hemd a
 
 Du hältst den Löffel an. „Ich erinnere mich.“
 
-„Du hast deine Handschuhe vergessen. Ich habe dir meine gegeben und selbst keine gehabt.“
+„Ich habe dir damals meine Handschuhe gegeben und selbst keine gehabt.“
 
 „Du hast zwei Stunden lang so getan, als würdest du nicht frieren. Du hattest blaue Lippen.“
 
@@ -246,7 +246,7 @@ Du hältst das Lenkrad etwas fester. „Hat er das?“
 
 „Und was glaubst du?“
 
-{{p:d8_p_n_gutachter}} mit der Würde einer Gutachterin. „Das ist doch klar.“
+{{p:d8_p_n_gutachter}} mit der Miene einer Detektivin. „Das ist doch klar.“
 
 „Das ist klar.“
 
@@ -424,7 +424,7 @@ Du lachst und lockerst die Schultern. Sie sind seit einer Stunde bis zu den Ohre
 
 Der Nachmittag zieht sich dunkel und warm. Du kochst, und der Duft nach Muskat und Ingwer hängt im ganzen Erdgeschoss. Gegen vier zeigt das Küchenfenster nur noch dein Spiegelbild.
 
-Er kommt erst gegen halb fünf herunter. Du hörst die Treppe, jede Stufe einzeln, und dein Rücken weiß schon, dass er hinter dir steht, bevor er etwas sagt. Er sagt auch nichts. Er legt die Hand in deinen Nacken, fest, ruhig, genau auf die Stelle, die seit Tagen verspannt ist, und lässt sie dort, so lange, wie ein Mensch braucht, um in einen Topf zu sehen. Dann geht er zu den Kindern, hebt die Kleine hoch und deckt den Tisch. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht.
+Er kommt erst gegen halb fünf herunter. Du hörst die Treppe, jede Stufe einzeln, und dein Rücken weiß schon, dass er hinter dir steht, bevor er etwas sagt. Er sagt auch nichts. Er legt die Hand in deinen Nacken, fest, ruhig, genau auf die Stelle, die seit Tagen verspannt ist, und lässt sie dort, so lange, wie ein Mensch braucht, um in einen Topf zu sehen. Dann geht er zu den Kindern, hebt die Kleine hoch und deckt den Tisch. Er sieht dich absichtlich nicht an, mit einem winzigen Lächeln im Mundwinkel, und er ist so konsequent damit, dass es dich fast wahnsinnig macht.
 
 Das Abendessen ist laut und warm. Die Große erzählt {{p:d8_p_f_essen}}, die Kleine löffelt mit beiden Händen und nennt es „heiß“. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, schwer, ohne Hast. Der Fuß bleibt, bis die Schüsseln leer sind, und dein Löffel ist nicht mehr ganz gerade.
 
@@ -436,7 +436,7 @@ Das Abendessen ist laut und warm. Die Große erzählt {{p:d8_p_f_essen}}, die Kl
 
 „Schön“, sagt die Kleine mit einem Ernst, der dir die Kehle eng macht.
 
-„Sehr schön“, sagt er leise. Er sieht dich dabei an, zum ersten Mal an diesem Tag, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Du spürst ihn bis in die Zehen.
+„Sehr schön“, sagt er leise. Er sieht dich dabei an, zum ersten Mal an diesem Tag, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein warmer, und er geht dir durch und durch. Du spürst ihn bis in die Zehen.
 
 Um neunzehn Uhr folgt er der Kleinen die Treppe hinauf. Die Große steht am Wohnzimmerfenster, die Nase an der Scheibe, und zählt laut. {{p:d8_p_f_hellen}} Du stellst dich neben sie, den Arm um ihre Schultern, {{p:d8_p_f_himmel}} Das Glas ist kalt, der Atem beschlägt es.
 
@@ -460,7 +460,7 @@ Du öffnest den Mund. Er hebt einen Finger, nur einen. „Keine Fragen.“
 
 Du schließt den Mund wieder. Er nickt, sehr zufrieden, und geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst im Flur zurück, mit einem Herzschlag, der so laut ist, dass er die Kinder wecken müsste.
 
-Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorhat. Das ist die erste Regel, und es ist erstaunlich schwer. Du denkst stattdessen {{p:d8_p_f_dusche}}, dass er seit Tagen bei jeder Gelegenheit etwas von Kälte gesagt hat. Du ziehst die weiche Leggings an und den großen grauen Pullover, den er neulich im Flur liegen gelassen hat. Er riecht nach ihm. Im Spiegel der Ankleide siehst du eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorhat. Das ist die erste Regel, und es ist erstaunlich schwer. Du denkst stattdessen {{p:d8_p_f_dusche}}, dass er seit Tagen bei jeder Gelegenheit etwas von Kälte gesagt hat. Du ziehst die weiche Leggings an und den großen grauen Pullover, den er neulich im Flur liegen gelassen hat. Er riecht nach ihm. Im Spiegel der Ankleide siehst du eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick voller Wärme, den du an dir magst.
 
 Um zwanzig vor neun sitzt du auf der Bettkante. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Socken. Auf dem Bett, genau in der Mitte, liegt etwas, das heute früh noch nicht dort lag: ein schlichter Stoffbeutel, dunkelrot, mit einer Kordel zugezogen. Daneben ein kleines, flaches Kästchen in mattschwarzem Papier, mit einer schmalen Schleife. Und obenauf ein Zettel in seiner Schrift, die immer aussieht, als hätte sie es eilig.
 

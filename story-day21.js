@@ -36,7 +36,7 @@ An der Kasse vibriert dein Handy. Ein Foto von ihm, aus dem Zugfenster: „Ich f
 
 „Zu Hause wird es auch gemütlich. Wir bauen Laternen.“
 
-Mittags schläft die Kleine. Du setzt dich aufs Sofa, ziehst die graue Wolldecke über die Knie und denkst daran, wie oft du hier gesessen hast, mit einem Kind im Arm, mit Wäsche auf dem Schoß, mit ihm neben dir, erschöpft, lachend, manchmal beides. Es ist der Ort, an dem euer Leben stattfindet, und du hast ihn nie als etwas Besonderes betrachtet. Heute tust du es. Vielleicht weil du seit Wochen lernst, hinzusehen.
+Mittags schläft die Kleine. Du setzt dich aufs Sofa, ziehst die graue Wolldecke über die Knie und denkst daran, wie oft du hier gesessen hast, mit einem Kind im Arm, mit Wäsche auf dem Schoß, mit ihm neben dir, erschöpft, lachend, manchmal beides. Es ist der Ort, an dem euer Leben stattfindet, und du hast ihn nie als etwas Besonderes betrachtet. Heute tust du es. Vielleicht, weil in diesem Dezember so viel Schönes darin passiert ist.
 
 Um Punkt fünfzehn Uhr stehst du vor der Schule, im Ballett aus Daunenjacken und Elterntaxis, und als die Kinder wie ein Fluss aus Mützen herausströmen, klettert die Große auf die Rückbank.
 
@@ -290,7 +290,7 @@ Um Punkt fünfzehn Uhr stehst du vor der Schule, im Ballett aus Daunenjacken und
 
 „Ich weiß gar nichts.“
 
-„Doch“, sagt die Große mit der Würde einer Gutachterin. „Aber du sagst es nicht.“
+„Doch“, sagt die Große mit der Gelassenheit einer Meisterin. „Aber du sagst es nicht.“
 
 Der Nachmittag ist ein Montag, wie er sein soll, und doch ist alles ein bisschen weicher. Die Große bastelt ihre Laterne fertig, aus einem Marmeladenglas und Transparentpapier, die Kleine sortiert Teelichter nach Farben, die nur sie kennt, und ruft bei jedem Fehlgriff ein ruhiges „Oh nee“. Du kochst.
 
@@ -302,7 +302,7 @@ Er kommt herein, mit kalter Luft und {{w:d21_geruch}}, den Rucksack über der Sc
 
 „Die längste“, sagt er. „Und wir sind bereit.“
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein warmer, und er geht dir durch und durch. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken.
 
 „Hast du gesessen?“, fragt er leise.
 
@@ -316,7 +316,7 @@ Die Kleine steht mit offenem Mund davor, Pupi im Arm. „Schön“, flüstert si
 
 „Sehr schön“, sagt er leise, und er sieht dabei nicht das Licht an.
 
-Beim Abendessen sieht der Garten durch die Jalousien aus, als hätte jemand Sterne auf die Erde gestellt. Er sieht dich nicht an. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
+Beim Abendessen sieht der Garten durch die Jalousien aus, als hätte jemand Sterne auf die Erde gestellt. Er schaut mit Absicht an dir vorbei, und das kleine Lächeln, das er sich verkneift, verrät ihn. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis die Teller leer sind.
 
 Um neunzehn Uhr bringt er die Kleine ins Bett. Du hörst ihr Stimmchen: „Lich an?“ Und seine Antwort, ruhig und tief: „Die ganze Nacht, Maus.“
 
@@ -326,7 +326,7 @@ Die Große sitzt am Fenster, die Nase an der Scheibe, und zählt die Laternen im
 
 „Dann klappt es.“ Sie nickt, sehr zufrieden. „Papa hat gesagt, in der längsten Nacht passiert alles langsamer. Damit man es merkt.“
 
-Er lehnt im Türrahmen, die Arme verschränkt, und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie zählt weiter.
+Er lehnt im Türrahmen, die Arme verschränkt, und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und jede Minute davon mit dir verbringen will. Die Wärme sinkt dir von den Schultern abwärts in den Körper. Die Große merkt nichts. Sie zählt weiter.
 
 Um halb neun schickt ihr sie nach oben, die Decke wie einen Umhang um die Schultern. Sie murmelt etwas von Wünschen und Sekunden und dreht sich zur Wand. Im Flur bleibt ihr stehen und lauscht, ob wirklich alles friedlich ist im Haus. Seine Hand legt sich flach an deinen Rücken, und er beugt sich zu deinem Ohr.
 
@@ -338,7 +338,7 @@ Um halb neun schickt ihr sie nach oben, die Decke wie einen Umhang um die Schult
 
 Er geht die Treppe hinunter, ohne sich umzudrehen, und du bleibst mit einem Herzschlag zurück, der so laut ist, dass er die Kinder wecken müsste.
 
-Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorbereitet hat. Das ist die einzige Regel, und sie fällt dir heute erstaunlich schwer, weil dein Körper längst Bescheid weiß. Du weißt es seit der Viertelstunde auf dem Polster, und du schämst dich nicht dafür, nur dein Herz klopft. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn an die Fliesen. Du denkst nicht darüber nach, was er vorbereitet hat. Das ist die einzige Regel, und sie fällt dir heute erstaunlich schwer, weil dein Körper längst Bescheid weiß. Du weißt es seit der Viertelstunde auf dem Polster, und du schämst dich nicht dafür, nur dein Herz klopft. Du ziehst den grauen Bademantel an, den dicken, der aussieht wie ein Schlafsack mit Ärmeln. Im Spiegel siehst du eine Frau mit nassen Haaren und geröteten Wangen, die langsam lächelt, mit einem Leuchten im Blick, das dir an dir selbst gefällt.
 
 Um zehn nach neun gehst du die hölzerne Treppe hinunter, barfuß, die Hand am Geländer. Der Boden ist kühl unter deinen Sohlen, und die Lüftung atmet leise in den Wänden. Aus dem Wohnzimmer fällt ein schmaler Streifen warmes Licht auf den Flurboden, und dazu kommt ein Geräusch, das du erst im Näherkommen erkennst: das leise Prasseln eines Feuers, das keins ist.
 

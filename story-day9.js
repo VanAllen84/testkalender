@@ -120,7 +120,7 @@ Seine Hand legt sich auf deinen Nacken, warm, ruhig. „Ich habe auch ein Progra
 
 „Weil ich dich kenne.“
 
-Du schweigst. Es stimmt. Es gibt etwas, das dir seit ein paar Tagen im Kopf herumgeht, ein Gedanke, den du nicht ausgesprochen hast, weil du ihn für zu kitschig, zu albern oder zu mutig hältst. Du hast ihn heute Mittag im Büro auf dem Handy nachgeschlagen und dann den Browserverlauf gelöscht, wie ein Teenager.
+Du schweigst. Es stimmt. Es gibt etwas, das dir seit ein paar Tagen im Kopf herumgeht, ein Gedanke, den du bisher für dich behalten hast, weil er dir fast zu schön und zu mutig vorkam. Du hast ihn heute Mittag im Büro auf dem Handy nachgeschlagen und dann den Browserverlauf gelöscht, wie ein Teenager.
 
 „Ich habe etwas“, sagst du leise. „Du darfst nicht lachen.“
 
@@ -256,7 +256,7 @@ Um neunzehn Uhr folgt er der Kleinen nach oben. Die Große nutzt ihre letzte Stu
 
 „Das ist eine solide Haltung“, sagt er, ein winziges bisschen rauer als sonst. „Ich schaue nur auf die Technik.“
 
-Um zwanzig Uhr deckst du die Große zu, er streicht ihr einmal über die Haare, und sie murmelt etwas von Turnen und der Lehrerin. Im Flur sieht er dich an, und es ist kein Lächeln in seinem Gesicht, sondern etwas Konzentrierteres. „Zwanzig Minuten. Wohnzimmer. Die Decke liegt schon da.“
+Um zwanzig Uhr deckst du die Große zu, er streicht ihr einmal über die Haare, und sie murmelt etwas von Turnen und der Lehrerin. Im Flur sieht er dich an, und in seinen Augen liegt ein ernstes, warmes Leuchten, ganz auf dich gerichtet. „Zwanzig Minuten. Wohnzimmer. Die Decke liegt schon da.“
 
 Als du wieder nach unten kommst, hat er die Lichterkette am Baum angeschaltet und die Lampen gedimmt. Die Decke liegt mitten im Raum, daneben zwei Gläser Wasser. Er steht in Jogginghose und dunklem Shirt da, mit dem Gesicht eines Mannes, der sich vorgenommen hat, nicht zu lächeln.
 
@@ -330,7 +330,7 @@ Gegen eins vibriert dein Handy. „Mittagspause. Ich esse im Stehen. Ich habe ke
 
 Du antwortest nicht. Du legst das Handy mit dem Display nach unten auf den Tisch und merkst, dass dein Nacken warm wird, genau an der Stelle, an der heute Morgen im Flur seine Hand lag.
 
-Um vierzehn Uhr stehst du in deinem Flur. Von oben hörst du seine Stimme, sachlich, der Tonfall für Kollegen. Du gehst zum Nachbarhaus. Oma gibt dir die Kleine, den Schneeanzug schon halb an. „Sie war heute früh wach. Aber still.“ Ein kurzes Nicken, ein Blick, der nichts fragt.
+Um vierzehn Uhr stehst du in deinem Flur. Von oben hörst du seine Stimme, sachlich, der Tonfall für Kollegen. Du gehst zum Nachbarhaus. Oma gibt dir die Kleine, den Schneeanzug schon halb an. „Sie war heute früh wach. Aber still.“ Ein kurzes Nicken, ein warmer Blick, der dir sagt, dass alles gut ist.
 
 „Mama da!“, ruft die Kleine und drückt dir die Nase an den Hals. „Ella Wackel!“ Sie zeigt auf ihren Mund, wo sie keinen einzigen Zahn locker hat, und wackelt mit dem Finger. „Heut raus!“
 
@@ -356,7 +356,7 @@ Als er in die Küche geht, um Wasser zu holen, folgst du ihm.
 
 „Ich habe es noch nicht aufgeschrieben“, sagst du leise. „Ich weiß nicht, wie ich es nennen soll.“
 
-Er lehnt sich an die Arbeitsplatte und sieht dich an, ruhig, ohne den Anflug eines Lächelns. „Du musst es nicht nennen. Du kannst es beschreiben. Oder zeichnen. Ich verstehe Skizzen.“ Jetzt zuckt sein Mundwinkel doch. „Aber nur, wenn sie ordentlich sind.“
+Er lehnt sich an die Arbeitsplatte und sieht dich an, ruhig, mit warmen, ganz auf dich gerichteten Augen. „Du musst es nicht nennen. Du kannst es beschreiben. Oder zeichnen. Ich verstehe Skizzen.“ Jetzt zuckt sein Mundwinkel doch. „Aber nur, wenn sie ordentlich sind.“
 
 Du lachst, und er lässt dich einen Moment lachen. Dann sagt er leiser: „Ich möchte nur wissen, was du dir wünschst. Nicht, was du glaubst, dass ich hören will. Und ich verspreche dir, dass ich nicht lache.“
 
@@ -376,7 +376,7 @@ Als er die Treppe herunterkommt, stehst du im Flur, den Zettel zwischen zwei Fin
 
 „Du hast gesagt, nicht später.“
 
-„Das habe ich gesagt.“ Er nimmt den Zettel, ohne ihn zu öffnen, und steckt ihn tief in die Hosentasche. „Danke.“ Er sieht dich noch einen Moment an, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf, und geht dann ins Wohnzimmer, wo die Große mit dem Marmeladenglas wartet.
+„Das habe ich gesagt.“ Er nimmt den Zettel, ohne ihn zu öffnen, und steckt ihn tief in die Hosentasche. „Danke.“ Er sieht dich noch einen Moment an, mit dem Blick eines Mannes, der sich alle Zeit der Welt für dich nimmt und es genießt, und geht dann ins Wohnzimmer, wo die Große mit dem Marmeladenglas wartet.
 
 Um zwanzig Uhr bringt ihr sie nach oben. Sie legt das Glas auf den Nachttisch, den Zettel daneben, und sieht dich ernst an, mit dem Gesicht einer Frau, die Verantwortung übernommen hat. „Mama, du verrätst nichts.“
 
@@ -390,7 +390,7 @@ Im Flur legt sich seine Hand flach an deinen Rücken. Er beugt sich zu deinem Oh
 
 „Den lese ich oben. Nicht früher.“
 
-Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn gegen die Fliesen. Du denkst nicht darüber nach, was auf dem Zettel steht. Das ist die einzige Regel, die du dir selbst gegeben hast, und sie funktioniert nicht besonders gut. Du ziehst eine weiche Leggings an und das graue Shirt, das du zum Schlafen trägst, und siehst im Spiegel der Ankleide eine Frau mit nassen Haaren, die langsam lächelt, mit einem Blick, den du lange nicht an dir gesehen hast.
+Das Wasser läuft heiß über deine Schultern, und du lehnst die Stirn gegen die Fliesen. Du denkst nicht darüber nach, was auf dem Zettel steht. Das ist die einzige Regel, die du dir selbst gegeben hast, und sie fällt dir erstaunlich schwer, weil die Vorfreude so laut ist. Du ziehst eine weiche Leggings an und das graue Shirt, das du zum Schlafen trägst, und siehst im Spiegel der Ankleide eine Frau mit nassen Haaren, die langsam lächelt, mit einem Leuchten im Blick, das dir an dir selbst gefällt.
 
 Um zehn Minuten vor zehn sitzt du auf der Bettkante. Die Stehlampe brennt in ihrem tiefen Gelb-Orange, das Laminat ist kühl unter deinen Socken. Zwischen den Kissen liegt der Beutel, dunkelrot, mit einer Kordel zugezogen. Du siehst ihn an. Du berührst ihn nicht.
 

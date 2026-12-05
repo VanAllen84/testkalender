@@ -56,9 +56,9 @@ Um Punkt fünfzehn Uhr klettert die Große auf die Rückbank. „Mama, wir haben
 
 „Gefällt es dir?“
 
-„Ja“, sagt die Große mit der Würde einer Gutachterin und lehnt sich zurück.
+„Ja“, sagt die Große mit der Gründlichkeit einer Reporterin und lehnt sich zurück.
 
-Zu Hause versinkt die Küche innerhalb von zehn Minuten in weißem Staub. Die Kleine knetet mit beiden Händen und verkündet: „Bao! Kuchen!“, steckt ein Stück in den Mund, spuckt es wieder aus und sieht dich vorwurfsvoll an. „Deko Bäh“, fasst sie zusammen.
+Zu Hause versinkt die Küche innerhalb von zehn Minuten in weißem Staub. Die Kleine knetet mit beiden Händen und verkündet: „Bao! Kuchen!“, steckt ein Stück in den Mund, spuckt es wieder aus und sieht dich empört an. „Deko Bäh“, fasst sie zusammen.
 
 Gegen halb fünf hörst du den Schlüssel. Er kommt herein, mit kalter Luft und {{w:d11_geruch}}, den Rucksack über der Schulter, {{w:d11_haare}}. Er sieht müde aus, wie jeden Freitag, aber etwas in seinem Gesicht verändert sich, als er dich sieht. Die Kleine ist schon unterwegs, mit mehlbestäubten Händen.
 
@@ -214,7 +214,7 @@ Um Punkt fünfzehn Uhr beugt sich die Große auf der Rückbank nach vorn, noch b
 
 „Und?“
 
-„Du bist eine gute Rätslerin“, sagt die Große mit der Würde einer Gutachterin. „Nur beim Schokolade-Rätsel hat er dich reingelegt. Er hat mir sein Handy gezeigt. Ich darf nicht sagen, was auf dem Foto war.“
+„Du bist eine gute Rätslerin“, sagt die Große mit der Sicherheit einer Expertin. „Nur beim Schokolade-Rätsel hat er dich reingelegt. Er hat mir sein Handy gezeigt. Ich darf nicht sagen, was auf dem Foto war.“
 
 „Welches Foto?“
 
@@ -360,7 +360,7 @@ Um Punkt fünfzehn Uhr strömen die Kinder aus der Schule wie ein Fluss aus Müt
 
 Du lachst und lockerst die Schultern, die seit Stunden bis zu den Ohren hochgezogen sind.
 
-Der Nachmittag gehört dem Salzteig. Die Küche versinkt in weißem Staub, die Kleine knetet mit beiden Händen und verkündet „Bao! Kuchen!“, steckt ein Stück in den Mund, spuckt es aus und sieht dich vorwurfsvoll an. „Bäh!“ „Das ist Deko.“ „Deko Bäh“, fasst sie zusammen.
+Der Nachmittag gehört dem Salzteig. Die Küche versinkt in weißem Staub, die Kleine knetet mit beiden Händen und verkündet „Bao! Kuchen!“, steckt ein Stück in den Mund, spuckt es aus und sieht dich empört an. „Bäh!“ „Das ist Deko.“ „Deko Bäh“, fasst sie zusammen.
 
 Um halb fünf hörst du den Schlüssel.
 
@@ -372,7 +372,7 @@ Er kommt herein, mit kalter Luft und {{w:d11_geruch}}, den Rucksack über der Sc
 
 {{w:d11_papa_f}}
 
-Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm.
+Er sieht dich über ihren Kopf hinweg an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein so zärtlicher, dass er dich ganz weich macht. Dann geht er an dir vorbei, ganz dicht, und seine Hand legt sich einen Atemzug lang in deinen Nacken, fest, warm.
 
 „Hast du gegessen?“, fragt er leise. „Und Wasser?“
 
@@ -382,7 +382,7 @@ Er sieht dich über ihren Kopf hinweg an, ruhig, ohne zu lächeln. Es ist kein l
 
 Beim Abendessen, Pizza, stellt er unter dem Tisch seinen Fuß gegen deinen, fest, ruhig, ohne Hast. Er sagt nichts, er sieht nicht her. Der Fuß bleibt, bis die Pizza aufgegessen ist, und du merkst, dass du dein Wasserglas mit beiden Händen hältst.
 
-Um neunzehn Uhr bringt ihr die Kleine ins Bett. Weil morgen kein Schultag ist, darf die Große länger aufbleiben. Sie liegt eingewickelt in die graue Wolldecke auf dem Sofa, den Kopf auf deinem Schoß, und sieht einen alten Trickfilm mit sprechenden Tieren. Er setzt sich auf die Couchecke gegenüber, schlägt ein Bein über das andere und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und weiß, dass er sie haben darf. Die Lichterkette am Baum glimmt, die Lüftung atmet leise in den Wänden. Die Große merkt nichts.
+Um neunzehn Uhr bringt ihr die Kleine ins Bett. Weil morgen kein Schultag ist, darf die Große länger aufbleiben. Sie liegt eingewickelt in die graue Wolldecke auf dem Sofa, den Kopf auf deinem Schoß, und sieht einen alten Trickfilm mit sprechenden Tieren. Er setzt sich auf die Couchecke gegenüber, schlägt ein Bein über das andere und sieht dich an, ganz selbstverständlich, mit dem Blick eines Mannes, der Zeit hat und jede Minute davon mit dir verbringen will. Die Lichterkette am Baum glimmt, die Lüftung atmet leise in den Wänden. Die Große merkt nichts.
 
 Gegen Viertel nach acht rutscht ihr der Kopf zur Seite. Er formt lautlos mit den Lippen: „Sie schläft.“ Ihr seht den Film noch zu Ende, dann schickt ihr sie nach oben. Im Kinderzimmer deckst du sie zu, er streicht ihr einmal über die Haare.
 

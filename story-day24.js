@@ -100,7 +100,7 @@ Gegen halb vier räuspert er sich. „Ich glaube, ich habe etwas gehört“, sag
 
 „Ich komme mit“, sagt der Onkel und steht auf, mit der trockenen Miene eines Mannes, der nie einen Plan hatte, sondern immer schon alles wusste. „Damit dem Papa unterwegs nichts passieren kann.“
 
-Die beiden Männer ziehen die Mäntel an, und im Hinausgehen streift sein Blick dich, ruhig, mit etwas Unausgesprochenem in den Augen. Er sagt nichts. Er legt dir nur im Vorbeigehen die Hand kurz auf die Schulter, fest, ruhig, und geht.
+Die beiden Männer ziehen die Mäntel an, und im Hinausgehen streift sein Blick dich, ruhig, mit einem verheißungsvollen Funkeln in den Augen. Er sagt nichts. Er legt dir nur im Vorbeigehen die Hand kurz auf die Schulter, fest, ruhig, und geht.
 
 Du bleibst mit den Kindern, mit Oma und Opa im Wohnzimmer zurück, und das Warten wird auf einmal ganz still. Oma schenkt Kaffee nach. Die Große beginnt, die Kugeln am Baum zu zählen. Die Kleine schläft auf deinem Schoß ein, mit Streusel am Kinn, und du hörst ihren gleichmäßigen Atem und denkst an ein Haus, nur hundert Schritte entfernt, in dem gerade zwei erwachsene Männer auf Zehenspitzen Geschenke unter einen Baum legen und einen Kamin einschalten.
 
@@ -265,7 +265,7 @@ Gegen halb vier räuspert er sich. „Ich glaube, ich habe etwas gehört“, sag
 
 „Ich komme mit“, sagt der Onkel trocken. „Damit dem Papa unterwegs nichts passiert.“
 
-Im Hinausgehen streift sein Blick dich, ruhig, mit etwas Unausgesprochenem in den Augen. Du bleibst mit den Kindern zurück. Oma schenkt Kaffee nach, die Große zählt die Kugeln am Baum, die Kleine schläft auf deinem Schoß ein, mit Streusel am Kinn. Du denkst an ein Haus, hundert Schritte entfernt, in dem zwei erwachsene Männer auf Zehenspitzen Geschenke unter einen Baum legen.
+Im Hinausgehen streift sein Blick dich, ruhig, mit einem verheißungsvollen Funkeln in den Augen. Du bleibst mit den Kindern zurück. Oma schenkt Kaffee nach, die Große zählt die Kugeln am Baum, die Kleine schläft auf deinem Schoß ein, mit Streusel am Kinn. Du denkst an ein Haus, hundert Schritte entfernt, in dem zwei erwachsene Männer auf Zehenspitzen Geschenke unter einen Baum legen.
 
 Nach dreißig Minuten klingelt Omas Telefon. Alle zucken zusammen. Oma hört kurz zu, sagt „Ja“, sagt „Verstehe“, sagt „Wir kommen“.
 
@@ -366,7 +366,7 @@ Du liest ihn zweimal. Er steht am Herd, im Schlafshirt, mit zerzausten Haaren, u
 
 Die Große kommt im Schlafanzug die Treppe herunter, die Decke wie einen Umhang um die Schultern. „Heute kommt das Christkind. Ich bin ganz ruhig.“ Sie klettert auf ihren Stuhl, und die Kleine ruft von ihrem Kinderstuhl: „Pannkuche! Papa Pannkuche!“ Du schneidest ihren ersten in Stücke, träufelst Sirup darüber und streichst einen Hauch Zimtbutter auf die Ränder. Sie kaut mit großem Ernst. „Lecka. Mama Butta.“
 
-Das Frühstück dauert fast eine Stunde. Er sieht dich nicht an, kein einziges Mal. Er ist so konsequent damit, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis der Teller leer ist.
+Das Frühstück dauert fast eine Stunde. Er sieht dich absichtlich nicht an, kein einziges Mal, und lächelt dabei so zufrieden, dass es dich fast wahnsinnig macht. Unter dem Tisch stellt er seinen Fuß gegen deinen, fest, ruhig, ohne Hast, und lässt ihn dort, bis der Teller leer ist.
 
 Gegen halb elf fahrt ihr zum Aussichtspunkt am Tagebau. {{w:d24_blau_nf}} Nach gut zehn Minuten taucht der Rand der Landschaft auf, und dahinter öffnet sich die gewaltige, stufenförmige Grube, grau und braun und beige. Tief unten kriechen Bagger wie Spielzeuge, am Horizont steigt Dampf aus den Kühltürmen.
 
@@ -386,7 +386,7 @@ Zum Mittag fahrt ihr zum McDonald's an der Landstraße, fast schon eine Familien
 
 „Für mich ist es das.“
 
-Er hebt kurz den Blick und sieht dich an, ruhig, ohne zu lächeln. Es ist kein langer Blick, aber er sitzt. Du spürst ihn bis in die Zehen.
+Er hebt kurz den Blick und sieht dich an, ruhig und mit warmen Augen. Es ist kein langer Blick, aber ein so zärtlicher, dass er dich ganz weich macht. Du spürst ihn bis in die Zehen.
 
 Um zwei seid ihr bei Oma und Opa. Im Wohnzimmer steht der Baum mit den Strohsternen, auf dem Tisch wartet ein kleines Kuchen- und Waffelbüffet. Opa sitzt in seiner Sofaecke im gebügelten Hemd und liest die Zeitung, die er schon dreimal gelesen hat. Der Onkel schneidet Stollen.
 
