@@ -959,7 +959,7 @@
                 <!-- Wird automatisch per JavaScript mit 24 Türchen befüllt -->
             </div>
             <div class="herz-liste" id="herzListe" style="display:none;"></div>
-            <button class="btn-primary" id="btnFinale" style="margin-top: 25px; display: none; background: transparent; border: 1px solid var(--accent-color); color: var(--heading-color);" onclick="zeigeFinale()">Zum Finale</button>
+            <button class="btn-primary" id="btnFinale" style="margin-top: 25px; display: none; background: transparent; border: 1px solid var(--accent-color); color: var(--heading-color);" onclick="finaleOeffnen()">Zum Finale</button>
             <button class="btn-primary" id="btnAuswertung" style="margin-top: 12px; display: none;" onclick="zeigeAuswertung()">Auswertung der Favoriten ansehen</button>
             <button class="btn-primary" style="margin-top: 25px; background: transparent; border: 1px solid var(--accent-color); color: var(--heading-color);" onclick="resetToLanding()">Zurück zur Anleitung</button>
         </div>
@@ -990,6 +990,8 @@
             <p class="setup-hinweis" id="setupHinweis">Deine Wahl gilt für die Geschichte dieses Tages und kann nicht mehr verändert werden. Erst ab dem 25. Dezember kannst du auch andere Versionen anschauen.</p>
 
             <button class="btn-primary" onclick="startStory()">Tauche ein in die heutige Geschichte!</button>
+            <button class="btn-primary" id="btnSkip" style="display:none; margin-top: 10px; background: transparent; border: 1px solid var(--accent-color); color: var(--heading-color);" onclick="startStorySkip()">Geschichte überspringen, direkt zum Umschlag</button>
+            <p class="setup-hinweis" id="skipHinweis" style="display:none;">Zum Nachholen: Die Geschichte steht dann über dem Umschlag und kann später noch gelesen werden.</p>
             <button class="btn-primary" style="margin-top: 10px; background: transparent; border: 1px solid var(--accent-color); color: var(--heading-color);" onclick="portalZurueck()">Zurück zur Türchen-Auswahl</button>
         </div>
 
@@ -1402,6 +1404,14 @@
             setTimeout(fertig, 14000);
         }
 
+        function startStorySkip() { window.__sprungUmschlag = true; wahlSpeichern(currentDay, selectedVibe, hasPeriod); zeigeStory(); }
+        function skipErlaubt(day) {
+            if (testModus) return true;
+            const h = (typeof jetzt === "function") ? jetzt() : new Date();
+            const j = h.getFullYear();
+            if (j > 2026) return true;
+            return j === 2026 && h.getMonth() === 11 && day < h.getDate();
+        }
         function startStory() {
             const schonGewaehlt = !!wahlAlle()[currentDay];
             wahlSpeichern(currentDay, selectedVibe, hasPeriod);
@@ -1584,6 +1594,7 @@
                 const naechster = currentDay + 1;
                 portalDurch(naechster, null, function () { oeffneTag(naechster); });
             } else {
+                if (!freigabeOk()) { freigabeHinweis(function () { finaleDurch(zeigeFinale); }); return; }
                 finaleDurch(zeigeFinale);
             }
         }
@@ -1716,10 +1727,20 @@
         // Ab dem 25. Dezember darf die Stimmung wieder geändert werden
         function alleFreigegeben() {
             if (testModus) return true;
-            const h = jetzt();
+            const h = (typeof jetzt === "function") ? jetzt() : new Date();
             const j = h.getFullYear();
-            return j > 2026 || (j === 2026 && h.getMonth() === 11 && h.getDate() >= 25);
+            const datumOk = j > 2026 || (j === 2026 && h.getMonth() === 11 && h.getDate() >= 25);
+            return datumOk && freigabeOk();
         }
+        // Alle 24 Türchen und alle 24 Umschläge einmal geöffnet?
+        function fehlendeTage() {
+            const g = geoeffnetListe(), u = umschlagListe(), f = [];
+            for (let i = 1; i <= 24; i++) if (g.indexOf(i) < 0 || u.indexOf(i) < 0) f.push(i);
+            return f;
+        }
+        function trotzdemGewaehlt() { try { return localStorage.getItem("adventTrotzdem26") === "1"; } catch (e) { return false; } }
+        function freigabeOk() { return testModus || trotzdemGewaehlt() || fehlendeTage().length === 0; }
+        function finaleOeffnen() { if (!freigabeOk()) { freigabeHinweis(zeigeFinale); return; } zeigeFinale(); }
 
         // --- Gemerkte Wahl pro Tag (Stimmung ist bis 25.12. festgeschrieben) ---
         const wahlMem = {};
@@ -1749,6 +1770,9 @@
             auswahlButtonsSetzen();
             const h = document.getElementById("setupHinweis");
             if (h) h.style.display = alleFreigegeben() ? "none" : "";
+            const sk = document.getElementById("btnSkip"), sh = document.getElementById("skipHinweis"), ok = skipErlaubt(currentDay);
+            if (sk) sk.style.display = ok ? "" : "none";
+            if (sh) sh.style.display = ok ? "" : "none";
         }
         function alleScreensAus() {
             wmAus();
@@ -2771,6 +2795,10 @@
                 }
                 storyBildStatus.text = true; storyBildStart();
                 lesePositionHerstellen(day);
+                if (window.__sprungUmschlag) {
+                    window.__sprungUmschlag = false;
+                    setTimeout(function () { var b = document.querySelector("#storyScreen .card-reveal-box"); if (b) b.scrollIntoView({ block: "center", behavior: "smooth" }); }, 700);
+                }
             };
 
             script.onerror = function() { geschichteFehler(storyContainer); };
@@ -3827,6 +3855,119 @@ document.addEventListener("DOMContentLoaded", function () {
         if (schonGestartet) zeigeTuerenUebersicht();
     } catch (e) {}
 });
+</script>
+<!-- Wiedersehens-Hinweis: erscheint, wenn sie mehr als 3 Tage nicht in der App war -->
+<style>
+#pausenHinweis { position: fixed; inset: 0; z-index: 100000; display: none; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; background: rgba(8,6,14,0.94); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); overflow-y: auto; }
+#pausenHinweis .ph-box { position: relative; width: min(440px, 100%); margin: auto; padding: 26px 22px 22px; box-sizing: border-box; border: 1px solid #d4af37; border-radius: 16px; background: linear-gradient(180deg, rgba(212,175,55,0.12), rgba(212,175,55,0.03)); box-shadow: 0 0 26px rgba(212,175,55,0.22); color: #f0e8cf; text-align: left; animation: phIn 0.7s ease both; }
+@keyframes phIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+#pausenHinweis h2 { margin: 0 0 16px; text-align: center; font-family: Georgia, serif; font-weight: normal; font-size: 1.35rem; letter-spacing: 1px; color: #d4af37; }
+#pausenHinweis .ph-tage { text-align: center; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; color: #d9c98e; margin: 0 0 8px; }
+#pausenHinweis p { margin: 0 0 12px; font-size: 0.97rem; line-height: 1.6; }
+#pausenHinweis .ph-fuss { text-align: center; margin: 16px 0 12px; }
+#pausenHinweis button { display: block; width: 100%; padding: 13px 16px; border: 1px solid #d4af37; border-radius: 999px; background: linear-gradient(180deg, #e2bf55, #c49a2c); color: #1b1408; font-family: inherit; font-size: 1.02rem; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; -webkit-tap-highlight-color: transparent; box-shadow: 0 3px 14px rgba(212,175,55,0.35); }
+#pausenHinweis button:active { transform: scale(0.98); }
+</style>
+<div id="pausenHinweis" role="dialog" aria-modal="true" aria-label="Hinweis vom Kalender">
+  <div class="ph-box">
+    <h2>Hallo, ich bins, dein Adventskalender.</h2>
+    <p>Ich habe mich schon die ganze Zeit so auf dich gefreut und darauf, deinen Alltag etwas zu versüßen und in Szene zu setzen.</p>
+    <p>Jedes meiner Türchen wurde mit sehr viel Liebe für dich vorbereitet, und ich habe täglich darauf gewartet, dass du wieder kommst. Es sind nun schon <span id="phX"></span> Tage vergangen, und es war still. Ich dachte schon, du magst mich gar nicht mehr. Ich gebe zu: Das hat mich schon etwas traurig gemacht.</p>
+    <p>Meinem Erfinder geht es da, glaube ich, sehr ähnlich. Er hat sich so viele Gedanken gemacht, im Laufe des Jahres unzählige und vielleicht unvorstellbar viele Stunden in die Vorbereitungen investiert und sitzt vermutlich gerade auch ein wenig traurig da.</p>
+    <p>Ich weiß, dass der Alltag laut ist und die Tage voll sind. Wir (mein Erfinder und ich) sind nicht böse auf dich, nur ein bisschen einsam. Wir würden uns wirklich freuen, dich öfter hier zu sehen, auch wenn es nur zum Lesen ist.</p>
+    <p>Deshalb habe ich mich entschieden, erst einmal eine kurze Pause einzulegen, statt weiter zu warten und nur die Türchen für dich bereitzuhalten. Ich wusste ja nicht, wann du mich wieder besuchst.</p>
+    <p>Wenn du magst, schau gerne wieder regelmäßiger vorbei. Ich bin auch sofort und jederzeit wieder für dich da, und - keine Sorge - alle Türchen sind noch da. Sie müssen ja nicht täglich geöffnet werden, aber ein Lebenszeichen zwischendurch würde mich schon sehr freuen …</p>
+    <p class="ph-fuss">Wenn du doch noch mit mir weitermachen möchtest, folge einfach dem Button:</p>
+    <button type="button" id="phWeiter">Ich bin jetzt wieder da 🎄</button>
+  </div>
+</div>
+<script>
+(function () {
+  var K = "adventLetzterBesuch26", SCHWELLE = 3;
+  function zahl(d) { return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
+  function tage(z) { return Math.floor(Date.UTC(Math.floor(z / 10000), Math.floor(z / 100) % 100 - 1, z % 100) / 86400000); }
+  try {
+    var jetztD = (typeof jetzt === "function") ? jetzt() : new Date();
+    var heute = zahl(jetztD);
+    if (heute < 20261201 || heute > 20261224) return;
+    var letzter = 0;
+    try { letzter = parseInt(localStorage.getItem(K), 10) || 0; } catch (e) {}
+    try { var m = JSON.parse(localStorage.getItem("adventOeffnetAm26") || "{}") || {}; for (var k in m) { var v = Number(m[k]); if (v > letzter && v <= heute) letzter = v; } } catch (e) {}
+    var test = /[?&]pause=(\d+)/.exec(location.search);
+    var x = test ? parseInt(test[1], 10) : (letzter ? tage(heute) - tage(letzter) : 0);
+    if (!test) { try { localStorage.setItem(K, String(heute)); } catch (e) {} }
+    if (x <= SCHWELLE) return;
+    var ov = document.getElementById("pausenHinweis");
+    var W = ["", "", "", "", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf"], z = x <= 12 ? W[x] : String(x);
+    document.getElementById("phX").textContent = z;
+    document.getElementById("phWeiter").addEventListener("click", function () { ov.style.display = "none"; document.documentElement.style.overflow = ""; });
+    ov.style.display = "flex"; document.documentElement.style.overflow = "hidden";
+  } catch (e) {}
+})();
+</script>
+<!-- Hinweis: Finale und Auswertung erst, wenn alle Türchen und Umschläge geöffnet sind (oder bewusst trotzdem) -->
+<style>
+#freigabeHinweis { position: fixed; inset: 0; z-index: 100001; display: none; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; background: rgba(8,6,14,0.94); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); overflow-y: auto; }
+#freigabeHinweis .fg-box { width: min(440px, 100%); margin: auto; padding: 26px 22px 22px; box-sizing: border-box; border: 1px solid #d4af37; border-radius: 16px; background: linear-gradient(180deg, rgba(212,175,55,0.12), rgba(212,175,55,0.03)); box-shadow: 0 0 26px rgba(212,175,55,0.22); color: #f0e8cf; text-align: left; animation: phIn 0.6s ease both; }
+#freigabeHinweis h2 { margin: 0 0 14px; text-align: center; font-family: Georgia, serif; font-weight: normal; font-size: 1.35rem; letter-spacing: 1px; color: #d4af37; }
+#freigabeHinweis p { margin: 0 0 12px; font-size: 0.97rem; line-height: 1.6; }
+#freigabeHinweis .fg-liste { margin: 0 0 14px; line-height: 2; }
+#freigabeHinweis button { display: block; width: 100%; box-sizing: border-box; padding: 13px 16px; border-radius: 999px; font-family: inherit; font-size: 1rem; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+#freigabeHinweis .fg-prim { margin-top: 6px; border: 1px solid #d4af37; background: linear-gradient(180deg, #e2bf55, #c49a2c); color: #1b1408; font-weight: 600; letter-spacing: 0.03em; box-shadow: 0 3px 14px rgba(212,175,55,0.35); }
+#freigabeHinweis .fg-sek { margin-top: 12px; border: 1px solid rgba(212,175,55,0.55); background: transparent; color: #f0e8cf; font-size: 0.9rem; line-height: 1.4; }
+#freigabeHinweis .offen-link { display: inline-block; width: auto; padding: 3px 12px; font-size: 0.85rem; }
+</style>
+<div id="freigabeHinweis" role="dialog" aria-modal="true" aria-label="Fast geschafft">
+  <div class="fg-box">
+    <h2>Fast geschafft</h2>
+    <p>Finale, Auswertung und die anderen Stimmungen der Geschichten warten auf dich, sobald alle 24 Türchen und Umschläge einmal geöffnet waren. Dir fehlen noch <span id="fgAnzahl"></span>:</p>
+    <div class="fg-liste" id="fgListe"></div>
+    <p>Sie lassen sich ganz entspannt nachholen. Mit „Geschichte überspringen“ geht es sogar im Handumdrehen.</p>
+    <button type="button" class="fg-prim" id="fgNachholen">Fehlende Türchen nachholen</button>
+    <button type="button" class="fg-sek" id="fgTrotzdem">Ich habe verstanden und möchte trotzdem jetzt zum Finale und zur Auswertung, auch wenn der Stand unvollständig ist</button>
+  </div>
+</div>
+<script>
+(function () {
+  var danach = null, ov = null;
+  function zu() { ov.style.display = "none"; document.documentElement.style.overflow = ""; }
+  window.freigabeHinweis = function (weiter) {
+    try {
+      ov = document.getElementById("freigabeHinweis"); danach = typeof weiter === "function" ? weiter : null;
+      var f = fehlendeTage();
+      document.getElementById("fgAnzahl").textContent = f.length === 1 ? "ein Türchen" : f.length + " Türchen";
+      var l = document.getElementById("fgListe"); l.innerHTML = "";
+      f.forEach(function (d) {
+        var b = document.createElement("button"); b.type = "button"; b.className = "offen-link"; b.textContent = "Türchen " + d;
+        b.onclick = function () { zu(); try { waehleTag(d, null); } catch (e) {} };
+        l.appendChild(b);
+      });
+      ov.style.display = "flex"; document.documentElement.style.overflow = "hidden";
+    } catch (e) {}
+  };
+  document.getElementById("fgNachholen").addEventListener("click", function () {
+    var f = fehlendeTage(); zu();
+    if (f.length) { try { waehleTag(f[0], null); } catch (e) {} }
+  });
+  document.getElementById("fgTrotzdem").addEventListener("click", function () {
+    try { localStorage.setItem("adventTrotzdem26", "1"); } catch (e) {}
+    zu();
+    if (danach) { var d = danach; danach = null; d(); } else { location.reload(); }
+  });
+  // Beim Start ab dem 25. Dezember (nachdem der Code eingegeben wurde)
+  try {
+    var h = (typeof jetzt === "function") ? jetzt() : new Date(), j = h.getFullYear();
+    var ab25 = j > 2026 || (j === 2026 && h.getMonth() === 11 && h.getDate() >= 25);
+    if (ab25 && !testModus && !freigabeOk()) {
+      var n = 0, t = setInterval(function () {
+        n++;
+        var c = document.getElementById("codeSperre");
+        if (!c || getComputedStyle(c).display === "none") { clearInterval(t); setTimeout(function () { if (!freigabeOk()) freigabeHinweis(); }, 600); }
+        else if (n > 600) clearInterval(t);
+      }, 500);
+    }
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>
