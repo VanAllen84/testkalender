@@ -1848,7 +1848,7 @@
         function pushPost(a, body) {
             return fetch(pushUrl(a), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body || {}) });
         }
-        // Meldung an ihn (Push auf seinem Handy): Tuerchen geoeffnet / Stimmung gewaehlt. Unabhaengig von ihrer eigenen Erinnerung.
+        // Meldung an ihn (Push auf seinem Handy): Tuerchen geoeffnet / Stimmung gewaehlt / Tuerchen bewertet. Unabhaengig von ihrer eigenen Erinnerung.
         function meldeAnEr(tag, art, v) {
             try {
                 if (!pushConf()) return;
@@ -2071,6 +2071,7 @@
             const hatteVorher = (alle[day] || {})[ver] !== undefined;
             if (val === null) delete eintrag[ver]; else eintrag[ver] = val;
             if (val === null) bewDatumSetzen(day, ver, null); else if (!hatteVorher) bewDatumSetzen(day, ver, bewNr());
+            if (val !== null) { try { meldeAnEr(day, "b"); } catch (e) {} }
             if (eintrag.a === undefined && eintrag.b === undefined) delete bewMem[day]; else bewMem[day] = eintrag;
             try {
                 const b = bewertungRoh();
